@@ -1,12 +1,83 @@
 {
   "version": "gridlab-2.9",
-  "saved": "2026-12-29T21:49:16.648Z",
+  "saved": "2026-12-29T22:21:01.473Z",
   "density": 126,
   "colorAssist": true,
   "cropPolicy": "auto-minimal (max 10% per axis) unless per-image limits or lock",
   "items": [
     {
       "rank": 1,
+      "kind": "gi",
+      "id": "chrome-445ea2d1.jpg",
+      "ratio": 0.8,
+      "href": "",
+      "title": "№ 73",
+      "titleCustom": null,
+      "number": 73,
+      "px": 1500,
+      "wide": 1500,
+      "replaces": null,
+      "size": 81,
+      "sizeMin": null,
+      "phone": {
+        "size": null,
+        "full": false
+      },
+      "sizePhone": null,
+      "placementBlend": 20,
+      "pool": true,
+      "placedAsFiller": true,
+      "colorHarmony": "neutral",
+      "dominantColor": {
+        "h": 15,
+        "s": 0.045,
+        "l": 0.802,
+        "cl": 0.866
+      },
+      "cropLimits": null,
+      "lockedFullFrame": null,
+      "phoneFull": false,
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 2
+      }
+    },
+    {
+      "rank": 2,
+      "kind": "gi",
+      "id": "1-36124c60.jpg",
+      "ratio": 0.8,
+      "href": "",
+      "title": "№ 72",
+      "titleCustom": null,
+      "number": 72,
+      "px": 1080,
+      "wide": null,
+      "replaces": null,
+      "size": 80,
+      "sizeMin": null,
+      "phone": {
+        "size": null,
+        "full": false
+      },
+      "sizePhone": null,
+      "placementBlend": 20,
+      "pool": true,
+      "placedAsFiller": true,
+      "colorHarmony": "neutral",
+      "dominantColor": {
+        "h": 45,
+        "s": 0.036,
+        "l": 0.72,
+        "cl": 0.835
+      },
+      "cropLimits": null,
+      "lockedFullFrame": null,
+      "phoneFull": false,
+      "appliedCrop": null
+    },
+    {
+      "rank": 3,
       "kind": "gi",
       "id": "ap-still-04-backlit-v02-1a0bbdd9.jpg",
       "ratio": 0.772,
@@ -17,7 +88,7 @@
       "px": 2000,
       "wide": 2000,
       "replaces": null,
-      "size": 81,
+      "size": 83,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -45,7 +116,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 2,
+      "rank": 4,
       "kind": "cv",
       "id": "BLUE_PIT_9.16_Web_auqt06.mp4",
       "ratio": 0.5625,
@@ -84,7 +155,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 3,
+      "rank": 5,
       "kind": "cf",
       "id": "ecb06fbfbc98aed8555f0ebdcf346a23",
       "ratio": 1.7751,
@@ -95,7 +166,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 134,
+      "size": 131,
       "sizeMin": 114,
       "phone": {
         "size": null,
@@ -123,7 +194,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 4,
+      "rank": 6,
       "kind": "gv",
       "id": "ap-film-23-black-v03-54718ad6",
       "ratio": 1.7778,
@@ -134,7 +205,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 97,
+      "size": 99,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -162,7 +233,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 5,
+      "rank": 7,
       "kind": "cf",
       "id": "b1bb03bf2b35440847b817fec7205133",
       "ratio": 1.7778,
@@ -201,7 +272,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 6,
+      "rank": 8,
       "kind": "gv",
       "id": "rotation-a60a3002",
       "ratio": 0.5625,
@@ -212,7 +283,7 @@
       "px": 1080,
       "wide": null,
       "replaces": null,
-      "size": 95,
+      "size": 97,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -240,7 +311,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 7,
+      "rank": 9,
       "kind": "gv",
       "id": "crest-animation-9-16-5f7e4c81",
       "ratio": 0.5625,
@@ -281,7 +352,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 8,
+      "rank": 10,
       "kind": "gv",
       "id": "2026-bridal-ring-configurator-mp4-15s-16-9beb9a2a",
       "ratio": 1.7778,
@@ -294,7 +365,7 @@
       "replaces": [
         "gv:swarovski-bride-16x9-15-sec-23d5e85a"
       ],
-      "size": 141,
+      "size": 138,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -322,7 +393,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 9,
+      "rank": 11,
       "kind": "cf",
       "id": "c50f9bbc0f883bf421fbdcd7a89ced07",
       "ratio": 0.5625,
@@ -333,7 +404,7 @@
       "px": 606,
       "wide": null,
       "replaces": null,
-      "size": 110,
+      "size": 109,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -361,7 +432,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 10,
+      "rank": 12,
       "kind": "cv",
       "id": "SWAROVSKI_AG_VIDEO_1_a1ub8u.mp4",
       "ratio": 0.5625,
@@ -400,7 +471,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 11,
+      "rank": 13,
       "kind": "gi",
       "id": "ap-royaloak-15400-alyx-dark-v03-octane-142aa8f5.jpg",
       "ratio": 0.8,
@@ -411,7 +482,7 @@
       "px": 2000,
       "wide": 2000,
       "replaces": null,
-      "size": 137,
+      "size": 134,
       "sizeMin": 92,
       "phone": {
         "size": null,
@@ -439,7 +510,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 12,
+      "rank": 14,
       "kind": "ci",
       "id": "image_4_-min_juam4o.webp",
       "ratio": 0.7988,
@@ -450,7 +521,7 @@
       "px": 1370,
       "wide": null,
       "replaces": null,
-      "size": 129,
+      "size": 126,
       "sizeMin": 114,
       "phone": {
         "size": null,
@@ -478,7 +549,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 13,
+      "rank": 15,
       "kind": "gv",
       "id": "floyd-tree7-3b429b8b",
       "ratio": 0.5625,
@@ -489,7 +560,7 @@
       "px": 1080,
       "wide": null,
       "replaces": null,
-      "size": 139,
+      "size": 137,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -514,10 +585,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 6
+      }
     },
     {
-      "rank": 14,
+      "rank": 16,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V302_0021-min.webp",
       "ratio": 0.8,
@@ -556,7 +630,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 15,
+      "rank": 17,
       "kind": "gv",
       "id": "bag-lady-dior-particles-04v2-cropped-b4707e91",
       "ratio": 1.5,
@@ -598,7 +672,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 16,
+      "rank": 18,
       "kind": "gi",
       "id": "tension-and-balance-11-921de960.jpg",
       "ratio": 0.8,
@@ -611,7 +685,7 @@
       "replaces": [
         "ci:migrated/BUTTERFLY_MUSHROOM_05.webp"
       ],
-      "size": 135,
+      "size": 132,
       "sizeMin": 94,
       "phone": {
         "size": null,
@@ -636,13 +710,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 4
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 17,
+      "rank": 19,
       "kind": "cf",
       "id": "a676d157aa4659250a8f85627ebbd783",
       "ratio": 0.8,
@@ -681,7 +752,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 18,
+      "rank": 20,
       "kind": "gi",
       "id": "ap-still-11d-macro-reflection-v01-b9e4d2ff.jpg",
       "ratio": 0.6671,
@@ -692,7 +763,7 @@
       "px": 2000,
       "wide": 2000,
       "replaces": null,
-      "size": 109,
+      "size": 108,
       "sizeMin": 70,
       "phone": {
         "size": null,
@@ -720,7 +791,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 19,
+      "rank": 21,
       "kind": "gv",
       "id": "ap-film-07-apple-v03-f6b73005",
       "ratio": 1.7778,
@@ -731,7 +802,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 128,
+      "size": 125,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -759,7 +830,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 20,
+      "rank": 22,
       "kind": "ci",
       "id": "image_312_-min_hiatzr.webp",
       "ratio": 0.7988,
@@ -798,7 +869,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 21,
+      "rank": 23,
       "kind": "ci",
       "id": "migrated/ab33bbce-30b8-4ed5-b3bd-27999cd750c3.webp",
       "ratio": 0.6667,
@@ -809,7 +880,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 130,
+      "size": 127,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -837,7 +908,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 22,
+      "rank": 24,
       "kind": "gv",
       "id": "16-9hd-metro-ezgif-com-optimize-9b6a5852",
       "ratio": 1.7751,
@@ -850,7 +921,7 @@
       "replaces": [
         "cf:47cfefd56a0a300b9c56830fb2d5d662"
       ],
-      "size": 144,
+      "size": 142,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -878,7 +949,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 23,
+      "rank": 25,
       "kind": "gv",
       "id": "new-tendency-fd2daab6",
       "ratio": 1.7778,
@@ -889,7 +960,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 82,
+      "size": 85,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -917,7 +988,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 24,
+      "rank": 26,
       "kind": "ci",
       "id": "migrated/ca485a18-8f53-4f96-bbb2-5e27a3b0b4fe.webp",
       "ratio": 0.7501,
@@ -956,7 +1027,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 25,
+      "rank": 27,
       "kind": "ci",
       "id": "1_Main_0015_v4jem7.png",
       "ratio": 0.8852,
@@ -967,7 +1038,7 @@
       "px": 2160,
       "wide": null,
       "replaces": null,
-      "size": 125,
+      "size": 121,
       "sizeMin": 86,
       "phone": {
         "size": null,
@@ -995,7 +1066,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 26,
+      "rank": 28,
       "kind": "gi",
       "id": "butterfly-mushroom-05-46515325.jpg",
       "ratio": 0.8,
@@ -1008,7 +1079,7 @@
       "replaces": [
         "ci:TENSION_and_BALANCE_11_1_mt4iad.webp"
       ],
-      "size": 106,
+      "size": 136,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1036,7 +1107,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 27,
+      "rank": 29,
       "kind": "gv",
       "id": "ap-film-10-clasp-v03-9dbad6c5",
       "ratio": 1.7778,
@@ -1047,7 +1118,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 80,
+      "size": 79,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1075,7 +1146,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 28,
+      "rank": 30,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V14-min.webp",
       "ratio": 0.8,
@@ -1114,7 +1185,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 29,
+      "rank": 31,
       "kind": "ci",
       "id": "migrated/TREE.webp",
       "ratio": 0.8,
@@ -1125,7 +1196,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 143,
+      "size": 141,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1153,7 +1224,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 30,
+      "rank": 32,
       "kind": "cf",
       "id": "a439778b1eb1a683f30c7b8c55a36fca",
       "ratio": 1.7751,
@@ -1164,7 +1235,7 @@
       "px": 426,
       "wide": null,
       "replaces": null,
-      "size": 142,
+      "size": 139,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1192,7 +1263,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 31,
+      "rank": 33,
       "kind": "cf",
       "id": "6eb1ad484158a03666b0b89f100be1f5",
       "ratio": 0.6667,
@@ -1228,10 +1299,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 2
+      }
     },
     {
-      "rank": 32,
+      "rank": 34,
       "kind": "gv",
       "id": "nike-ai-research-9x16-v006-7e1bc080",
       "ratio": 0.5625,
@@ -1242,7 +1316,7 @@
       "px": 1080,
       "wide": null,
       "replaces": null,
-      "size": 162,
+      "size": 145,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1270,7 +1344,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 33,
+      "rank": 35,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.41.43.webp",
       "ratio": 0.7203,
@@ -1309,7 +1383,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 34,
+      "rank": 36,
       "kind": "cf",
       "id": "359246fffb56e6e7a6ea4eb99a3f4dc7",
       "ratio": 1.7751,
@@ -1348,7 +1422,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 35,
+      "rank": 37,
       "kind": "gv",
       "id": "nike-jordan-9x16-v09-fe66465a",
       "ratio": 0.5625,
@@ -1359,7 +1433,7 @@
       "px": 1080,
       "wide": null,
       "replaces": null,
-      "size": 133,
+      "size": 130,
       "sizeMin": 102,
       "phone": {
         "size": null,
@@ -1387,7 +1461,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 36,
+      "rank": 38,
       "kind": "cf",
       "id": "718785cf88d56503c11bd551293e3350",
       "ratio": 1.7778,
@@ -1398,7 +1472,7 @@
       "px": 640,
       "wide": null,
       "replaces": null,
-      "size": 108,
+      "size": 107,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1423,10 +1497,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
-      "rank": 37,
+      "rank": 39,
       "kind": "cf",
       "id": "cb689ad9ed1ee87a89889ef26eb38845",
       "ratio": 1.7751,
@@ -1465,7 +1542,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 38,
+      "rank": 40,
       "kind": "ci",
       "id": "migrated/UPSCALED2.webp",
       "ratio": 0.7501,
@@ -1476,7 +1553,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 127,
+      "size": 124,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1504,7 +1581,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 39,
+      "rank": 41,
       "kind": "cf",
       "id": "cd1a88a6cd5b9cf992a77e57ae9706b7",
       "ratio": 1,
@@ -1515,8 +1592,8 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 121,
-      "sizeMin": 112,
+      "size": 110,
+      "sizeMin": 110,
       "phone": {
         "size": null,
         "full": false
@@ -1543,7 +1620,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 40,
+      "rank": 42,
       "kind": "ci",
       "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0039.3_2.webp",
       "ratio": 0.8,
@@ -1554,7 +1631,7 @@
       "px": 1536,
       "wide": null,
       "replaces": null,
-      "size": 131,
+      "size": 128,
       "sizeMin": 76,
       "phone": {
         "size": null,
@@ -1582,7 +1659,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 41,
+      "rank": 43,
       "kind": "ci",
       "id": "migrated/10.webp",
       "ratio": 0.6667,
@@ -1593,7 +1670,7 @@
       "px": 1024,
       "wide": null,
       "replaces": null,
-      "size": 138,
+      "size": 135,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1621,7 +1698,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 42,
+      "rank": 44,
       "kind": "cf",
       "id": "29a756eac9ae911dab2687ea17501bde",
       "ratio": 0.8,
@@ -1632,7 +1709,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 145,
+      "size": 143,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1660,7 +1737,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 43,
+      "rank": 45,
       "kind": "cf",
       "id": "c150473884c9ce5a105e349c717d202a",
       "ratio": 0.6678,
@@ -1671,7 +1748,7 @@
       "px": 720,
       "wide": null,
       "replaces": null,
-      "size": 107,
+      "size": 106,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1699,7 +1776,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 44,
+      "rank": 46,
       "kind": "gv",
       "id": "snapinsta-to-aqoj-yrc13wsaedbywzzbp8yzdi-fa01d921",
       "ratio": 0.5627,
@@ -1740,7 +1817,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 45,
+      "rank": 47,
       "kind": "ci",
       "id": "migrated/39-min.webp",
       "ratio": 0.8,
@@ -1772,12 +1849,12 @@
       "lockedFullFrame": null,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "X",
-        "pct": 6
+        "axis": "Y",
+        "pct": 5
       }
     },
     {
-      "rank": 46,
+      "rank": 48,
       "kind": "cf",
       "id": "c82d00ad05a644dd493a41690d058ecf",
       "ratio": 0.8,
@@ -1788,7 +1865,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 102,
+      "size": 101,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1816,7 +1893,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 47,
+      "rank": 49,
       "kind": "ci",
       "id": "migrated/1_Main_00057RED2_0054.webp",
       "ratio": 0.8,
@@ -1855,7 +1932,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 48,
+      "rank": 50,
       "kind": "ci",
       "id": "image_22_1_-min_dxgnk8.webp",
       "ratio": 0.787,
@@ -1866,7 +1943,7 @@
       "px": 676,
       "wide": null,
       "replaces": null,
-      "size": 126,
+      "size": 123,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1897,7 +1974,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 51,
       "kind": "ci",
       "id": "migrated/25401a28-bc96-4a2ff7-822e-b684a555d4a3.webp",
       "ratio": 0.5625,
@@ -1933,13 +2010,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 5
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 50,
+      "rank": 52,
       "kind": "ci",
       "id": "migrated/68.webp",
       "ratio": 0.8,
@@ -1950,7 +2024,7 @@
       "px": 1728,
       "wide": null,
       "replaces": null,
-      "size": 106,
+      "size": 105,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -1970,13 +2044,10 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 4
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 51,
+      "rank": 53,
       "kind": "ci",
       "id": "migrated/original_3a549f5fcc24ff22e6c620e51064f80a.webp",
       "ratio": 0.6667,
@@ -1997,7 +2068,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.333,
@@ -2015,7 +2086,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 52,
+      "rank": 54,
       "kind": "cf",
       "id": "e6fdefee846fcb351fc3db3bdf42a49b",
       "ratio": 1.7778,
@@ -2051,13 +2122,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 27
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 53,
+      "rank": 55,
       "kind": "ci",
       "id": "migrated/original_5d62c0cd17ba4b0950b1a7fe63145ed1.webp",
       "ratio": 1.7778,
@@ -2093,10 +2161,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 37
+      }
     },
     {
-      "rank": 54,
+      "rank": 56,
       "kind": "cf",
       "id": "2cdf7ef7d56cfece6f87733403dca491",
       "ratio": 0.8,
@@ -2135,7 +2206,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 55,
+      "rank": 57,
       "kind": "cf",
       "id": "1854113bd7c7141c4ccdc68abe466265",
       "ratio": 0.5624,
@@ -2146,7 +2217,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 101,
+      "size": 100,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -2171,10 +2242,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
-      "rank": 56,
+      "rank": 58,
       "kind": "cf",
       "id": "c3058f4aebe5964e306115fcba27831f",
       "ratio": 1,
@@ -2185,7 +2259,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 73,
+      "size": 74,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -2213,7 +2287,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 57,
+      "rank": 59,
       "kind": "ci",
       "id": "migrated/941c47af-cb34-4b61-a7af-7dc0ceb3d113.webp",
       "ratio": 0.7501,
@@ -2224,7 +2298,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 124,
+      "size": 120,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -2247,7 +2321,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 58,
+      "rank": 60,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.21.webp",
       "ratio": 0.8,
@@ -2275,40 +2349,6 @@
         "l": 0.405,
         "cl": 0.198
       },
-      "cropLimits": null,
-      "lockedFullFrame": null,
-      "phoneFull": false,
-      "appliedCrop": null
-    },
-    {
-      "rank": 59,
-      "kind": "cf",
-      "id": "ef8a52e756d4b6d8ea4ef2c19db2a92f",
-      "ratio": 0.7498,
-      "href": "https://www.gast.studio",
-      "title": "№ 10",
-      "titleCustom": null,
-      "number": 10,
-      "px": 1080,
-      "wide": null,
-      "replaces": null,
-      "size": 100,
-      "sizeMin": null,
-      "phone": {
-        "size": null,
-        "full": false
-      },
-      "sizePhone": null,
-      "placementBlend": 20,
-      "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
-      "dominantColor": {
-        "h": 15,
-        "s": 0.68,
-        "l": 0.121,
-        "cl": 0.096
-      },
       "cropLimits": {
         "l": 0.05,
         "t": 0.05,
@@ -2320,7 +2360,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 60,
+      "rank": 61,
       "kind": "ci",
       "id": "migrated/1_Main_00057chrome8_0070.webp",
       "ratio": 0.8,
@@ -2359,7 +2399,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 61,
+      "rank": 62,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V28_0021-min.webp",
       "ratio": 0.8,
@@ -2380,7 +2420,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.592,
@@ -2398,7 +2438,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 62,
+      "rank": 63,
       "kind": "cf",
       "id": "a122c26f60e43626bde417c9ca22667f",
       "ratio": 2.3881,
@@ -2437,7 +2477,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 63,
+      "rank": 64,
       "kind": "ci",
       "id": "migrated/2024HNY.webp",
       "ratio": 1.225,
@@ -2468,10 +2508,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 2
+      }
     },
     {
-      "rank": 64,
+      "rank": 65,
       "kind": "ci",
       "id": "migrated/HAZY3_0070-min.webp",
       "ratio": 1.7778,
@@ -2482,7 +2525,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 105,
+      "size": 104,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -2510,7 +2553,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 65,
+      "rank": 66,
       "kind": "ci",
       "id": "STILL_HERO_GOLD_V2.16_yeg33y.png",
       "ratio": 0.8,
@@ -2549,7 +2592,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 66,
+      "rank": 67,
       "kind": "ci",
       "id": "migrated/1_Main_0003-min.webp",
       "ratio": 0.8,
@@ -2560,7 +2603,7 @@
       "px": 1728,
       "wide": null,
       "replaces": null,
-      "size": 132,
+      "size": 129,
       "sizeMin": 92,
       "phone": {
         "size": null,
@@ -2588,7 +2631,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 67,
+      "rank": 68,
       "kind": "cf",
       "id": "63a7569154c2c9e2e3d55565136ce5be",
       "ratio": 1,
@@ -2627,7 +2670,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 68,
+      "rank": 69,
       "kind": "gi",
       "id": "ap-still-20-golddark-v02-3b266591.jpg",
       "ratio": 0.8,
@@ -2666,45 +2709,6 @@
       "appliedCrop": null
     },
     {
-      "rank": 69,
-      "kind": "cf",
-      "id": "bf5e43077647de52532af2f2580d773c",
-      "ratio": 0.8,
-      "href": "https://www.gast.studio/store",
-      "title": "№ 16",
-      "titleCustom": null,
-      "number": 16,
-      "px": 480,
-      "wide": null,
-      "replaces": null,
-      "size": 99,
-      "sizeMin": null,
-      "phone": {
-        "size": null,
-        "full": false
-      },
-      "sizePhone": null,
-      "placementBlend": 20,
-      "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
-      "dominantColor": {
-        "h": 45,
-        "s": 0.11,
-        "l": 0.336,
-        "cl": 0.526
-      },
-      "cropLimits": {
-        "l": 0.10246083739287237,
-        "t": 0.05,
-        "r": 0.10246083739287237,
-        "b": 0.05
-      },
-      "lockedFullFrame": false,
-      "phoneFull": false,
-      "appliedCrop": null
-    },
-    {
       "rank": 70,
       "kind": "cf",
       "id": "fe3c9af61a22a5172fd2ca4442c4fd7c",
@@ -2726,7 +2730,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "triadic",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 255,
         "s": 0.281,
@@ -2765,7 +2769,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "contrast",
       "dominantColor": {
         "h": 75,
         "s": 0.416,
@@ -2784,16 +2788,18 @@
     },
     {
       "rank": 72,
-      "kind": "cf",
-      "id": "c169b214da296565532811e8105ba5df",
+      "kind": "gv",
+      "id": "scroll-18d4e2cb",
       "ratio": 0.5624,
       "href": "https://www.gast.studio/work/floyd",
       "title": "Floyd",
       "titleCustom": null,
       "number": null,
-      "px": 240,
+      "px": 1080,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:c169b214da296565532811e8105ba5df"
+      ],
       "size": 176,
       "sizeMin": 152,
       "phone": {
@@ -2809,15 +2815,15 @@
         "h": 195,
         "s": 0.421,
         "l": 0.647,
-        "cl": 0.79
+        "cl": 0.807
       },
       "cropLimits": {
-        "l": 0.05,
-        "t": 0.05,
-        "r": 0.05,
-        "b": 0.05
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
       },
-      "lockedFullFrame": false,
+      "lockedFullFrame": true,
       "phoneFull": false,
       "appliedCrop": null
     },
@@ -2843,7 +2849,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 75,
         "s": 0.523,
@@ -2898,8 +2904,8 @@
       "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "Y",
-        "pct": 10
+        "axis": "X",
+        "pct": 6
       }
     },
     {
@@ -2938,45 +2944,6 @@
     },
     {
       "rank": 76,
-      "kind": "cf",
-      "id": "d5b819dba573fb240dd2ac0ecf8e2c3d",
-      "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 23",
-      "titleCustom": null,
-      "number": 23,
-      "px": 480,
-      "wide": null,
-      "replaces": null,
-      "size": 104,
-      "sizeMin": null,
-      "phone": {
-        "size": null,
-        "full": false
-      },
-      "sizePhone": null,
-      "placementBlend": 20,
-      "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
-      "dominantColor": {
-        "h": 225,
-        "s": 0.234,
-        "l": 0.033,
-        "cl": 0.017
-      },
-      "cropLimits": {
-        "l": 0.05,
-        "t": 0.05,
-        "r": 0.05,
-        "b": 0.05
-      },
-      "lockedFullFrame": false,
-      "phoneFull": false,
-      "appliedCrop": null
-    },
-    {
-      "rank": 77,
       "kind": "ci",
       "id": "migrated/1_Main_0002578_0110.webp",
       "ratio": 1.25,
@@ -3012,44 +2979,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 3
+      }
     },
     {
-      "rank": 78,
-      "kind": "ci",
-      "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0018.16.webp",
-      "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 25",
-      "titleCustom": null,
-      "number": 25,
-      "px": 720,
-      "wide": null,
-      "replaces": null,
-      "size": 99,
-      "sizeMin": null,
-      "phone": {
-        "size": null,
-        "full": false
-      },
-      "sizePhone": null,
-      "placementBlend": 20,
-      "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
-      "dominantColor": {
-        "h": 345,
-        "s": 0.542,
-        "l": 0.592,
-        "cl": 0.599
-      },
-      "cropLimits": null,
-      "lockedFullFrame": null,
-      "phoneFull": false,
-      "appliedCrop": null
-    },
-    {
-      "rank": 79,
+      "rank": 77,
       "kind": "gv",
       "id": "football-at-its-most-radiant-rises-from-cae9e6c0",
       "ratio": 0.5625,
@@ -3062,7 +2998,7 @@
       "replaces": [
         "cf:60873ca651c5d1bb7edbb476f9e926a7"
       ],
-      "size": 150,
+      "size": 144,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3090,7 +3026,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 80,
+      "rank": 78,
       "kind": "ci",
       "id": "image_12_-min_npynpy.webp",
       "ratio": 0.7916,
@@ -3124,7 +3060,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 81,
+      "rank": 79,
       "kind": "cf",
       "id": "ce6870e1c413d7e8bce8e2b445e203c8",
       "ratio": 0.8,
@@ -3135,7 +3071,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 123,
+      "size": 110,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3158,7 +3094,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 82,
+      "rank": 80,
       "kind": "cf",
       "id": "82eb22eee80bd37203ee3224d30b167a",
       "ratio": 2.3881,
@@ -3197,7 +3133,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 83,
+      "rank": 81,
       "kind": "cf",
       "id": "f039f627c65607c0d5dfcae2f771162c",
       "ratio": 0.5567,
@@ -3236,7 +3172,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 84,
+      "rank": 82,
       "kind": "gi",
       "id": "ap-still-06-urwerk-v02-94d239d5.jpg",
       "ratio": 0.8,
@@ -3275,7 +3211,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 85,
+      "rank": 83,
       "kind": "ci",
       "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0017.10.webp",
       "ratio": 1,
@@ -3314,7 +3250,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 86,
+      "rank": 84,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.41.50.webp",
       "ratio": 0.7203,
@@ -3325,7 +3261,7 @@
       "px": 922,
       "wide": null,
       "replaces": null,
-      "size": 104,
+      "size": 103,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3345,23 +3281,22 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 87,
-      "kind": "cf",
-      "id": "e55674df7e981c1c69d34c71712e0f18",
+      "rank": 85,
+      "kind": "gv",
+      "id": "pile-wheels-c029aefe",
       "ratio": 0.5624,
       "href": "https://www.gast.studio/work/floyd",
       "title": "Floyd",
       "titleCustom": null,
       "number": null,
-      "px": 480,
+      "px": 1080,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:e55674df7e981c1c69d34c71712e0f18"
+      ],
       "size": 98,
       "sizeMin": null,
       "phone": {
@@ -3377,15 +3312,20 @@
         "h": 195,
         "s": 0.536,
         "l": 0.296,
-        "cl": 0.585
+        "cl": 0.604
       },
-      "cropLimits": null,
-      "lockedFullFrame": null,
+      "cropLimits": {
+        "l": 0.05,
+        "t": 0.05,
+        "r": 0.05,
+        "b": 0.05
+      },
+      "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": null
     },
     {
-      "rank": 88,
+      "rank": 86,
       "kind": "ci",
       "id": "migrated/1_Main_00019_0287.webp",
       "ratio": 1.25,
@@ -3424,7 +3364,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 89,
+      "rank": 87,
       "kind": "cf",
       "id": "330d5b925bd188028e4262bd37fcbca8",
       "ratio": 0.8,
@@ -3435,7 +3375,7 @@
       "px": 864,
       "wide": null,
       "replaces": null,
-      "size": 97,
+      "size": 98,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3458,7 +3398,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 90,
+      "rank": 88,
       "kind": "cf",
       "id": "ccf4bf6263cfa35e54d79f11a9017a79",
       "ratio": 0.5625,
@@ -3494,13 +3434,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 4
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 91,
+      "rank": 89,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.46.webp",
       "ratio": 0.7164,
@@ -3539,7 +3476,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 92,
+      "rank": 90,
       "kind": "ci",
       "id": "migrated/1_Main_0006-min.webp",
       "ratio": 0.8,
@@ -3550,7 +3487,7 @@
       "px": 1728,
       "wide": null,
       "replaces": null,
-      "size": 110,
+      "size": 109,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3575,13 +3512,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 16
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 93,
+      "rank": 91,
       "kind": "ci",
       "id": "migrated/WIDE_SHOT_V0012.webp",
       "ratio": 1,
@@ -3602,7 +3536,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.679,
@@ -3620,7 +3554,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 94,
+      "rank": 92,
       "kind": "cf",
       "id": "531089980718723376c9e77b80fa901f",
       "ratio": 0.8859,
@@ -3631,7 +3565,7 @@
       "px": 1080,
       "wide": null,
       "replaces": null,
-      "size": 108,
+      "size": 107,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3656,10 +3590,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
-      "rank": 95,
+      "rank": 93,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-01-19_at_13.06.33.webp",
       "ratio": 0.9025,
@@ -3692,11 +3629,11 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "Y",
-        "pct": 7
+        "pct": 5
       }
     },
     {
-      "rank": 96,
+      "rank": 94,
       "kind": "cf",
       "id": "f1d4ea0a64f9151a4e0cbe17e581d38f",
       "ratio": 0.5627,
@@ -3717,7 +3654,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.323,
@@ -3732,13 +3669,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 10
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 97,
+      "rank": 95,
       "kind": "cf",
       "id": "120243250f5a0b59adcab770048374d5",
       "ratio": 1.7778,
@@ -3759,7 +3693,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.693,
@@ -3776,11 +3710,11 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "X",
-        "pct": 6
+        "pct": 10
       }
     },
     {
-      "rank": 98,
+      "rank": 96,
       "kind": "ci",
       "id": "migrated/original_6e9c073b211067a23ea41fb8a9509bad.webp",
       "ratio": 0.8,
@@ -3814,7 +3748,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 99,
+      "rank": 97,
       "kind": "cf",
       "id": "5512b2118861edd87e423f864ea58776",
       "ratio": 1,
@@ -3835,7 +3769,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 165,
         "s": 0.175,
@@ -3853,7 +3787,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 100,
+      "rank": 98,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_20.55.00.webp",
       "ratio": 0.9243,
@@ -3864,7 +3798,7 @@
       "px": 1782,
       "wide": null,
       "replaces": null,
-      "size": 74,
+      "size": 73,
       "sizeMin": 40,
       "phone": {
         "size": null,
@@ -3874,7 +3808,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 195,
         "s": 0.23,
@@ -3892,7 +3826,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 101,
+      "rank": 99,
       "kind": "cf",
       "id": "deac5e160f8b284b82819661000de6a3",
       "ratio": 0.7747,
@@ -3903,7 +3837,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 96,
+      "size": 97,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3923,10 +3857,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 5
+      }
     },
     {
-      "rank": 102,
+      "rank": 100,
       "kind": "cf",
       "id": "4c1c0df38f7d21ad3d1edb5e58d42f34",
       "ratio": 0.5625,
@@ -3937,7 +3874,7 @@
       "px": 720,
       "wide": null,
       "replaces": null,
-      "size": 109,
+      "size": 108,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3960,7 +3897,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 103,
+      "rank": 101,
       "kind": "ci",
       "id": "migrated/dfhf_20260211_160114_d37f7835-79a1-4cad-bb0e-d69faeb16bb7.webp",
       "ratio": 0.8327,
@@ -3971,7 +3908,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 136,
+      "size": 133,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -3999,7 +3936,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 104,
+      "rank": 102,
       "kind": "cf",
       "id": "fd44105d6b6854027288e50b610e898d",
       "ratio": 1.7778,
@@ -4010,7 +3947,7 @@
       "px": 640,
       "wide": null,
       "replaces": null,
-      "size": 107,
+      "size": 106,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4038,7 +3975,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 105,
+      "rank": 103,
       "kind": "cf",
       "id": "1217604806294aa354b0c40cf01034d1",
       "ratio": 1.7822,
@@ -4049,7 +3986,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 108,
+      "size": 106,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4077,7 +4014,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 106,
+      "rank": 104,
       "kind": "cf",
       "id": "272eb82ace434ba555498893d6128680",
       "ratio": 0.5625,
@@ -4116,7 +4053,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 107,
+      "rank": 105,
       "kind": "cf",
       "id": "ca8d4c3ddbdb3263eb4530fb497a4282",
       "ratio": 2.3881,
@@ -4155,7 +4092,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 108,
+      "rank": 106,
       "kind": "cf",
       "id": "3ad30f7e4be64a22ce240fe59cbed385",
       "ratio": 2.3881,
@@ -4194,7 +4131,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 109,
+      "rank": 107,
       "kind": "cf",
       "id": "087bf7ae370e09ffaf67fe9fe6e09ce3",
       "ratio": 1.0076,
@@ -4233,7 +4170,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 110,
+      "rank": 108,
       "kind": "ci",
       "id": "migrated/shot5_preview0000_2.webp",
       "ratio": 0.5625,
@@ -4244,7 +4181,7 @@
       "px": 2160,
       "wide": null,
       "replaces": null,
-      "size": 120,
+      "size": 108,
       "sizeMin": 54,
       "phone": {
         "size": null,
@@ -4269,13 +4206,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 111,
+      "rank": 109,
       "kind": "cf",
       "id": "98665499d46ed6af6c181f60ecb443d6",
       "ratio": 0.8,
@@ -4309,7 +4243,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 112,
+      "rank": 110,
       "kind": "cf",
       "id": "c20c6078424200edd39b6e62e41b56cf",
       "ratio": 0.5625,
@@ -4320,7 +4254,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 106,
+      "size": 104,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4345,10 +4279,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 5
+      }
     },
     {
-      "rank": 113,
+      "rank": 111,
       "kind": "cf",
       "id": "1cdb6734be3a16a530a23dfd12520c7f",
       "ratio": 0.7781,
@@ -4387,7 +4324,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 114,
+      "rank": 112,
       "kind": "cf",
       "id": "e6e4037cc77c35d32bfbdb7d9833f38d",
       "ratio": 2.3881,
@@ -4398,7 +4335,7 @@
       "px": 572,
       "wide": null,
       "replaces": null,
-      "size": 95,
+      "size": 96,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4423,10 +4360,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 12
+      }
     },
     {
-      "rank": 115,
+      "rank": 113,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_21.21.20.webp",
       "ratio": 1.1274,
@@ -4447,7 +4387,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "triadic",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.161,
@@ -4460,7 +4400,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 116,
+      "rank": 114,
       "kind": "ci",
       "id": "Lilith_Shot_01_Carl_v03_hq44pp.webp",
       "ratio": 2.3881,
@@ -4471,7 +4411,7 @@
       "px": 2500,
       "wide": null,
       "replaces": null,
-      "size": 85,
+      "size": 95,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4479,9 +4419,9 @@
       },
       "sizePhone": null,
       "placementBlend": 20,
-      "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "pool": false,
+      "placedAsFiller": false,
+      "colorHarmony": null,
       "dominantColor": {
         "h": 15,
         "s": 0.529,
@@ -4494,7 +4434,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 117,
+      "rank": 115,
       "kind": "ci",
       "id": "migrated/19.webp",
       "ratio": 0.5625,
@@ -4505,7 +4445,7 @@
       "px": 1440,
       "wide": null,
       "replaces": null,
-      "size": 84,
+      "size": 95,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4513,9 +4453,9 @@
       },
       "sizePhone": null,
       "placementBlend": 20,
-      "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "pool": false,
+      "placedAsFiller": false,
+      "colorHarmony": null,
       "dominantColor": {
         "h": 45,
         "s": 0.373,
@@ -4528,7 +4468,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 118,
+      "rank": 116,
       "kind": "cf",
       "id": "3b75da54b5b40dfdc9eb809fad4fb6e3",
       "ratio": 0.6,
@@ -4539,7 +4479,7 @@
       "px": 480,
       "wide": null,
       "replaces": null,
-      "size": 103,
+      "size": 102,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4562,18 +4502,18 @@
       "appliedCrop": null
     },
     {
-      "rank": 119,
-      "kind": "ci",
-      "id": "05_EXPRESSIVE_CHARACTER_SHOT_05_Carl_v003_1_oefco5.webp",
-      "ratio": 2.3894,
-      "href": "https://www.gast.studio",
-      "title": "№ 58",
+      "rank": 117,
+      "kind": "gv",
+      "id": "noodle-motion3-4ad0609d",
+      "ratio": 0.8,
+      "href": "",
+      "title": "№ 74",
       "titleCustom": null,
-      "number": 58,
-      "px": 1080,
+      "number": 74,
+      "px": 1536,
       "wide": null,
       "replaces": null,
-      "size": 83,
+      "size": 82,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -4583,12 +4523,12 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "neutral",
       "dominantColor": {
-        "h": 15,
-        "s": 0.961,
-        "l": 0.359,
-        "cl": 0.245
+        "h": 45,
+        "s": 0.033,
+        "l": 0.349,
+        "cl": 0.55
       },
       "cropLimits": {
         "l": 0.05,
