@@ -118,8 +118,11 @@ const ratio = (i: Img) => i.w / i.h;
 const webp = (id: string, i: Img) => `${DIR}${id}-${Math.min(1200, i.w)}.webp`;
 const set = (id: string, i: Img) => i.widths.map((w) => `${DIR}${id}-${w}.avif ${w}w`).join(', ');
 
+const sum = (row: Cell[]) => row.reduce((s, x) => s + ratio(infoOf(x)), 0);
+const isFit = (row: Cell[]) => row.some((c) => c.id === 'making-of');
+
 // Width of a cell as a share of the row, so browsers fetch the size they really need.
-const share = (row: Cell[], c: Cell) => ratio(infoOf(c)) / row.reduce((s, x) => s + ratio(infoOf(x)), 0);
+const share = (row: Cell[], c: Cell) => ratio(infoOf(c)) / sum(row);
 const sizes = (row: Cell[], c: Cell) => {
   const f = share(row, c);
   return `(max-width: 768px) ${c.full ? '95vw' : '48vw'}, (min-width: 2200px) ${Math.round(2088 * f)}px, ${(94 * f).toFixed(1)}vw`;
@@ -191,6 +194,18 @@ const jsonLd = {
     .work-cell video { inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); opacity: 0; transition: opacity 0.4s ease; }
     .work-cell.playing video { opacity: 1; }
 
+    /* Making-of row: never taller than the screen, so the captions in the film stay
+       visible. The film keeps its ratio, the still beside it fills what is left. */
+    @media (min-width: 769px) {
+      .work-row.fit {
+        --w: calc(min(100vw, 2200px) - 2 * clamp(10px, 3vw, 56px) - 10px);
+        --h: min(96vh, calc(var(--w) / var(--sum)));
+      }
+      .work-row.fit .work-cell { flex: 1 1 0; height: var(--h); aspect-ratio: auto; }
+      .work-row.fit .is-video { flex: none; width: calc(var(--h) * var(--r)); }
+      .work-row.fit .work-cell:not(.is-video) img { object-position: 50% 54%; } /* keeps the crown in */
+    }
+
     /* Credits */
     .work-writeup {
       max-width: 2200px;
@@ -251,7 +266,7 @@ const jsonLd = {
   <div class="ap">
     <div class="work-gallery">
       {rows.map((row, y) => (
-        <div class="work-row">
+        <div class:list={['work-row', { fit: isFit(row) }]} style={isFit(row) ? `--sum:${sum(row).toFixed(4)}` : undefined}>
           {row.map((c, x) => {
             const i = infoOf(c);
             // First row is on screen straight away: load it now, not lazily.
