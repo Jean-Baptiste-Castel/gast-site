@@ -1,5 +1,5 @@
 /* GAST — public homepage grid.
-   Read-only port of the Grid Lab v2.6 engine (CODE/home-grid/grid-lab_v2.6.html).
+   Read-only port of the Grid Lab engine (CODE/home-grid/grid-lab_v2.7.html).
    Renders /layout.json (written by the lab's 💾 Save) with the SAME packer:
    chaotic skyline + colour-aware pool filling, crop limits law, size ranges,
    phone pairing layout, hover titles with auto-contrast.
@@ -37,7 +37,7 @@
     return CLD + '/image/upload/' + (/\.png$/i.test(it.id) ? 'f_jpg,q_92,' : '') + 'w_' + w + '/' + it.id;
   }
   function clipOf(it) { /* the 2 films on Cloudinary: sized for the tile, no sound track */
-    var w = it._w * Math.min(2, window.devicePixelRatio || 1) > 760 ? 900 : 720;
+    var w = it._w * Math.min(2, window.devicePixelRatio || 1) > 900 ? 900 : 720;
     return CLD + '/video/upload/c_scale,w_' + w + ',h_' + 2 * Math.round(w / it.r / 2) + ',q_auto,vc_h264,ac_none/' + it.id;
   }
   function tinyOf(it) {
@@ -543,8 +543,10 @@
   /* ════ video loading: HLS muted/loop, lazy via IntersectionObserver ════ */
   function attachHls(v, src) {
     if (window.Hls && Hls.isSupported()) {
-      /* a small tile gets a small video: never more pixels than it can show */
-      var h = new Hls({ autoStartLoad: true, maxBufferLength: 8, capLevelToPlayerSize: true, maxDevicePixelRatio: 2 });
+      /* light on purpose: never more pixels than the tile can show, and only a few
+         seconds ahead (without maxBufferSize: 0 the player fetches the whole film at once) */
+      var h = new Hls({ autoStartLoad: true, capLevelToPlayerSize: true, maxDevicePixelRatio: 2,
+        maxBufferLength: 6, maxMaxBufferLength: 8, maxBufferSize: 0 });
       h.loadSource(src); h.attachMedia(v);
       h.on(Hls.Events.MANIFEST_PARSED, function () { v.play().catch(function () { }); });
       v._hls = h;
