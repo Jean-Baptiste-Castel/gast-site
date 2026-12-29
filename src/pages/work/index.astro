@@ -24,7 +24,9 @@ function coverUrl(slug: string): string | null {
   if (c.t === 'local') return c.id; /* gif served from this site (no size limit) */
   return null;
 }
-const nameOf = (s: string) => (s === 'floyd' ? 'Floyd' : (P[s]?.name || s));
+// Projects with their own .astro page (not generated from projects.json).
+const OWN: Record<string, string> = { floyd: 'Floyd', 'ap-royal-oak-15400-alyx': 'AP_RoyaleOak_15400_A-LYX' };
+const nameOf = (s: string) => OWN[s] || P[s]?.name || s;
 // 'cfvid' (Stream) and 'cvvid' (Cloudinary) covers render as real videos,
 // cropped by the tile (object-fit cover hides top/bottom), instead of gif thumbs.
 const entries = order.map((slug: string) => {

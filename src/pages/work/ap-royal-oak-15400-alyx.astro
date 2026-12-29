@@ -1,0 +1,343 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+import media from '../../data/ap-royal-oak-15400-alyx.json';
+
+// AP_RoyaleOak_15400_A-LYX. Built on the same page system as floyd.astro:
+// full-bleed rows, films that load and play only when near view, credits, pager.
+//
+// What is different from Floyd:
+//   - All media is self-hosted in public/media/ap-royal-oak-15400-alyx (no Cloudinary).
+//     Stills are 10-bit AVIF in 5 sizes with a light grain recipe, so the grey and
+//     black gradients do not band. A webp is there for old browsers.
+//   - Rows are justified: every cell keeps its own ratio, nothing is cropped on desktop.
+//   - On phones the rows dissolve into a 2-column grid: `full` spans both columns,
+//     everything else pairs up. Films have a lighter phone file, some in 4:5.
+//
+// To reorder, move the lines in `rows`. To remove a picture, delete its line.
+
+const NAME = 'AP_RoyaleOak_15400_A-LYX';
+const DIR = '/media/ap-royal-oak-15400-alyx/';
+const HOST = 'https://gast-studio.netlify.app';
+const DESCRIPTION =
+  'Photoreal CGI stills and films of the Audemars Piguet Royal Oak 15400 in its 1017 ALYX 9SM version: brushed steel, movement and clasp in macro. Concept and CGI by Gast Studio, Amsterdam.';
+
+type Opt = {
+  full?: boolean;   // phone: span both columns
+  m?: number;       // phone: ratio of the cell (default 4:5 for pairs, own ratio for full)
+};
+type Cell = { kind: 'still' | 'film'; id: string; alt: string } & Opt;
+
+const still = (id: string, alt: string, o: Opt = {}): Cell => ({ kind: 'still', id, alt, ...o });
+const film = (id: string, alt: string, o: Opt = {}): Cell => ({ kind: 'film', id, alt, full: true, ...o });
+
+const rows: Cell[][] = [
+  [
+    still('three-quarter', 'Royal Oak 15400 ALYX, three-quarter view of the brushed steel case and dial', { full: true }),
+    film('bracelet-to-dial', 'Royal Oak 15400 ALYX film, the watch tilts up from the bracelet to the dial as the light cuts to black'),
+    still('backlit', 'Royal Oak 15400 ALYX in silhouette, backlit, only the hands catching light'),
+  ],
+  [
+    still('front', 'Royal Oak 15400 ALYX, front view on pale grey'),
+    still('side', 'Royal Oak 15400 ALYX, side profile with the crown'),
+    still('caseback', 'Royal Oak 15400 ALYX caseback, gold rotor and movement under sapphire', { full: true }),
+  ],
+  [
+    film('clasp-closing', 'Royal Oak 15400 ALYX film, the ALYX rollercoaster clasp closing between two gold claws'),
+  ],
+  [
+    still('bracelet', 'Royal Oak 15400 ALYX bracelet seen from below the case'),
+    still('clasp-closed', 'Royal Oak 15400 ALYX from the back, clasp closed over the movement'),
+    still('clasp-detail', 'Open end of the ALYX clasp with gold claws and 1017-ALYX-9SM engraving'),
+  ],
+  [
+    still('dial-macro', 'Macro of the circular-brushed dial, applied AP logo and hands', { full: true }),
+    still('caseback-drops', 'Caseback macro with water drops, engraved gold rotor in low light', { full: true }),
+  ],
+  [
+    film('movement-rotation', 'Royal Oak 15400 ALYX film, the caseback turning while the gold rotor stays down'),
+    still('motion', 'Dial close-up in motion blur'),
+  ],
+  [
+    still('standing', 'Royal Oak 15400 ALYX standing on its bracelet on black, clasp visible behind'),
+    still('outline', 'Outline of the watch drawn by a thin rim light on black'),
+    still('low-key', 'Royal Oak 15400 ALYX in low-key light, dial emerging from black'),
+  ],
+  [
+    film('rim-light', 'Royal Oak 15400 ALYX film, a light travelling around the octagonal bezel in the dark', { m: 0.8 }),
+  ],
+  [
+    still('back-clasp-open', 'Royal Oak 15400 ALYX from the back in black steel, gold claws of the clasp'),
+    still('loop', 'Royal Oak 15400 ALYX seen through its closed bracelet, movement visible'),
+    still('crown-and-clasp', 'Crown with AP logo next to the ALYX clasp, numbered edition engraving'),
+  ],
+  [
+    still('crown-side', 'Royal Oak 15400 ALYX lying flat, crown and bezel facing the camera', { full: true }),
+    still('crown-macro', 'Macro of the hexagonal crown and polished bevel'),
+  ],
+  [
+    still('rotor-macro', 'Macro of the engraved gold rotor and Royal Oak caseback engraving', { full: true }),
+    still('movement-macro', 'Macro of the movement, bridges, jewels and gold rotor', { full: true }),
+  ],
+  [
+    still('spin', 'Royal Oak 15400 ALYX spinning, long-exposure motion blur'),
+    still('front-dark', 'Royal Oak 15400 ALYX, front view on midnight blue'),
+    still('crown-drops', 'Crown and caseback edge covered in water drops', { full: true }),
+  ],
+  [
+    still('side-drops', 'Side profile of the watch with water drops on brushed steel', { m: 0.568 }),
+    still('through-bracelet', 'Movement of the Royal Oak 15400 ALYX seen past the bracelet links', { full: true }),
+    still('caseback-rain', 'Full back of the watch in the rain, gold rotor', { m: 0.568 }),
+  ],
+  [
+    film('profile-light', 'Royal Oak 15400 ALYX film, light revealing the profile of the case line by line'),
+  ],
+  [
+    still('caseback-angle', 'Caseback at an angle, black steel and gold rotor', { full: true }),
+    still('caseback-straight', 'Caseback straight on, black steel and gold rotor'),
+    still('caseback-rotor', 'Caseback with the rotor turned, balance and gears visible'),
+  ],
+  [
+    still('silhouette', 'Black silhouette of the watch from the back, rotor glowing gold', { full: true }),
+    still('crown-back', 'Macro of the crown and case screws from the back', { full: true }),
+  ],
+  [
+    still('packshot-light', 'Royal Oak 15400 ALYX packshot on pale grey'),
+    still('clay', 'Clay render of the caseback and movement, modelled detail without materials', { full: true }),
+    still('packshot-black', 'Royal Oak 15400 ALYX packshot on black'),
+  ],
+];
+
+type Img = { w: number; h: number; widths: number[]; lq: string };
+type Film = Img & { phone: Img };
+const stills = media.stills as Record<string, Img>;
+const films = media.films as Record<string, Film>;
+
+const infoOf = (c: Cell): Img => {
+  const i = c.kind === 'film' ? films[c.id] : stills[c.id];
+  if (!i) throw new Error(`[ap-royal-oak] no media data for "${c.id}"`);
+  return i;
+};
+const ratio = (i: Img) => i.w / i.h;
+const set = (id: string, i: Img) => i.widths.map((w) => `${DIR}${id}-${w}.avif ${w}w`).join(', ');
+
+// Width of a cell as a share of the row, so browsers fetch the size they really need.
+const share = (row: Cell[], c: Cell) => ratio(infoOf(c)) / row.reduce((s, x) => s + ratio(infoOf(x)), 0);
+const sizes = (row: Cell[], c: Cell) => {
+  const f = share(row, c);
+  return `(max-width: 768px) ${c.full ? '95vw' : '48vw'}, (min-width: 2200px) ${Math.round(2088 * f)}px, ${(94 * f).toFixed(1)}vw`;
+};
+const vars = (c: Cell) => {
+  const i = infoOf(c);
+  const own = c.kind === 'film' ? ratio((i as Film).phone) : ratio(i);
+  const m = c.m ?? (c.full ? own : 0.8);
+  return `--r:${ratio(i).toFixed(4)};--m:${m.toFixed(4)};background-image:url(${i.lq})`;
+};
+
+const cover = `${HOST}${DIR}three-quarter-1200.webp`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  name: NAME,
+  description: DESCRIPTION,
+  url: 'https://www.gast.studio/work/ap-royal-oak-15400-alyx',
+  image: cover,
+  about: { '@type': 'Thing', name: 'Audemars Piguet Royal Oak 15400, 1017 ALYX 9SM' },
+  creator: { '@type': 'Organization', name: 'Gast Studio', url: 'https://www.gast.studio' },
+};
+---
+
+<BaseLayout title={NAME} activePage="work">
+  <Fragment slot="head">
+    <meta name="description" content={DESCRIPTION} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gast Studio" />
+    <meta property="og:title" content={NAME} />
+    <meta property="og:description" content={DESCRIPTION} />
+    <meta property="og:image" content={cover} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </Fragment>
+
+  <style>
+    /* Break out of the centered .page wrapper so the gallery runs near the edges. */
+    .ap { width: 100vw; margin-left: calc(50% - 50vw); }
+
+    .work-gallery {
+      max-width: 2200px;
+      margin: 0 auto;
+      padding: clamp(8px, 2vw, 32px) clamp(10px, 3vw, 56px) 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    /* Justified row: cells share one height, widths follow their ratios. */
+    .work-row { display: flex; gap: 10px; }
+    .work-cell {
+      position: relative;
+      flex: var(--r) 1 0;
+      aspect-ratio: var(--r);
+      overflow: hidden;
+      background: #141414 center / cover no-repeat;
+    }
+    .work-cell img,
+    .work-cell video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: 0;
+      display: block;
+    }
+    .work-cell video { opacity: 0; transition: opacity 0.4s ease; }
+    .work-cell.playing video { opacity: 1; }
+
+    /* Credits */
+    .work-writeup {
+      max-width: 2200px;
+      margin: 0 auto;
+      padding: clamp(64px, 9vw, 150px) clamp(10px, 3vw, 56px) 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .label { font-size: 11px; line-height: 1.3; color: var(--body); }
+
+    /* Project pager */
+    .work-pager {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      max-width: 2200px;
+      margin: 0 auto;
+      padding: clamp(64px, 11vw, 170px) clamp(10px, 3vw, 56px);
+    }
+    .pager-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      font-size: clamp(26px, 4.2vw, 44px);
+      line-height: 1;
+      color: var(--headline);
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .pager-link:hover { opacity: 0.55; }
+    .pager-chev { width: 0.5em; height: 0.5em; flex: none; }
+
+    /* Phone: rows dissolve into one 2-column grid. `dense` closes any gap. */
+    @media (max-width: 768px) {
+      .work-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-auto-flow: row dense;
+        gap: 6px;
+      }
+      .work-row { display: contents; }
+      .work-cell { aspect-ratio: var(--m); }
+      .work-cell.full { grid-column: span 2; }
+      .pager-link { font-size: 24px; }
+    }
+  </style>
+
+  <script is:inline>
+    // If a browser cannot read an AVIF, drop the AVIF sources: it then loads the webp.
+    document.addEventListener('error', function (e) {
+      var i = e.target, p = i && i.tagName === 'IMG' && i.parentNode;
+      if (!p || p.tagName !== 'PICTURE') return;
+      p.querySelectorAll('source').forEach(function (s) { s.remove(); });
+    }, true);
+  </script>
+
+  <div class="ap">
+    <div class="work-gallery">
+      {rows.map((row, y) => (
+        <div class="work-row">
+          {row.map((c, x) => {
+            const i = infoOf(c);
+            // First row is on screen straight away: load it now, not lazily.
+            const now = y === 0;
+            const load = { loading: now ? 'eager' : 'lazy', decoding: 'async', fetchpriority: now && x === 0 ? 'high' : undefined } as const;
+            if (c.kind === 'still') {
+              return (
+                <div class:list={['work-cell', { full: c.full }]} style={vars(c)}>
+                  <picture>
+                    <source type="image/avif" srcset={set(c.id, i)} sizes={sizes(row, c)} />
+                    <img src={`${DIR}${c.id}-1200.webp`} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
+                  </picture>
+                </div>
+              );
+            }
+            const p = (i as Film).phone;
+            return (
+              <div class:list={['work-cell', 'is-video', { full: c.full }]} style={vars(c)}>
+                <picture>
+                  <source media="(max-width: 768px)" type="image/avif" srcset={set(`${c.id}-phone`, p)} sizes="95vw" />
+                  <source type="image/avif" srcset={set(c.id, i)} sizes={sizes(row, c)} />
+                  <img src={`${DIR}${c.id}-1200.webp`} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
+                </picture>
+                <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"
+                  data-src={`${DIR}${c.id}.mp4`} data-src-phone={`${DIR}${c.id}-phone.mp4`}></video>
+              </div>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+
+    <section class="work-writeup">
+      <span class="label">{NAME}</span>
+      <span class="label">Concept &amp; CGI: Gast Studio</span>
+    </section>
+
+    <nav class="work-pager">
+      <a class="pager-link" href="https://www.gast.studio/work/floyd">
+        Floyd
+        <svg class="pager-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 5 16 12 9 19"/></svg>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    // Films: load and play only near view, pause when out of view.
+    // The poster stays until frames are really playing, so a phone in low power
+    // mode (autoplay blocked) shows a clean still. A tap plays it.
+    const cells = document.querySelectorAll<HTMLElement>('.work-cell.is-video');
+    const phone = window.matchMedia('(max-width: 768px)');
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const play = (cell: HTMLElement) => {
+      const v = cell.querySelector('video') as HTMLVideoElement;
+      const src = (phone.matches ? v.dataset.srcPhone : v.dataset.src) || '';
+      if (v.getAttribute('src') !== src) {
+        cell.classList.remove('playing');
+        v.muted = true;
+        v.src = src;
+      }
+      v.play().catch(() => {});
+    };
+
+    cells.forEach((cell) => {
+      const v = cell.querySelector('video') as HTMLVideoElement;
+      v.addEventListener('playing', () => cell.classList.add('playing'));
+      cell.addEventListener('click', () => { if (v.paused) play(cell); });
+    });
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          const cell = e.target as HTMLElement;
+          if (e.isIntersecting) {
+            if (!calm.matches) play(cell);
+          } else {
+            (cell.querySelector('video') as HTMLVideoElement).pause();
+          }
+        });
+      }, { rootMargin: '300px 0px' });
+      cells.forEach((c) => io.observe(c));
+    } else {
+      cells.forEach(play);
+    }
+  </script>
+</BaseLayout>

@@ -1,5 +1,6 @@
 {
  "order": [
+  "ap-royal-oak-15400-alyx",
   "floyd",
   "swarovski-x-ariana-grande",
   "hermes",
@@ -1758,6 +1759,10 @@
   }
  },
  "covers": {
+  "ap-royal-oak-15400-alyx": {
+   "t": "local",
+   "id": "/covers/cover_ap_royal_oak.gif"
+  },
   "floyd": {
    "t": "clgif",
    "id": "migrated/cover_floyd_gif"
