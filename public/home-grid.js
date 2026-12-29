@@ -9,6 +9,10 @@
 (function () {
   'use strict';
 
+  /* folder this file is served from: lets the same grid run on the new site
+     and inside the Squarespace homepage */
+  var BASE = ((document.currentScript && document.currentScript.src) || '/').replace(/[?#].*$/, '').replace(/[^\/]*$/, '');
+
   var CFU = 'https://customer-p97i3zrfuq59b5ur.cloudflarestream.com';
   var CLD = 'https://res.cloudinary.com/dvyflhlls';
   var POOL_T = 0.86;
@@ -78,16 +82,16 @@
     var m = h.match(/^https?:\/\/(www\.)?gast\.studio(\/[^\s]*)?$/i);
     if (m) {
       var path = m[2] || '/';
-      /* store lives on Shopify now */
-      if (path.indexOf('/store') === 0) return 'https://vbxikz-33.myshopify.com';
+      /* the shop is still on Squarespace (the Shopify store is closed) */
+      if (path.indexOf('/store') === 0 && !/(^|\.)gast\.studio$/i.test(location.hostname)) return 'https://www.gast.studio' + path;
       return path;
     }
     return h;
   }
   function isExternal(h) { return /^https?:\/\//i.test(h); }
   function titleOf(it) {
-    if (it.ttl) return it.ttl;
-    if (it.num) return '№ ' + it.num;
+    /* pieces without a project name carry "№ 12" in Grid Lab: visitors see nothing */
+    if (it.ttl && !/^№\s*\d+$/.test(it.ttl)) return it.ttl;
     return '';
   }
 
@@ -577,7 +581,17 @@
         img.alt = titleOf(it) || '';
         img.src = it.k === 'ci' ? bigOf(it) : thumbOf(it);
         img.onload = function () { el.classList.add('ld'); };
-        img.onerror = function () { el.classList.add('err'); };
+        img.onerror = function () {
+          /* clips shorter than 2 s have no still at 2 s: use their first frame */
+          if (it.k === 'cf' && !img._first) {
+            img._first = true;
+            var first = CFU + '/' + it.id + '/thumbnails/thumbnail.jpg?time=0s&width=';
+            el.style.backgroundImage = 'url("' + first + '48")';
+            img.src = first + '640';
+            return;
+          }
+          el.classList.add('err');
+        };
         el.appendChild(img);
         el.style.backgroundImage = 'url("' + tinyOf(it) + '")';
         var isVid = it.k === 'cf' || it.k === 'cv';
@@ -636,7 +650,7 @@
   }
 
   /* ════ boot ════ */
-  fetch('/layout.json', { cache: 'no-cache' })
+  fetch(BASE + 'layout.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error('layout.json ' + r.status); return r.json(); })
     .then(function (d) {
       state.dens = d.density || 100;
