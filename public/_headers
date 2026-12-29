@@ -1,2 +1,7 @@
 /layout.json
   Access-Control-Allow-Origin: *
+
+# Fast project pages: gast.studio shows them at its own address
+# (Squarespace > Code Injection > Header), so it has to be allowed to read them.
+/work/*
+  Access-Control-Allow-Origin: *

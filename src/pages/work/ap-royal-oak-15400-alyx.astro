@@ -21,6 +21,8 @@ import media from '../../data/ap-royal-oak-15400-alyx.json';
 const NAME = 'AP RoyaleOak 15400 A-LYX';
 const DIR = '/media/ap-royal-oak-15400-alyx/';
 const HOST = 'https://gast-studio.netlify.app';
+// The address visitors see. Squarespace shows this page there (header Code Injection).
+const PAGE_URL = 'https://www.gast.studio/work/ap-royal-oak-15400-alyx';
 const DESCRIPTION =
   'Photoreal CGI stills and films of the Audemars Piguet Royal Oak 15400 in its 1017 ALYX 9SM version: brushed steel, movement and clasp in macro. Concept and CGI by Gast Studio, Amsterdam.';
 
@@ -140,7 +142,7 @@ const jsonLd = {
   '@type': 'CreativeWork',
   name: NAME,
   description: DESCRIPTION,
-  url: 'https://www.gast.studio/work/ap-royal-oak-15400-alyx',
+  url: PAGE_URL,
   image: cover,
   about: { '@type': 'Thing', name: 'Audemars Piguet Royal Oak 15400, 1017 ALYX 9SM' },
   creator: { '@type': 'Organization', name: 'Gast Studio', url: 'https://www.gast.studio' },
@@ -150,9 +152,11 @@ const jsonLd = {
 <BaseLayout title={NAME} activePage="work">
   <Fragment slot="head">
     <meta name="description" content={DESCRIPTION} />
+    <link rel="canonical" href={PAGE_URL} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gast Studio" />
     <meta property="og:title" content={NAME} />
+    <meta property="og:url" content={PAGE_URL} />
     <meta property="og:description" content={DESCRIPTION} />
     <meta property="og:image" content={cover} />
     <meta name="twitter:card" content="summary_large_image" />
