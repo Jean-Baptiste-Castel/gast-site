@@ -1,6 +1,6 @@
 {
   "version": "gridlab-2.9",
-  "saved": "2026-12-29T22:50:34.634Z",
+  "saved": "2026-12-29T23:03:46.234Z",
   "density": 126,
   "colorAssist": true,
   "cropPolicy": "auto-minimal (max 10% per axis) unless per-image limits or lock",
@@ -481,10 +481,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
       "rank": 13,
@@ -610,16 +607,18 @@
     },
     {
       "rank": 16,
-      "kind": "cf",
-      "id": "a676d157aa4659250a8f85627ebbd783",
+      "kind": "gv",
+      "id": "deconstruct-sound-49e2fdca",
       "ratio": 0.8,
       "href": "https://www.gast.studio/store/p/twigs-bowl",
       "title": "Twigs Bowl",
       "titleCustom": null,
       "number": null,
-      "px": 480,
+      "px": 1536,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:a676d157aa4659250a8f85627ebbd783"
+      ],
       "size": 109,
       "sizeMin": 88,
       "phone": {
@@ -635,7 +634,7 @@
         "h": 15,
         "s": 0.036,
         "l": 0.825,
-        "cl": 0.855
+        "cl": 0.848
       },
       "cropLimits": {
         "l": 0.09104821644498184,
@@ -645,10 +644,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 46
-      }
+      "appliedCrop": null
     },
     {
       "rank": 17,
@@ -729,10 +725,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 19,
@@ -746,7 +739,7 @@
       "px": 1920,
       "wide": null,
       "replaces": null,
-      "size": 124,
+      "size": 136,
       "sizeMin": null,
       "phone": {
         "size": null,
@@ -771,7 +764,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
       "rank": 20,
@@ -1402,23 +1398,22 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 9
-      }
+      "appliedCrop": null
     },
     {
       "rank": 36,
-      "kind": "cf",
-      "id": "359246fffb56e6e7a6ea4eb99a3f4dc7",
-      "ratio": 1.7751,
+      "kind": "gv",
+      "id": "hero-reel-v020-3-9a9295ec",
+      "ratio": 0.5625,
       "href": "https://www.gast.studio/work/other",
       "title": "Other",
       "titleCustom": null,
       "number": null,
-      "px": 426,
+      "px": 1080,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:359246fffb56e6e7a6ea4eb99a3f4dc7"
+      ],
       "size": 169,
       "sizeMin": null,
       "phone": {
@@ -1432,9 +1427,9 @@
       "colorHarmony": null,
       "dominantColor": {
         "h": 225,
-        "s": 0.635,
-        "l": 0.884,
-        "cl": 0.992
+        "s": 0.034,
+        "l": 0.93,
+        "cl": 0.958
       },
       "cropLimits": {
         "l": 0.05,
@@ -1642,7 +1637,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 9
+      }
     },
     {
       "rank": 42,
@@ -1666,7 +1664,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "contrast",
       "dominantColor": {
         "h": 15,
         "s": 0.256,
@@ -1877,6 +1875,45 @@
     },
     {
       "rank": 48,
+      "kind": "gv",
+      "id": "all-the-grapes-202510081205-eboy3-e0d7c79c",
+      "ratio": 0.5625,
+      "href": "",
+      "title": "№ 76",
+      "titleCustom": null,
+      "number": 76,
+      "px": 720,
+      "wide": null,
+      "replaces": null,
+      "size": 80,
+      "sizeMin": null,
+      "phone": {
+        "size": null,
+        "full": false
+      },
+      "sizePhone": null,
+      "placementBlend": 20,
+      "pool": true,
+      "placedAsFiller": true,
+      "colorHarmony": "neutral",
+      "dominantColor": {
+        "h": 15,
+        "s": 0.07,
+        "l": 0.761,
+        "cl": 0.875
+      },
+      "cropLimits": {
+        "l": 0.05,
+        "t": 0.19451735772433973,
+        "r": 0.05,
+        "b": 0.19451735772433973
+      },
+      "lockedFullFrame": false,
+      "phoneFull": false,
+      "appliedCrop": null
+    },
+    {
+      "rank": 49,
       "kind": "cf",
       "id": "c82d00ad05a644dd493a41690d058ecf",
       "ratio": 0.8,
@@ -1915,7 +1952,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 49,
+      "rank": 50,
       "kind": "ci",
       "id": "migrated/1_Main_00057RED2_0054.webp",
       "ratio": 0.8,
@@ -1951,10 +1988,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 17
+      }
     },
     {
-      "rank": 50,
+      "rank": 51,
       "kind": "ci",
       "id": "image_22_1_-min_dxgnk8.webp",
       "ratio": 0.787,
@@ -1993,7 +2033,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "kind": "ci",
       "id": "migrated/25401a28-bc96-4a2ff7-822e-b684a555d4a3.webp",
       "ratio": 0.5625,
@@ -2029,10 +2069,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 7
+      }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "kind": "ci",
       "id": "migrated/68.webp",
       "ratio": 0.8,
@@ -2066,7 +2109,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 53,
+      "rank": 54,
       "kind": "ci",
       "id": "migrated/original_3a549f5fcc24ff22e6c620e51064f80a.webp",
       "ratio": 0.6667,
@@ -2105,9 +2148,9 @@
       "appliedCrop": null
     },
     {
-      "rank": 54,
-      "kind": "cf",
-      "id": "e6fdefee846fcb351fc3db3bdf42a49b",
+      "rank": 55,
+      "kind": "gv",
+      "id": "anim-fix-c5a45b4f",
       "ratio": 1.7778,
       "href": "https://www.gast.studio/store/p/twigs-bowl",
       "title": "Twigs Bowl",
@@ -2115,7 +2158,9 @@
       "number": null,
       "px": 1280,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:e6fdefee846fcb351fc3db3bdf42a49b"
+      ],
       "size": 100,
       "sizeMin": null,
       "phone": {
@@ -2131,7 +2176,7 @@
         "h": 15,
         "s": 0.026,
         "l": 0.756,
-        "cl": 0.86
+        "cl": 0.837
       },
       "cropLimits": {
         "l": 0.15468425252375306,
@@ -2144,7 +2189,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 55,
+      "rank": 56,
       "kind": "ci",
       "id": "migrated/original_5d62c0cd17ba4b0950b1a7fe63145ed1.webp",
       "ratio": 1.7778,
@@ -2182,11 +2227,11 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "X",
-        "pct": 43
+        "pct": 8
       }
     },
     {
-      "rank": 56,
+      "rank": 57,
       "kind": "cf",
       "id": "2cdf7ef7d56cfece6f87733403dca491",
       "ratio": 0.8,
@@ -2225,7 +2270,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 57,
+      "rank": 58,
       "kind": "cf",
       "id": "1854113bd7c7141c4ccdc68abe466265",
       "ratio": 0.5624,
@@ -2264,7 +2309,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 58,
+      "rank": 59,
       "kind": "cf",
       "id": "c3058f4aebe5964e306115fcba27831f",
       "ratio": 1,
@@ -2303,7 +2348,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 59,
+      "rank": 60,
       "kind": "ci",
       "id": "migrated/941c47af-cb34-4b61-a7af-7dc0ceb3d113.webp",
       "ratio": 0.7501,
@@ -2337,7 +2382,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 60,
+      "rank": 61,
       "kind": "gi",
       "id": "chrome-445ea2d1.jpg",
       "ratio": 0.8,
@@ -2376,7 +2421,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 61,
+      "rank": 62,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.21.webp",
       "ratio": 0.8,
@@ -2415,7 +2460,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 62,
+      "rank": 63,
       "kind": "ci",
       "id": "migrated/1_Main_00057chrome8_0070.webp",
       "ratio": 0.8,
@@ -2454,7 +2499,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 63,
+      "rank": 64,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V28_0021-min.webp",
       "ratio": 0.8,
@@ -2475,7 +2520,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.592,
@@ -2490,13 +2535,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 14
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 64,
+      "rank": 65,
       "kind": "cf",
       "id": "a122c26f60e43626bde417c9ca22667f",
       "ratio": 2.3881,
@@ -2535,7 +2577,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 65,
+      "rank": 66,
       "kind": "ci",
       "id": "migrated/2024HNY.webp",
       "ratio": 1.225,
@@ -2566,13 +2608,10 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 66,
+      "rank": 67,
       "kind": "ci",
       "id": "migrated/HAZY3_0070-min.webp",
       "ratio": 1.7778,
@@ -2608,10 +2647,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
-      "rank": 67,
+      "rank": 68,
       "kind": "ci",
       "id": "STILL_HERO_GOLD_V2.16_yeg33y.png",
       "ratio": 0.8,
@@ -2650,7 +2692,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 68,
+      "rank": 69,
       "kind": "ci",
       "id": "migrated/1_Main_0003-min.webp",
       "ratio": 0.8,
@@ -2689,7 +2731,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 69,
+      "rank": 70,
       "kind": "cf",
       "id": "63a7569154c2c9e2e3d55565136ce5be",
       "ratio": 1,
@@ -2725,10 +2767,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 13
+      }
     },
     {
-      "rank": 70,
+      "rank": 71,
       "kind": "gi",
       "id": "ap-still-20-golddark-v02-3b266591.jpg",
       "ratio": 0.8,
@@ -2767,7 +2812,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 71,
+      "rank": 72,
       "kind": "cf",
       "id": "fe3c9af61a22a5172fd2ca4442c4fd7c",
       "ratio": 2.2594,
@@ -2803,10 +2848,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
-      "rank": 72,
+      "rank": 73,
       "kind": "ci",
       "id": "migrated/1_Main_00008_00002.webp",
       "ratio": 1.7776,
@@ -2827,7 +2875,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "contrast",
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 75,
         "s": 0.416,
@@ -2845,7 +2893,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 73,
+      "rank": 74,
       "kind": "gv",
       "id": "scroll-18d4e2cb",
       "ratio": 0.5624,
@@ -2886,7 +2934,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 74,
+      "rank": 75,
       "kind": "cf",
       "id": "e423fff2bd040231d5b67c7d472d2b6a",
       "ratio": 0.8,
@@ -2925,7 +2973,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 75,
+      "rank": 76,
       "kind": "ci",
       "id": "migrated/1_Main_00057.5.webp",
       "ratio": 0.8,
@@ -2964,7 +3012,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 76,
+      "rank": 77,
       "kind": "cf",
       "id": "c08cefed679eaec37f8d4ec9ab23b0da",
       "ratio": 1.7778,
@@ -2998,7 +3046,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 77,
+      "rank": 78,
       "kind": "ci",
       "id": "migrated/1_Main_0002578_0110.webp",
       "ratio": 1.25,
@@ -3037,7 +3085,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 78,
+      "rank": 79,
       "kind": "gv",
       "id": "football-at-its-most-radiant-rises-from-cae9e6c0",
       "ratio": 0.5625,
@@ -3078,7 +3126,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 79,
+      "rank": 80,
       "kind": "ci",
       "id": "image_12_-min_npynpy.webp",
       "ratio": 0.7916,
@@ -3109,10 +3157,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
-      "rank": 80,
+      "rank": 81,
       "kind": "cf",
       "id": "ce6870e1c413d7e8bce8e2b445e203c8",
       "ratio": 0.8,
@@ -3146,7 +3197,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 81,
+      "rank": 82,
       "kind": "cf",
       "id": "82eb22eee80bd37203ee3224d30b167a",
       "ratio": 2.3881,
@@ -3166,8 +3217,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
+      "placedAsFiller": true,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 255,
         "s": 0.378,
@@ -3185,7 +3236,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 82,
+      "rank": 83,
       "kind": "cf",
       "id": "f039f627c65607c0d5dfcae2f771162c",
       "ratio": 0.5567,
@@ -3221,10 +3272,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 10
+      }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "kind": "gi",
       "id": "ap-still-06-urwerk-v02-94d239d5.jpg",
       "ratio": 0.8,
@@ -3263,7 +3317,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 84,
+      "rank": 85,
       "kind": "ci",
       "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0017.10.webp",
       "ratio": 1,
@@ -3302,7 +3356,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 85,
+      "rank": 86,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.41.50.webp",
       "ratio": 0.7203,
@@ -3333,10 +3387,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
-      "rank": 86,
+      "rank": 87,
       "kind": "gv",
       "id": "pile-wheels-c029aefe",
       "ratio": 0.5624,
@@ -3377,7 +3434,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 87,
+      "rank": 88,
       "kind": "ci",
       "id": "migrated/1_Main_00019_0287.webp",
       "ratio": 1.25,
@@ -3416,7 +3473,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 88,
+      "rank": 89,
       "kind": "cf",
       "id": "330d5b925bd188028e4262bd37fcbca8",
       "ratio": 0.8,
@@ -3450,7 +3507,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 89,
+      "rank": 90,
       "kind": "cf",
       "id": "ccf4bf6263cfa35e54d79f11a9017a79",
       "ratio": 0.5625,
@@ -3486,13 +3543,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 10
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 90,
+      "rank": 91,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.46.webp",
       "ratio": 0.7164,
@@ -3531,7 +3585,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 91,
+      "rank": 92,
       "kind": "ci",
       "id": "migrated/1_Main_0006-min.webp",
       "ratio": 0.8,
@@ -3567,10 +3621,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 39
+      }
     },
     {
-      "rank": 92,
+      "rank": 93,
       "kind": "ci",
       "id": "migrated/WIDE_SHOT_V0012.webp",
       "ratio": 1,
@@ -3607,12 +3664,12 @@
       "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "Y",
-        "pct": 14
+        "axis": "X",
+        "pct": 5
       }
     },
     {
-      "rank": 93,
+      "rank": 94,
       "kind": "cf",
       "id": "531089980718723376c9e77b80fa901f",
       "ratio": 0.8859,
@@ -3651,7 +3708,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 94,
+      "rank": 95,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-01-19_at_13.06.33.webp",
       "ratio": 0.9025,
@@ -3685,7 +3742,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 95,
+      "rank": 96,
       "kind": "cf",
       "id": "f1d4ea0a64f9151a4e0cbe17e581d38f",
       "ratio": 0.5627,
@@ -3706,7 +3763,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.323,
@@ -3724,7 +3781,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 96,
+      "rank": 97,
       "kind": "cf",
       "id": "120243250f5a0b59adcab770048374d5",
       "ratio": 1.7778,
@@ -3745,7 +3802,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.693,
@@ -3760,10 +3817,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 8
+      }
     },
     {
-      "rank": 97,
+      "rank": 98,
       "kind": "ci",
       "id": "migrated/original_6e9c073b211067a23ea41fb8a9509bad.webp",
       "ratio": 0.8,
@@ -3795,12 +3855,12 @@
       "lockedFullFrame": null,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "X",
-        "pct": 4
+        "axis": "Y",
+        "pct": 6
       }
     },
     {
-      "rank": 98,
+      "rank": 99,
       "kind": "cf",
       "id": "5512b2118861edd87e423f864ea58776",
       "ratio": 1,
@@ -3821,7 +3881,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 165,
         "s": 0.175,
@@ -3839,7 +3899,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 99,
+      "rank": 100,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_20.55.00.webp",
       "ratio": 0.9243,
@@ -3878,7 +3938,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 100,
+      "rank": 101,
       "kind": "cf",
       "id": "deac5e160f8b284b82819661000de6a3",
       "ratio": 0.7747,
@@ -3909,10 +3969,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
-      "rank": 101,
+      "rank": 102,
       "kind": "cf",
       "id": "4c1c0df38f7d21ad3d1edb5e58d42f34",
       "ratio": 0.5625,
@@ -3946,7 +4009,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 102,
+      "rank": 103,
       "kind": "ci",
       "id": "migrated/dfhf_20260211_160114_d37f7835-79a1-4cad-bb0e-d69faeb16bb7.webp",
       "ratio": 0.8327,
@@ -3985,7 +4048,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 103,
+      "rank": 104,
       "kind": "cf",
       "id": "fd44105d6b6854027288e50b610e898d",
       "ratio": 1.7778,
@@ -4024,7 +4087,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 104,
+      "rank": 105,
       "kind": "cf",
       "id": "1217604806294aa354b0c40cf01034d1",
       "ratio": 1.7822,
@@ -4063,7 +4126,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 105,
+      "rank": 106,
       "kind": "cf",
       "id": "272eb82ace434ba555498893d6128680",
       "ratio": 0.5625,
@@ -4102,7 +4165,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 106,
+      "rank": 107,
       "kind": "cf",
       "id": "ca8d4c3ddbdb3263eb4530fb497a4282",
       "ratio": 2.3881,
@@ -4141,7 +4204,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 107,
+      "rank": 108,
       "kind": "cf",
       "id": "3ad30f7e4be64a22ce240fe59cbed385",
       "ratio": 2.3881,
@@ -4180,7 +4243,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 108,
+      "rank": 109,
       "kind": "cf",
       "id": "087bf7ae370e09ffaf67fe9fe6e09ce3",
       "ratio": 1.0076,
@@ -4219,7 +4282,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 109,
+      "rank": 110,
       "kind": "ci",
       "id": "migrated/shot5_preview0000_2.webp",
       "ratio": 0.5625,
@@ -4258,7 +4321,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 110,
+      "rank": 111,
       "kind": "cf",
       "id": "98665499d46ed6af6c181f60ecb443d6",
       "ratio": 0.8,
@@ -4292,7 +4355,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 111,
+      "rank": 112,
       "kind": "cf",
       "id": "c20c6078424200edd39b6e62e41b56cf",
       "ratio": 0.5625,
@@ -4328,13 +4391,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 4
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 112,
+      "rank": 113,
       "kind": "cf",
       "id": "1cdb6734be3a16a530a23dfd12520c7f",
       "ratio": 0.7781,
@@ -4373,7 +4433,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 113,
+      "rank": 114,
       "kind": "cf",
       "id": "e6e4037cc77c35d32bfbdb7d9833f38d",
       "ratio": 2.3881,
@@ -4409,10 +4469,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 19
+      }
     },
     {
-      "rank": 114,
+      "rank": 115,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_21.21.20.webp",
       "ratio": 1.1274,
@@ -4433,46 +4496,12 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "contrast",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.161,
         "l": 0.614,
         "cl": 0.484
-      },
-      "cropLimits": null,
-      "lockedFullFrame": null,
-      "phoneFull": false,
-      "appliedCrop": null
-    },
-    {
-      "rank": 115,
-      "kind": "ci",
-      "id": "Lilith_Shot_01_Carl_v03_hq44pp.webp",
-      "ratio": 2.3881,
-      "href": "https://www.gast.studio",
-      "title": "№ 55",
-      "titleCustom": null,
-      "number": 55,
-      "px": 2500,
-      "wide": null,
-      "replaces": null,
-      "size": 95,
-      "sizeMin": null,
-      "phone": {
-        "size": null,
-        "full": false
-      },
-      "sizePhone": null,
-      "placementBlend": 20,
-      "pool": false,
-      "placedAsFiller": false,
-      "colorHarmony": null,
-      "dominantColor": {
-        "h": 15,
-        "s": 0.529,
-        "l": 0.349,
-        "cl": 0.252
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -4584,7 +4613,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 10
+      }
     }
   ]
 }
