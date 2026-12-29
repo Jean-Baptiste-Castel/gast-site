@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import '../../styles/global.css';
 import media from '../../data/ap-royal-oak-15400-alyx.json';
 
-// AP_RoyaleOak_15400_A-LYX. Built on the same page system as floyd.astro:
+// AP RoyaleOak 15400 A-LYX. Built on the same page system as floyd.astro:
 // full-bleed rows, films that load and play only when near view, credits, pager.
 //
 // What is different from Floyd:
@@ -15,8 +15,10 @@ import media from '../../data/ap-royal-oak-15400-alyx.json';
 //     everything else pairs up. Films have a lighter phone file, some in 4:5.
 //
 // To reorder, move the lines in `rows`. To remove a picture, delete its line.
+// Taken out on 29 Dec 2026, files kept so a line brings them back:
+// loop, caseback-angle, caseback-rotor, silhouette, crown-back.
 
-const NAME = 'AP_RoyaleOak_15400_A-LYX';
+const NAME = 'AP RoyaleOak 15400 A-LYX';
 const DIR = '/media/ap-royal-oak-15400-alyx/';
 const HOST = 'https://gast-studio.netlify.app';
 const DESCRIPTION =
@@ -68,7 +70,7 @@ const rows: Cell[][] = [
   ],
   [
     still('back-clasp-open', 'Royal Oak 15400 ALYX from the back in black steel, gold claws of the clasp'),
-    still('loop', 'Royal Oak 15400 ALYX seen through its closed bracelet, movement visible'),
+    still('caseback-straight', 'Caseback straight on, black steel and gold rotor'),
     still('crown-and-clasp', 'Crown with AP logo next to the ALYX clasp, numbered edition engraving'),
   ],
   [
@@ -93,17 +95,11 @@ const rows: Cell[][] = [
     film('profile-light', 'Royal Oak 15400 ALYX film, light revealing the profile of the case line by line'),
   ],
   [
-    still('caseback-angle', 'Caseback at an angle, black steel and gold rotor', { full: true }),
-    still('caseback-straight', 'Caseback straight on, black steel and gold rotor'),
-    still('caseback-rotor', 'Caseback with the rotor turned, balance and gears visible'),
-  ],
-  [
-    still('silhouette', 'Black silhouette of the watch from the back, rotor glowing gold', { full: true }),
-    still('crown-back', 'Macro of the crown and case screws from the back', { full: true }),
+    film('making-of', 'Making-of film of the Royal Oak 15400 ALYX: modelled over photos, shaded, lit and rendered'),
+    still('clay', 'Clay render of the caseback and movement, modelled detail without materials', { full: true }),
   ],
   [
     still('packshot-light', 'Royal Oak 15400 ALYX packshot on pale grey'),
-    still('clay', 'Clay render of the caseback and movement, modelled detail without materials', { full: true }),
     still('packshot-black', 'Royal Oak 15400 ALYX packshot on black'),
   ],
 ];
@@ -119,6 +115,7 @@ const infoOf = (c: Cell): Img => {
   return i;
 };
 const ratio = (i: Img) => i.w / i.h;
+const webp = (id: string, i: Img) => `${DIR}${id}-${Math.min(1200, i.w)}.webp`;
 const set = (id: string, i: Img) => i.widths.map((w) => `${DIR}${id}-${w}.avif ${w}w`).join(', ');
 
 // Width of a cell as a share of the row, so browsers fetch the size they really need.
@@ -265,7 +262,7 @@ const jsonLd = {
                 <div class:list={['work-cell', { full: c.full }]} style={vars(c)}>
                   <picture>
                     <source type="image/avif" srcset={set(c.id, i)} sizes={sizes(row, c)} />
-                    <img src={`${DIR}${c.id}-1200.webp`} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
+                    <img src={webp(c.id, i)} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
                   </picture>
                 </div>
               );
@@ -276,7 +273,7 @@ const jsonLd = {
                 <picture>
                   <source media="(max-width: 768px)" type="image/avif" srcset={set(`${c.id}-phone`, p)} sizes="95vw" />
                   <source type="image/avif" srcset={set(c.id, i)} sizes={sizes(row, c)} />
-                  <img src={`${DIR}${c.id}-1200.webp`} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
+                  <img src={webp(c.id, i)} width={i.w} height={i.h} alt={`${c.alt}, CGI by Gast Studio`} {...load} />
                 </picture>
                 <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"
                   data-src={`${DIR}${c.id}.mp4`} data-src-phone={`${DIR}${c.id}-phone.mp4`}></video>
