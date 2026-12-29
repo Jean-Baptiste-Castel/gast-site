@@ -81,6 +81,10 @@ const rows: Row[] = [
 ---
 
 <BaseLayout title="Floyd" activePage="work">
+  <Fragment slot="head">
+    {/* The address visitors see. Squarespace shows this page there (header Code Injection). */}
+    <link rel="canonical" href="https://www.gast.studio/work/floyd" />
+  </Fragment>
   <style>
     /* Break out of the centered .page wrapper so the gallery runs near the edges. */
     .floyd { width: 100vw; margin-left: calc(50% - 50vw); }
