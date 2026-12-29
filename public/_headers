@@ -5,3 +5,8 @@
 # (Squarespace > Code Injection > Header), so it has to be allowed to read them.
 /work/*
   Access-Control-Allow-Origin: *
+
+# Pictures and films added in Grid Lab, shown on gast.studio (each file name is unique: safe to keep)
+/grid-media/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31536000, immutable

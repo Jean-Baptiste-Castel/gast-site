@@ -15,6 +15,7 @@
 
   var CFU = 'https://customer-p97i3zrfuq59b5ur.cloudflarestream.com';
   var CLD = 'https://res.cloudinary.com/dvyflhlls';
+  var OWN = BASE + 'grid-media/';   /* files added in Grid Lab: gi = picture, gv = video */
   var POOL_T = 0.86;
   var COLS = 24, G = 6;
 
@@ -28,18 +29,22 @@
   function thumbOf(it) {
     if (it.k === 'cf') return CFU + '/' + it.id + '/thumbnails/thumbnail.jpg?time=2s&width=640';
     if (it.k === 'cv') return CLD + '/video/upload/so_2,w_640/' + it.id.replace(/\.mp4$/, '.jpg');
-    if (it.k === 'ci') return CLD + '/image/upload/w_640/' + it.id;
-    return it.id;
+    if (it.k === 'ci') return picOf(it, 640);
+    if (it.k === 'gv') return OWN + it.id + '/poster.jpg';
+    return OWN + it.id;
   }
-  function bigOf(it) { /* images render at layout width: serve up to 1200px */
-    if (it.k === 'ci') return CLD + '/image/upload/w_1200/' + it.id;
-    return thumbOf(it);
+  function picOf(it, w) { /* .png files are huge: 7 MB becomes 0.1 MB. jpg and not webp, which draws steps in soft gradients */
+    return CLD + '/image/upload/' + (/\.png$/i.test(it.id) ? 'f_jpg,q_92,' : '') + 'w_' + w + '/' + it.id;
+  }
+  function clipOf(it) { /* the 2 films on Cloudinary: sized for the tile, no sound track */
+    var w = it._w * Math.min(2, window.devicePixelRatio || 1) > 760 ? 900 : 720;
+    return CLD + '/video/upload/c_scale,w_' + w + ',h_' + 2 * Math.round(w / it.r / 2) + ',q_auto,vc_h264,ac_none/' + it.id;
   }
   function tinyOf(it) {
     if (it.k === 'cf') return CFU + '/' + it.id + '/thumbnails/thumbnail.jpg?time=2s&width=48';
     if (it.k === 'cv') return CLD + '/video/upload/so_2,w_48/' + it.id.replace(/\.mp4$/, '.jpg');
-    if (it.k === 'ci') return CLD + '/image/upload/w_48/' + it.id;
-    return it.id;
+    if (it.k === 'ci') return picOf(it, 48);
+    return '';
   }
   function keyOf(it) { return it.k + ':' + it.id; }
 
@@ -82,6 +87,7 @@
     var m = h.match(/^https?:\/\/(www\.)?gast\.studio(\/[^\s]*)?$/i);
     if (m) {
       var path = m[2] || '/';
+      if (/^\/(?:[?#].*)?$/.test(path)) return null;   /* no project: a click must do nothing, not reload the page */
       /* the shop is still on Squarespace (the Shopify store is closed) */
       if (path.indexOf('/store') === 0 && !/(^|\.)gast\.studio$/i.test(location.hostname)) return 'https://www.gast.studio' + path;
       return path;
@@ -530,13 +536,15 @@
     el.querySelectorAll('img,video').forEach(function (m) {
       m.style.width = g.k + 'px'; m.style.height = g.kh + 'px';
       m.style.left = g.left + 'px'; m.style.top = g.top + 'px';
+      if (m.srcset) m.sizes = Math.ceil(g.k) + 'px';
     });
   }
 
   /* ════ video loading: HLS muted/loop, lazy via IntersectionObserver ════ */
   function attachHls(v, src) {
     if (window.Hls && Hls.isSupported()) {
-      var h = new Hls({ autoStartLoad: true, maxBufferLength: 8 });
+      /* a small tile gets a small video: never more pixels than it can show */
+      var h = new Hls({ autoStartLoad: true, maxBufferLength: 8, capLevelToPlayerSize: true, maxDevicePixelRatio: 2 });
       h.loadSource(src); h.attachMedia(v);
       h.on(Hls.Events.MANIFEST_PARSED, function () { v.play().catch(function () { }); });
       v._hls = h;
@@ -579,7 +587,10 @@
         img.loading = 'lazy';
         img.decoding = 'async';
         img.alt = titleOf(it) || '';
-        img.src = it.k === 'ci' ? bigOf(it) : thumbOf(it);
+        if (it.k === 'ci') { /* the browser takes the size that fits the tile and the screen */
+          img.sizes = Math.ceil(it._w) + 'px';
+          img.srcset = [640, 900, 1200].map(function (w) { return picOf(it, w) + ' ' + w + 'w'; }).join(', ');
+        } else img.src = thumbOf(it);
         img.onload = function () { el.classList.add('ld'); };
         img.onerror = function () {
           /* clips shorter than 2 s have no still at 2 s: use their first frame */
@@ -593,15 +604,17 @@
           el.classList.add('err');
         };
         el.appendChild(img);
-        el.style.backgroundImage = 'url("' + tinyOf(it) + '")';
-        var isVid = it.k === 'cf' || it.k === 'cv';
+        if (tinyOf(it)) el.style.backgroundImage = 'url("' + tinyOf(it) + '")';
+        else if (it.col) el.style.backgroundColor = 'hsl(' + it.col.h + ',' + Math.round(it.col.s * 60) + '%,' + Math.round(it.col.l * 60) + '%)';
+        var isVid = it.k === 'cf' || it.k === 'cv' || it.k === 'gv';
         if (isVid) {
           var v = document.createElement('video');
           v.muted = true; v.loop = true; v.playsInline = true;
           v.setAttribute('playsinline', ''); v.setAttribute('muted', '');
           v.preload = 'none';
           if (it.k === 'cf') v.dataset.hls = CFU + '/' + it.id + '/manifest/video.m3u8';
-          else v.dataset.src = CLD + '/video/upload/' + it.id;
+          else if (it.k === 'gv') v.dataset.hls = OWN + it.id + '/index.m3u8';
+          else v.dataset.src = clipOf(it);
           el.appendChild(v);
           if (io) io.observe(el);
           else { v._started = true; if (v.dataset.hls) attachHls(v, v.dataset.hls); else v.src = v.dataset.src; v.play().catch(function () { }); el.classList.add('playing'); }

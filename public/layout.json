@@ -28,7 +28,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.462,
-        "l": 0.312
+        "l": 0.312,
+        "cl": 0.324
       },
       "cropLimits": {
         "l": 0.05,
@@ -63,7 +64,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.295,
-        "l": 0.709
+        "l": 0.709,
+        "cl": 0.662
       },
       "cropLimits": {
         "l": 0.05,
@@ -98,7 +100,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.019,
-        "l": 0.415
+        "l": 0.415,
+        "cl": 0.216
       },
       "cropLimits": {
         "l": 0,
@@ -133,7 +136,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.915,
-        "l": 0.146
+        "l": 0.146,
+        "cl": 0.127
       },
       "cropLimits": {
         "l": 0.05,
@@ -168,7 +172,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.104,
-        "l": 0.837
+        "l": 0.837,
+        "cl": 0.864
       },
       "cropLimits": {
         "l": 0.05,
@@ -203,7 +208,8 @@
       "dominantColor": {
         "h": 165,
         "s": 0.258,
-        "l": 0.836
+        "l": 0.836,
+        "cl": 0.792
       },
       "cropLimits": {
         "l": 0.05,
@@ -238,7 +244,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.074,
-        "l": 0.736
+        "l": 0.736,
+        "cl": 0.742
       },
       "cropLimits": {
         "l": 0.05,
@@ -273,7 +280,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.959,
-        "l": 0.118
+        "l": 0.118,
+        "cl": 0.048
       },
       "cropLimits": {
         "l": 0.05,
@@ -308,7 +316,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.106,
-        "l": 0.462
+        "l": 0.462,
+        "cl": 0.503
       },
       "cropLimits": {
         "l": 0.05,
@@ -343,7 +352,8 @@
       "dominantColor": {
         "h": 165,
         "s": 0.352,
-        "l": 0.792
+        "l": 0.792,
+        "cl": 0.744
       },
       "cropLimits": {
         "l": 0.05,
@@ -378,7 +388,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.071,
-        "l": 0.641
+        "l": 0.641,
+        "cl": 0.763
       },
       "cropLimits": {
         "l": 0,
@@ -413,7 +424,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.414,
-        "l": 0.432
+        "l": 0.432,
+        "cl": 0.896
       },
       "cropLimits": {
         "l": 0.05,
@@ -448,7 +460,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.036,
-        "l": 0.825
+        "l": 0.825,
+        "cl": 0.855
       },
       "cropLimits": {
         "l": 0.09104821644498184,
@@ -483,7 +496,8 @@
       "dominantColor": {
         "h": 75,
         "s": 0.267,
-        "l": 0.28
+        "l": 0.28,
+        "cl": 0.215
       },
       "cropLimits": {
         "l": 0.05,
@@ -518,7 +532,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.014,
-        "l": 0.555
+        "l": 0.555,
+        "cl": 0.386
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -548,7 +563,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.001,
-        "l": 0.902
+        "l": 0.902,
+        "cl": 0.819
       },
       "cropLimits": {
         "l": 0.05,
@@ -583,7 +599,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.32,
-        "l": 0.693
+        "l": 0.693,
+        "cl": 0.682
       },
       "cropLimits": {
         "l": 0.05,
@@ -618,7 +635,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.997,
-        "l": 0.507
+        "l": 0.507,
+        "cl": 0.491
       },
       "cropLimits": {
         "l": 0.05,
@@ -653,7 +671,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.391,
-        "l": 0.815
+        "l": 0.815,
+        "cl": 0.846
       },
       "cropLimits": {
         "l": 0.05,
@@ -688,7 +707,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.348,
-        "l": 0.137
+        "l": 0.137,
+        "cl": 0.128
       },
       "cropLimits": {
         "l": 0,
@@ -723,7 +743,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.127,
-        "l": 0.551
+        "l": 0.551,
+        "cl": 0.381
       },
       "cropLimits": {
         "l": 0.05,
@@ -758,7 +779,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.338,
-        "l": 0.131
+        "l": 0.131,
+        "cl": 0.145
       },
       "cropLimits": {
         "l": 0.05,
@@ -793,7 +815,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.635,
-        "l": 0.884
+        "l": 0.884,
+        "cl": 0.992
       },
       "cropLimits": {
         "l": 0.05,
@@ -831,7 +854,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.915,
-        "l": 0.257
+        "l": 0.257,
+        "cl": 0.285
       },
       "cropLimits": {
         "l": 0.05,
@@ -866,7 +890,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.398,
-        "l": 0.218
+        "l": 0.218,
+        "cl": 0.122
       },
       "cropLimits": {
         "l": 0.05,
@@ -901,7 +926,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.387,
-        "l": 0.632
+        "l": 0.632,
+        "cl": 0.722
       },
       "cropLimits": {
         "l": 0.05,
@@ -936,7 +962,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.167,
-        "l": 0.122
+        "l": 0.122,
+        "cl": 0.02
       },
       "cropLimits": {
         "l": 0.05,
@@ -971,7 +998,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.256,
-        "l": 0.361
+        "l": 0.361,
+        "cl": 0.615
       },
       "cropLimits": {
         "l": 0.05,
@@ -1006,7 +1034,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.518,
-        "l": 0.348
+        "l": 0.348,
+        "cl": 0.307
       },
       "cropLimits": {
         "l": 0,
@@ -1041,7 +1070,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.391,
-        "l": 0.523
+        "l": 0.523,
+        "cl": 0.562
       },
       "cropLimits": {
         "l": 0.05,
@@ -1076,7 +1106,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.064,
-        "l": 0.844
+        "l": 0.844,
+        "cl": 0.746
       },
       "cropLimits": {
         "l": 0.05,
@@ -1111,7 +1142,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.405,
-        "l": 0.076
+        "l": 0.076,
+        "cl": 0.059
       },
       "cropLimits": {
         "l": 0.05,
@@ -1146,7 +1178,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.255,
-        "l": 0.373
+        "l": 0.373,
+        "cl": 0.167
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1179,7 +1212,8 @@
       "dominantColor": {
         "h": 75,
         "s": 0.675,
-        "l": 0.386
+        "l": 0.386,
+        "cl": 0.248
       },
       "cropLimits": {
         "l": 0.05,
@@ -1214,7 +1248,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.085,
-        "l": 0.789
+        "l": 0.789,
+        "cl": 0.852
       },
       "cropLimits": {
         "l": 0.10179227941176472,
@@ -1252,7 +1287,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.777,
-        "l": 0.163
+        "l": 0.163,
+        "cl": 0.211
       },
       "cropLimits": {
         "l": 0.01607901444350046,
@@ -1287,7 +1323,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.114,
-        "l": 0.114
+        "l": 0.114,
+        "cl": 0.054
       },
       "cropLimits": {
         "l": 0.05,
@@ -1322,7 +1359,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.284,
-        "l": 0.466
+        "l": 0.466,
+        "cl": 0.204
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1352,7 +1390,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.333,
-        "l": 0.25
+        "l": 0.25,
+        "cl": 0.127
       },
       "cropLimits": {
         "l": 0.05,
@@ -1387,7 +1426,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.026,
-        "l": 0.756
+        "l": 0.756,
+        "cl": 0.86
       },
       "cropLimits": {
         "l": 0.15468425252375306,
@@ -1425,7 +1465,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0,
-        "l": 0.038
+        "l": 0.038,
+        "cl": 0.005
       },
       "cropLimits": {
         "l": 0.2859758435582822,
@@ -1460,7 +1501,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.641,
-        "l": 0.606
+        "l": 0.606,
+        "cl": 0.539
       },
       "cropLimits": {
         "l": 0.05,
@@ -1495,7 +1537,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.204,
-        "l": 0.852
+        "l": 0.852,
+        "cl": 0.905
       },
       "cropLimits": {
         "l": 0.05,
@@ -1530,7 +1573,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.086,
-        "l": 0.672
+        "l": 0.672,
+        "cl": 0.774
       },
       "cropLimits": {
         "l": 0.05,
@@ -1565,7 +1609,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.851,
-        "l": 0.264
+        "l": 0.264,
+        "cl": 0.229
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1595,7 +1640,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.581,
-        "l": 0.405
+        "l": 0.405,
+        "cl": 0.198
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1625,7 +1671,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.68,
-        "l": 0.121
+        "l": 0.121,
+        "cl": 0.096
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1655,7 +1702,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.001,
-        "l": 0.073
+        "l": 0.073,
+        "cl": 0.037
       },
       "cropLimits": {
         "l": 0.05,
@@ -1690,7 +1738,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.592,
-        "l": 0.044
+        "l": 0.044,
+        "cl": 0.048
       },
       "cropLimits": {
         "l": 0.05,
@@ -1725,7 +1774,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.508,
-        "l": 0.334
+        "l": 0.334,
+        "cl": 0.271
       },
       "cropLimits": {
         "l": 0.05,
@@ -1760,7 +1810,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.917,
-        "l": 0.255
+        "l": 0.255,
+        "cl": 0.221
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -1790,7 +1841,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.635,
-        "l": 0.78
+        "l": 0.78,
+        "cl": 0.802
       },
       "cropLimits": {
         "l": 0.05,
@@ -1828,7 +1880,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.222,
-        "l": 0.415
+        "l": 0.415,
+        "cl": 0.728
       },
       "cropLimits": {
         "l": 0.05,
@@ -1863,7 +1916,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.31,
-        "l": 0.569
+        "l": 0.569,
+        "cl": 0.584
       },
       "cropLimits": {
         "l": 0.05,
@@ -1898,7 +1952,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.898,
-        "l": 0.478
+        "l": 0.478,
+        "cl": 0.471
       },
       "cropLimits": {
         "l": 0.05,
@@ -1936,7 +1991,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.11,
-        "l": 0.336
+        "l": 0.336,
+        "cl": 0.526
       },
       "cropLimits": {
         "l": 0.10246083739287237,
@@ -1971,7 +2027,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.281,
-        "l": 0.391
+        "l": 0.391,
+        "cl": 0.268
       },
       "cropLimits": {
         "l": 0.05,
@@ -2006,7 +2063,8 @@
       "dominantColor": {
         "h": 75,
         "s": 0.416,
-        "l": 0.607
+        "l": 0.607,
+        "cl": 0.716
       },
       "cropLimits": {
         "l": 0.05,
@@ -2041,7 +2099,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.421,
-        "l": 0.647
+        "l": 0.647,
+        "cl": 0.79
       },
       "cropLimits": {
         "l": 0.05,
@@ -2076,7 +2135,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.23,
-        "l": 0.575
+        "l": 0.575,
+        "cl": 0.281
       },
       "cropLimits": {
         "l": 0.05,
@@ -2111,7 +2171,8 @@
       "dominantColor": {
         "h": 75,
         "s": 0.523,
-        "l": 0.557
+        "l": 0.557,
+        "cl": 0.401
       },
       "cropLimits": {
         "l": 0.05,
@@ -2146,7 +2207,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.182,
-        "l": 0.325
+        "l": 0.325,
+        "cl": 0.668
       },
       "cropLimits": {
         "l": 0.05,
@@ -2181,7 +2243,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.61,
-        "l": 0.11
+        "l": 0.11,
+        "cl": 0.11
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2211,7 +2274,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.234,
-        "l": 0.033
+        "l": 0.033,
+        "cl": 0.017
       },
       "cropLimits": {
         "l": 0.05,
@@ -2246,7 +2310,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.037,
-        "l": 0.533
+        "l": 0.533,
+        "cl": 0.341
       },
       "cropLimits": {
         "l": 0.05,
@@ -2281,7 +2346,8 @@
       "dominantColor": {
         "h": 345,
         "s": 0.542,
-        "l": 0.592
+        "l": 0.592,
+        "cl": 0.599
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2311,7 +2377,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.232,
-        "l": 0.871
+        "l": 0.871,
+        "cl": 0.857
       },
       "cropLimits": {
         "l": 0,
@@ -2346,7 +2413,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.513,
-        "l": 0.062
+        "l": 0.062,
+        "cl": 0.038
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2376,7 +2444,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.279,
-        "l": 0.1
+        "l": 0.1,
+        "cl": 0.0
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2406,7 +2475,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.879,
-        "l": 0.203
+        "l": 0.203,
+        "cl": 0.26
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2436,7 +2506,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.378,
-        "l": 0.4
+        "l": 0.4,
+        "cl": 0.306
       },
       "cropLimits": {
         "l": 0.05,
@@ -2471,7 +2542,8 @@
       "dominantColor": {
         "h": 0,
         "s": 0,
-        "l": 0.5
+        "l": 0.5,
+        "cl": 0.35
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2501,7 +2573,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.257,
-        "l": 0.786
+        "l": 0.786,
+        "cl": 0.823
       },
       "cropLimits": {
         "l": 0.05,
@@ -2536,7 +2609,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.413,
-        "l": 0.233
+        "l": 0.233,
+        "cl": 0.385
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2569,7 +2643,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.536,
-        "l": 0.296
+        "l": 0.296,
+        "cl": 0.585
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2599,7 +2674,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.001,
-        "l": 0.517
+        "l": 0.517,
+        "cl": 0.556
       },
       "cropLimits": {
         "l": 0.05,
@@ -2634,7 +2710,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.344,
-        "l": 0.39
+        "l": 0.39,
+        "cl": 0.392
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2664,7 +2741,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.274,
-        "l": 0.506
+        "l": 0.506,
+        "cl": 0.376
       },
       "cropLimits": {
         "l": 0.05,
@@ -2699,7 +2777,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.082,
-        "l": 0.176
+        "l": 0.176,
+        "cl": 0.167
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2729,7 +2808,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.189,
-        "l": 0.075
+        "l": 0.075,
+        "cl": 0.005
       },
       "cropLimits": {
         "l": 0,
@@ -2767,7 +2847,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.679,
-        "l": 0.05
+        "l": 0.05,
+        "cl": 0.01
       },
       "cropLimits": {
         "l": 0.05,
@@ -2802,7 +2883,8 @@
       "dominantColor": {
         "h": 0,
         "s": 0,
-        "l": 0.5
+        "l": 0.5,
+        "cl": 0.35
       },
       "cropLimits": {
         "l": 0.05,
@@ -2837,7 +2919,8 @@
       "dominantColor": {
         "h": 195,
         "s": 0.7,
-        "l": 0.355
+        "l": 0.355,
+        "cl": 0.385
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2870,7 +2953,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.323,
-        "l": 0.689
+        "l": 0.689,
+        "cl": 0.71
       },
       "cropLimits": {
         "l": 0.05,
@@ -2905,7 +2989,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.693,
-        "l": 0.237
+        "l": 0.237,
+        "cl": 0.254
       },
       "cropLimits": {
         "l": 0.05,
@@ -2940,7 +3025,8 @@
       "dominantColor": {
         "h": 75,
         "s": 0.029,
-        "l": 0.826
+        "l": 0.826,
+        "cl": 0.879
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -2970,7 +3056,8 @@
       "dominantColor": {
         "h": 165,
         "s": 0.175,
-        "l": 0.671
+        "l": 0.671,
+        "cl": 0.708
       },
       "cropLimits": {
         "l": 0.05,
@@ -3008,7 +3095,8 @@
       "dominantColor": {
         "h": 255,
         "s": 0.106,
-        "l": 0.169
+        "l": 0.169,
+        "cl": 0.125
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3041,7 +3129,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.143,
-        "l": 0.827
+        "l": 0.827,
+        "cl": 0.828
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3071,7 +3160,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0,
-        "l": 0.668
+        "l": 0.668,
+        "cl": 0.693
       },
       "cropLimits": {
         "l": 0,
@@ -3106,7 +3196,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.463,
-        "l": 0.095
+        "l": 0.095,
+        "cl": 0.014
       },
       "cropLimits": {
         "l": 0.05,
@@ -3141,7 +3232,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.475,
-        "l": 0.734
+        "l": 0.734,
+        "cl": 0.675
       },
       "cropLimits": {
         "l": 0,
@@ -3176,7 +3268,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.218,
-        "l": 0.373
+        "l": 0.373,
+        "cl": 0.253
       },
       "cropLimits": {
         "l": 0.13905291411042953,
@@ -3214,7 +3307,8 @@
       "dominantColor": {
         "h": 0,
         "s": 0,
-        "l": 0.5
+        "l": 0.5,
+        "cl": 0.35
       },
       "cropLimits": {
         "l": 0.0917478484341383,
@@ -3249,7 +3343,8 @@
       "dominantColor": {
         "h": 0,
         "s": 0,
-        "l": 0.5
+        "l": 0.5,
+        "cl": 0.35
       },
       "cropLimits": {
         "l": 0.05,
@@ -3284,7 +3379,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.02,
-        "l": 0.836
+        "l": 0.836,
+        "cl": 0.885
       },
       "cropLimits": {
         "l": 0.05,
@@ -3319,7 +3415,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.037,
-        "l": 0.758
+        "l": 0.758,
+        "cl": 0.852
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3349,7 +3446,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.118,
-        "l": 0.31
+        "l": 0.31,
+        "cl": 0.084
       },
       "cropLimits": {
         "l": 0.05,
@@ -3384,7 +3482,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.028,
-        "l": 0.509
+        "l": 0.509,
+        "cl": 0.577
       },
       "cropLimits": {
         "l": 0.05,
@@ -3419,7 +3518,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.581,
-        "l": 0.627
+        "l": 0.627,
+        "cl": 0.432
       },
       "cropLimits": {
         "l": 0.11625552832895059,
@@ -3454,7 +3554,8 @@
       "dominantColor": {
         "h": 225,
         "s": 0.161,
-        "l": 0.614
+        "l": 0.614,
+        "cl": 0.484
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3484,7 +3585,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.529,
-        "l": 0.349
+        "l": 0.349,
+        "cl": 0.252
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3514,7 +3616,8 @@
       "dominantColor": {
         "h": 45,
         "s": 0.373,
-        "l": 0.578
+        "l": 0.578,
+        "cl": 0.756
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3544,7 +3647,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.028,
-        "l": 0.733
+        "l": 0.733,
+        "cl": 0.78
       },
       "cropLimits": null,
       "lockedFullFrame": null,
@@ -3574,7 +3678,8 @@
       "dominantColor": {
         "h": 15,
         "s": 0.961,
-        "l": 0.359
+        "l": 0.359,
+        "cl": 0.245
       },
       "cropLimits": {
         "l": 0.05,
