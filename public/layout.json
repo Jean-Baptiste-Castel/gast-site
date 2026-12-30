@@ -1,9 +1,10 @@
 {
   "version": "gridlab-2.9",
-  "saved": "2026-12-29T23:10:41.408Z",
+  "saved": "2026-12-30T07:38:17.970Z",
   "density": 126,
   "colorAssist": true,
   "cropPolicy": "auto-minimal (max 10% per axis) unless per-image limits or lock",
+  "links": true,
   "items": [
     {
       "rank": 1,
@@ -49,9 +50,9 @@
       "kind": "gi",
       "id": "ap-still-13b-j12drops-dark-v01-09ac7d64.jpg",
       "ratio": 0.9583,
-      "href": "",
-      "title": "№ 75",
-      "titleCustom": null,
+      "href": "https://www.gast.studio/work/ap-royal-oak-15400-alyx",
+      "title": "AP Royal Oak 15400 ALYX",
+      "titleCustom": "AP Royal Oak 15400 ALYX",
       "number": 75,
       "px": 2000,
       "wide": 2000,
@@ -205,8 +206,8 @@
       "kind": "gv",
       "id": "rotation-a60a3002",
       "ratio": 0.5625,
-      "href": "",
-      "title": "№ 71",
+      "href": "https://www.gast.studio/store/p/stem-vase",
+      "title": "Stem Vase",
       "titleCustom": null,
       "number": 71,
       "px": 1080,
@@ -449,8 +450,8 @@
       "kind": "gv",
       "id": "floyd-tree7-3b429b8b",
       "ratio": 0.5625,
-      "href": "",
-      "title": "№ 67",
+      "href": "https://www.gast.studio/work/floyd",
+      "title": "Floyd",
       "titleCustom": null,
       "number": 67,
       "px": 1080,
@@ -732,9 +733,9 @@
       "kind": "gv",
       "id": "ap-film-07-apple-v03-f6b73005",
       "ratio": 1.7778,
-      "href": "",
-      "title": "№ 64",
-      "titleCustom": null,
+      "href": "https://www.gast.studio/work/ap-royal-oak-15400-alyx",
+      "title": "AP Royal Oak 15400 ALYX",
+      "titleCustom": "AP Royal Oak 15400 ALYX",
       "number": 64,
       "px": 1920,
       "wide": null,
@@ -890,8 +891,8 @@
       "kind": "gi",
       "id": "1-36124c60.jpg",
       "ratio": 0.8,
-      "href": "",
-      "title": "№ 72",
+      "href": "https://www.gast.studio/store/p/twigs-bowl",
+      "title": "Twigs Bowl",
       "titleCustom": null,
       "number": 72,
       "px": 1080,
@@ -1049,8 +1050,8 @@
       "kind": "ci",
       "id": "1_Main_0015_v4jem7.png",
       "ratio": 0.8852,
-      "href": "https://www.gast.studio",
-      "title": "№ 2",
+      "href": "https://www.gast.studio/work/swarovski-x-ariana-grande",
+      "title": "Swarovski X Ariana Grande",
       "titleCustom": null,
       "number": 2,
       "px": 2160,
@@ -1200,7 +1201,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 13
+      }
     },
     {
       "rank": 31,
@@ -1243,16 +1247,18 @@
     },
     {
       "rank": 32,
-      "kind": "cf",
-      "id": "a439778b1eb1a683f30c7b8c55a36fca",
+      "kind": "gv",
+      "id": "1920x1080-25-second-promo-so-good-good-t-d7bb4c20",
       "ratio": 1.7751,
       "href": "https://www.gast.studio/work/so-good-gta",
       "title": "So Good Gta",
       "titleCustom": null,
       "number": null,
-      "px": 426,
+      "px": 1920,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:a439778b1eb1a683f30c7b8c55a36fca"
+      ],
       "size": 139,
       "sizeMin": null,
       "phone": {
@@ -1268,7 +1274,7 @@
         "h": 225,
         "s": 0.348,
         "l": 0.137,
-        "cl": 0.128
+        "cl": 0.063
       },
       "cropLimits": {
         "l": 0,
@@ -1324,9 +1330,9 @@
       "kind": "gv",
       "id": "nike-ai-research-9x16-v006-7e1bc080",
       "ratio": 0.5625,
-      "href": "",
-      "title": "№ 69",
-      "titleCustom": null,
+      "href": "https://www.gast.studio/work/nike",
+      "title": "Nike football - Oranje Rising",
+      "titleCustom": "Nike football - Oranje Rising",
       "number": 69,
       "px": 1080,
       "wide": null,
@@ -1595,7 +1601,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
       "rank": 41,
@@ -1657,8 +1666,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": false,
-      "placedAsFiller": true,
-      "colorHarmony": "triadic",
+      "placedAsFiller": false,
+      "colorHarmony": null,
       "dominantColor": {
         "h": 15,
         "s": 0.256,
@@ -1673,7 +1682,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 3
+      }
     },
     {
       "rank": 43,
@@ -1719,8 +1731,8 @@
       "kind": "cf",
       "id": "29a756eac9ae911dab2687ea17501bde",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 5",
+      "href": "https://www.gast.studio/work/nike-infinity",
+      "title": "Nike Infinity",
       "titleCustom": null,
       "number": 5,
       "px": 480,
@@ -1872,8 +1884,8 @@
       "kind": "gv",
       "id": "all-the-grapes-202510081205-eboy3-e0d7c79c",
       "ratio": 0.5625,
-      "href": "",
-      "title": "№ 76",
+      "href": "https://www.gast.studio/store/p/twigs-bowl",
+      "title": "Twigs Bowl",
       "titleCustom": null,
       "number": 76,
       "px": 720,
@@ -1911,8 +1923,8 @@
       "kind": "cf",
       "id": "c82d00ad05a644dd493a41690d058ecf",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 7",
+      "href": "https://www.gast.studio/work/nike-infinity",
+      "title": "Nike Infinity",
       "titleCustom": null,
       "number": 7,
       "px": 480,
@@ -1950,8 +1962,8 @@
       "kind": "ci",
       "id": "migrated/1_Main_00057RED2_0054.webp",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 8",
+      "href": "https://www.gast.studio/store/p/stem-vase",
+      "title": "Stem Vase",
       "titleCustom": null,
       "number": 8,
       "px": 1728,
@@ -2062,7 +2074,7 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "Y",
-        "pct": 5
+        "pct": 12
       }
     },
     {
@@ -2177,10 +2189,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 19
-      }
+      "appliedCrop": null
     },
     {
       "rank": 56,
@@ -2339,10 +2348,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 9
-      }
+      "appliedCrop": null
     },
     {
       "rank": 60,
@@ -2383,8 +2389,8 @@
       "kind": "gi",
       "id": "chrome-445ea2d1.jpg",
       "ratio": 0.8,
-      "href": "",
-      "title": "№ 73",
+      "href": "https://www.gast.studio/store/p/puffer-vase-2",
+      "title": "Puffer Vase 2",
       "titleCustom": null,
       "number": 73,
       "px": 1500,
@@ -2454,18 +2460,15 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 3
-      }
+      "appliedCrop": null
     },
     {
       "rank": 63,
       "kind": "ci",
       "id": "migrated/1_Main_00057chrome8_0070.webp",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 11",
+      "href": "https://www.gast.studio/store/p/puffer-vase",
+      "title": "Puffer Vase",
       "titleCustom": null,
       "number": 11,
       "px": 1728,
@@ -2503,8 +2506,8 @@
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V28_0021-min.webp",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 12",
+      "href": "https://www.gast.studio/work/floyd",
+      "title": "Floyd",
       "titleCustom": null,
       "number": 12,
       "px": 1728,
@@ -2520,7 +2523,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.592,
@@ -2539,16 +2542,18 @@
     },
     {
       "rank": 65,
-      "kind": "cf",
-      "id": "a122c26f60e43626bde417c9ca22667f",
+      "kind": "gv",
+      "id": "flan-e-adc1caf0",
       "ratio": 2.3881,
       "href": "https://www.gast.studio/work/flane",
       "title": "Flane",
       "titleCustom": null,
       "number": null,
-      "px": 572,
+      "px": 1080,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "cf:a122c26f60e43626bde417c9ca22667f"
+      ],
       "size": 162,
       "sizeMin": 118,
       "phone": {
@@ -2564,7 +2569,7 @@
         "h": 345,
         "s": 0.508,
         "l": 0.334,
-        "cl": 0.271
+        "cl": 0.235
       },
       "cropLimits": {
         "l": 0.05,
@@ -2608,18 +2613,15 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
       "rank": 67,
       "kind": "ci",
       "id": "migrated/HAZY3_0070-min.webp",
       "ratio": 1.7778,
-      "href": "https://www.gast.studio",
-      "title": "№ 14",
+      "href": "https://www.gast.studio/work/loop",
+      "title": "Loop",
       "titleCustom": null,
       "number": 14,
       "px": 1920,
@@ -2657,8 +2659,8 @@
       "kind": "ci",
       "id": "STILL_HERO_GOLD_V2.16_yeg33y.png",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 15",
+      "href": "https://www.gast.studio/work/floyd",
+      "title": "Floyd",
       "titleCustom": null,
       "number": 15,
       "px": 1728,
@@ -2932,8 +2934,8 @@
       "kind": "cf",
       "id": "e423fff2bd040231d5b67c7d472d2b6a",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 20",
+      "href": "https://www.gast.studio/work/nike-infinity",
+      "title": "Nike Infinity",
       "titleCustom": null,
       "number": 20,
       "px": 480,
@@ -2971,8 +2973,8 @@
       "kind": "ci",
       "id": "migrated/1_Main_00057.5.webp",
       "ratio": 0.8,
-      "href": "https://www.gast.studio/store",
-      "title": "№ 21",
+      "href": "https://www.gast.studio/store/p/twigs-bowl",
+      "title": "Twigs Bowl",
       "titleCustom": null,
       "number": 21,
       "px": 2400,
@@ -3010,8 +3012,8 @@
       "kind": "cf",
       "id": "c08cefed679eaec37f8d4ec9ab23b0da",
       "ratio": 1.7778,
-      "href": "https://www.gast.studio",
-      "title": "№ 22",
+      "href": "https://glider.fi/",
+      "title": "Glider",
       "titleCustom": null,
       "number": 22,
       "px": 1920,
@@ -3083,9 +3085,9 @@
       "kind": "gv",
       "id": "football-at-its-most-radiant-rises-from-cae9e6c0",
       "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 27",
-      "titleCustom": null,
+      "href": "https://www.gast.studio/work/nike",
+      "title": "Nike football - Oranje Rising",
+      "titleCustom": "Nike football - Oranje Rising",
       "number": 27,
       "px": 720,
       "wide": null,
@@ -3124,8 +3126,8 @@
       "kind": "ci",
       "id": "image_12_-min_npynpy.webp",
       "ratio": 0.7916,
-      "href": "https://www.gast.studio",
-      "title": "№ 28",
+      "href": "https://www.gast.studio/work/loop",
+      "title": "Loop",
       "titleCustom": null,
       "number": 28,
       "px": 1352,
@@ -3158,8 +3160,8 @@
       "kind": "cf",
       "id": "ce6870e1c413d7e8bce8e2b445e203c8",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 29",
+      "href": "https://www.gast.studio/work/floyd",
+      "title": "Floyd",
       "titleCustom": null,
       "number": 29,
       "px": 480,
@@ -3208,8 +3210,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": false,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "placedAsFiller": false,
+      "colorHarmony": null,
       "dominantColor": {
         "h": 255,
         "s": 0.378,
@@ -3231,9 +3233,9 @@
       "kind": "cf",
       "id": "f039f627c65607c0d5dfcae2f771162c",
       "ratio": 0.5567,
-      "href": "https://www.gast.studio",
-      "title": "№ 30",
-      "titleCustom": null,
+      "href": "https://www.gast.studio/work/nike",
+      "title": "Nike football - Oranje Rising",
+      "titleCustom": "Nike football - Oranje Rising",
       "number": 30,
       "px": 480,
       "wide": null,
@@ -3263,7 +3265,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 10
+      }
     },
     {
       "rank": 84,
@@ -3375,10 +3380,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 5
-      }
+      "appliedCrop": null
     },
     {
       "rank": 87,
@@ -3458,15 +3460,18 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 10
+      }
     },
     {
       "rank": 89,
       "kind": "cf",
       "id": "330d5b925bd188028e4262bd37fcbca8",
       "ratio": 0.8,
-      "href": "https://www.gast.studio/store",
-      "title": "№ 33",
+      "href": "https://www.gast.studio/store/p/noodle-stool",
+      "title": "Noodle Stool",
       "titleCustom": null,
       "number": 33,
       "px": 864,
@@ -3577,8 +3582,8 @@
       "kind": "ci",
       "id": "migrated/1_Main_0006-min.webp",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 36",
+      "href": "https://www.gast.studio/work/loop",
+      "title": "Loop",
       "titleCustom": null,
       "number": 36,
       "px": 1728,
@@ -3655,8 +3660,8 @@
       "kind": "cf",
       "id": "531089980718723376c9e77b80fa901f",
       "ratio": 0.8859,
-      "href": "https://www.gast.studio",
-      "title": "№ 38",
+      "href": "https://www.gast.studio/work/swarovski-x-ariana-grande",
+      "title": "Swarovski X Ariana Grande",
       "titleCustom": null,
       "number": 38,
       "px": 1080,
@@ -3687,23 +3692,22 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 95,
-      "kind": "ci",
-      "id": "migrated/Screenshot_2024-01-19_at_13.06.33.webp",
-      "ratio": 0.9025,
-      "href": "https://www.gast.studio",
-      "title": "№ 39",
-      "titleCustom": null,
+      "kind": "gv",
+      "id": "pool-shot-compressed-v5-bdb2afd6",
+      "ratio": 0.5833,
+      "href": "https://www.gast.studio/work/its-a-wrap-e8r66",
+      "title": "Eschenlauer Sinic 2024",
+      "titleCustom": "Eschenlauer Sinic 2024",
       "number": 39,
-      "px": 1222,
+      "px": 630,
       "wide": null,
-      "replaces": null,
+      "replaces": [
+        "ci:migrated/Screenshot_2024-01-19_at_13.06.33.webp"
+      ],
       "size": 103,
       "sizeMin": null,
       "phone": {
@@ -3717,12 +3721,17 @@
       "colorHarmony": null,
       "dominantColor": {
         "h": 195,
-        "s": 0.7,
-        "l": 0.355,
-        "cl": 0.385
+        "s": 0.837,
+        "l": 0.299,
+        "cl": 0.393
       },
-      "cropLimits": null,
-      "lockedFullFrame": null,
+      "cropLimits": {
+        "l": 0.05,
+        "t": 0.05,
+        "r": 0.05,
+        "b": 0.05
+      },
+      "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": null
     },
@@ -3731,8 +3740,8 @@
       "kind": "cf",
       "id": "f1d4ea0a64f9151a4e0cbe17e581d38f",
       "ratio": 0.5627,
-      "href": "https://www.gast.studio",
-      "title": "№ 40",
+      "href": "https://www.gast.studio/work/henkel",
+      "title": "Henkel",
       "titleCustom": null,
       "number": 40,
       "px": 1080,
@@ -3748,7 +3757,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.323,
@@ -3770,8 +3779,8 @@
       "kind": "cf",
       "id": "120243250f5a0b59adcab770048374d5",
       "ratio": 1.7778,
-      "href": "https://www.gast.studio",
-      "title": "№ 41",
+      "href": "https://glider.fi/",
+      "title": "Glider",
       "titleCustom": null,
       "number": 41,
       "px": 1920,
@@ -3787,7 +3796,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.693,
@@ -3882,8 +3891,8 @@
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_20.55.00.webp",
       "ratio": 0.9243,
-      "href": "https://www.gast.studio",
-      "title": "№ 19",
+      "href": "https://www.gast.studio/work/ax-mundi",
+      "title": "Ax Mundi",
       "titleCustom": null,
       "number": 19,
       "px": 1782,
@@ -3949,8 +3958,8 @@
       "lockedFullFrame": null,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "X",
-        "pct": 5
+        "axis": "Y",
+        "pct": 8
       }
     },
     {
@@ -3985,15 +3994,18 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
       "rank": 103,
       "kind": "ci",
       "id": "migrated/dfhf_20260211_160114_d37f7835-79a1-4cad-bb0e-d69faeb16bb7.webp",
       "ratio": 0.8327,
-      "href": "https://www.gast.studio",
-      "title": "№ 44",
+      "href": "https://www.gast.studio/work/gast",
+      "title": "Gast",
       "titleCustom": null,
       "number": 44,
       "px": 2500,
@@ -4031,8 +4043,8 @@
       "kind": "cf",
       "id": "fd44105d6b6854027288e50b610e898d",
       "ratio": 1.7778,
-      "href": "https://www.gast.studio",
-      "title": "№ 45",
+      "href": "https://glider.fi/",
+      "title": "Glider",
       "titleCustom": null,
       "number": 45,
       "px": 640,
@@ -4109,8 +4121,8 @@
       "kind": "cf",
       "id": "272eb82ace434ba555498893d6128680",
       "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 26",
+      "href": "https://www.gast.studio/store/p/puffer-vase-2",
+      "title": "Puffer Vase 2",
       "titleCustom": null,
       "number": 26,
       "px": 480,
@@ -4148,8 +4160,8 @@
       "kind": "cf",
       "id": "ca8d4c3ddbdb3263eb4530fb497a4282",
       "ratio": 2.3881,
-      "href": "https://www.gast.studio",
-      "title": "№ 47",
+      "href": "https://www.gast.studio/work/flane",
+      "title": "Flane",
       "titleCustom": null,
       "number": 47,
       "px": 574,
@@ -4265,8 +4277,8 @@
       "kind": "ci",
       "id": "migrated/shot5_preview0000_2.webp",
       "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 49",
+      "href": "https://www.gast.studio/store/p/stem-vase",
+      "title": "Stem Vase",
       "titleCustom": null,
       "number": 49,
       "px": 2160,
@@ -4297,15 +4309,18 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 7
+      }
     },
     {
       "rank": 111,
       "kind": "cf",
       "id": "98665499d46ed6af6c181f60ecb443d6",
       "ratio": 0.8,
-      "href": "https://www.gast.studio",
-      "title": "№ 50",
+      "href": "https://www.gast.studio/store/p/twigs-bowl",
+      "title": "Twigs Bowl",
       "titleCustom": null,
       "number": 50,
       "px": 480,
@@ -4338,8 +4353,8 @@
       "kind": "cf",
       "id": "c20c6078424200edd39b6e62e41b56cf",
       "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 51",
+      "href": "https://www.gast.studio/work/the-bronze-age-2",
+      "title": "The Bronze Age 2",
       "titleCustom": null,
       "number": 51,
       "px": 480,
@@ -4370,18 +4385,15 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
       "rank": 113,
       "kind": "cf",
       "id": "1cdb6734be3a16a530a23dfd12520c7f",
       "ratio": 0.7781,
-      "href": "https://www.gast.studio",
-      "title": "№ 52",
+      "href": "https://www.gast.studio/store/p/twigs-bowl",
+      "title": "Twigs Bowl",
       "titleCustom": null,
       "number": 52,
       "px": 480,
@@ -4419,8 +4431,8 @@
       "kind": "cf",
       "id": "e6e4037cc77c35d32bfbdb7d9833f38d",
       "ratio": 2.3881,
-      "href": "https://www.gast.studio",
-      "title": "№ 53",
+      "href": "https://www.gast.studio/work/flane",
+      "title": "Flane",
       "titleCustom": null,
       "number": 53,
       "px": 572,
@@ -4458,8 +4470,8 @@
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_21.21.20.webp",
       "ratio": 1.1274,
-      "href": "https://www.gast.studio",
-      "title": "№ 54",
+      "href": "https://www.gast.studio/work/ax-mundi",
+      "title": "Ax Mundi",
       "titleCustom": null,
       "number": 54,
       "px": 2036,
@@ -4475,7 +4487,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.161,
@@ -4492,8 +4504,8 @@
       "kind": "ci",
       "id": "migrated/19.webp",
       "ratio": 0.5625,
-      "href": "https://www.gast.studio",
-      "title": "№ 56",
+      "href": "https://www.gast.studio/work/gast",
+      "title": "Gast",
       "titleCustom": null,
       "number": 56,
       "px": 1440,
@@ -4560,8 +4572,8 @@
       "kind": "gv",
       "id": "noodle-motion3-4ad0609d",
       "ratio": 0.8,
-      "href": "",
-      "title": "№ 74",
+      "href": "https://www.gast.studio/store/p/noodle-vase",
+      "title": "Noodle Vase",
       "titleCustom": null,
       "number": 74,
       "px": 1536,
