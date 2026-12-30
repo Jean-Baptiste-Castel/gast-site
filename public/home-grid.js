@@ -1,8 +1,8 @@
 /* GAST — public homepage grid.
    Read-only port of the Grid Lab engine (CODE/home-grid/grid-lab_v2.7.html).
-   Renders /layout.json (written by the lab's 💾 Save) with the SAME packer:
-   chaotic skyline + colour-aware pool filling, crop limits law, size ranges,
-   phone pairing layout, hover titles with auto-contrast.
+   Renders /layout.json (written by the lab's 💾 Save) with the SAME placement:
+   groups on the computer, pairs on the phone, crop limits law, size ranges,
+   hover titles with auto-contrast.
    No editing UI. Cells are <a> links. Videos: HLS muted/loop, lazy via
    IntersectionObserver. Failure guard: red note if an asset errors.
    Keep engine functions in sync with the lab when the lab evolves. */
@@ -101,35 +101,15 @@
     return '';
   }
 
-  /* ════ CHAOTIC SKYLINE + COLOUR-AWARE POOL FILLING (verbatim) ════ */
+  /* ════ PLACEMENT: phone = pairs, computer = groups ════ */
   function pack() {
-    window.__packStats = { iter: 0, gate: 0, win: 0, filler: 0, borrowed: 0, alt: 0, absorbed: 0, forced: 0, tail: 0, flexfill: 0, defers: 0, forcedList: [], absorbedList: [] };
-    state.items.forEach(function (it) { it._path = null; it._defer = 0; });
+    window.__packStats = {};
     var W = board.clientWidth;
     var densF = state.dens / 100;
     var colW = (W - G * (COLS - 1)) / COLS;
     var unit = colW + G;
     var MAXH = 560 * densF;
     var VCAP = Math.max(420, window.innerHeight - 90);
-
-    function widthFor(it) {
-      var A = 55 * densF * Math.pow(it.sz, 2.4);
-      var wc = Math.round(Math.sqrt(A * it.r));
-      wc = Math.max(2, Math.min(wc, it.r > 1.25 ? 13 : COLS));
-      var capH = Math.min(MAXH * Math.max(1, it.sz), VCAP);
-      var hpx = (wc * colW + (wc - 1) * G) / it.r;
-      if (hpx > capH) wc = Math.max(2, Math.floor((capH * it.r + G) / unit));
-      return wc;
-    }
-    function widthForSz(it, s) {
-      var A = 55 * densF * Math.pow(s, 2.4);
-      var wc = Math.round(Math.sqrt(A * it.r));
-      wc = Math.max(2, Math.min(wc, it.r > 1.25 ? 13 : COLS));
-      var capH = Math.min(MAXH * Math.max(1, s), VCAP);
-      var hpx = (wc * colW + (wc - 1) * G) / it.r;
-      if (hpx > capH) wc = Math.max(2, Math.floor((capH * it.r + G) / unit));
-      return wc;
-    }
 
     var mobile = W < 768;
     if (mobile) {
@@ -178,332 +158,294 @@
       return;
     }
 
-    var sky = new Array(COLS).fill(0);
-    var placedRects = [];
-    function lowestSlot() {
-      var L = Infinity;
-      for (var c = 0; c < COLS; c++) if (sky[c] < L) L = sky[c];
-      var x = 0;
-      while (x < COLS && sky[x] > L + 2) x++;
-      var end = x;
-      while (end < COLS && sky[end] <= L + 2) end++;
-      var lb = x > 0 ? sky[x - 1] : Infinity;
-      var rb = end < COLS ? sky[end] : Infinity;
-      return { x: x, w: end - x, y: L, depth: Math.min(lb, rb) - L, lb: lb, rb: rb };
-    }
-    function neighbourCols(slot) {
-      var px = slot.x * unit, pw = slot.w * unit;
-      var probe = { x: px - unit, y: slot.y - 150, w: pw + unit * 2, h: 320 };
-      var near = [];
-      for (var i = placedRects.length - 1; i >= 0 && near.length < 4; i--) {
-        var p = placedRects[i];
-        if (p.it.col && p.x < probe.x + probe.w && p.x + p.w > probe.x &&
-          p.y < probe.y + probe.h && p.y + p.h > probe.y) near.push(p.it.col);
-      }
-      return near;
-    }
-    function belowRectOf(x0px, x1px, ytop) {
-      var best = null, bestOv = 0;
-      for (var i = placedRects.length - 1; i >= 0; i--) {
-        var r = placedRects[i];
-        if (Math.abs(r.y + r.h + G - ytop) > 8) continue;
-        var ov = Math.min(r.x + r.w, x1px) - Math.max(r.x, x0px);
-        if (ov > bestOv) { bestOv = ov; best = r; }
-      }
-      return best;
-    }
-    function colsOfPx(wpx) { return Math.round((wpx + G) / unit); }
-    function put(it, slot, wc, filler) {
-      wc = Math.max(1, Math.min(wc, slot.w));
-      var want = wc;
-      var idealW = widthFor(it);
-      var loW = ranged(it) ? Math.max(2, widthForSz(it, szLow(it))) : null;
-      var minW = 2, maxW = slot.w;
-      if (filler || isPool(it)) maxW = Math.min(maxW, Math.max(2, Math.ceil((isPool(it) ? idealW : Math.min(idealW, widthForSz(it, Math.min(szLow(it), POOL_T)))) * 1.25)));
-      if (it.sz >= 1.3) minW = Math.max(minW, Math.min(loW != null ? loW : Math.ceil(idealW * 0.75), want));
-      var poolBacked = pool.some(function (p) {
-        var lk = 4 + Math.round(((p.bl != null ? p.bl : 20) / 100) * 30);
-        return rankOf[keyOf(p)] <= placedRects.length + lk;
-      });
-      var cands = [];
-      var Ws = [];
-      if (loW != null) {
-        for (var wv = Math.max(2, Math.min(loW, want)); wv <= Math.min(slot.w, want + 1); wv++) Ws.push(wv);
-      } else Ws = [want - 2, want - 1, want, want + 1];
-      Ws.forEach(function (w) {
-        if (w < minW || w > maxW || w > slot.w) return;
-        var left = slot.w - w;
-        if (left === 1) return;
-        if (left >= 2 && want === slot.w && !(slot.w >= 4 && poolBacked)) return;
-        cands.push({ w: w, x: slot.x });
-        if (left >= 2) cands.push({ w: w, x: slot.x + left });
-      });
-      if (!cands.length) cands.push({ w: want, x: slot.x });
-      var below = belowRectOf(slot.x * unit, (slot.x + slot.w) * unit, slot.y);
-      var bCols = below ? colsOfPx(below.w) : -99;
-      var parity = placedRects.length % 2;
-      var bestC = cands[0], bestS = Infinity;
-      cands.forEach(function (cd) {
-        var s = Math.abs(cd.w - want) * 0.28;
-        if (want === slot.w && cd.w < want) s += 0.35;
-        var hN = (cd.w * colW + (cd.w - 1) * G) / it.r;
-        var rgN = hRange(it, hN);
-        var lvl = false;
-        if (isFinite(slot.lb)) { var tL = slot.lb - slot.y - G; if (tL > 50 && tL >= rgN.min - 0.5 && tL <= rgN.max + 0.5) lvl = true; }
-        if (!lvl && isFinite(slot.rb)) { var tR = slot.rb - slot.y - G; if (tR > 50 && tR >= rgN.min - 0.5 && tR <= rgN.max + 0.5) lvl = true; }
-        if (lvl) s -= 0.45;
-        var leftN = slot.w - cd.w;
-        if (leftN >= 2 && leftN <= 3) {
-          if (hN > 420) s += 0.8;
-          else if (!poolBacked) s += 0.3;
-        }
-        if (below) {
-          var dw = Math.abs(cd.w - bCols);
-          s += (dw <= 0.5 ? Math.min(1.5, 0.6 + 0.25 * ((below.runLen || 1) - 1))
-            : (dw <= 1 ? 0.21 : 0));
-          var xpx = cd.x * unit, xpx2 = xpx + cd.w * unit - G;
-          if (Math.abs(xpx - below.x) < unit * 0.3) s += 0.5;
-          if (Math.abs(xpx2 - (below.x + below.w)) < unit * 0.3) s += 0.5;
-        }
-        s += 0.02 * (parity ? (cd.x === slot.x ? 1 : 0) : (cd.x === slot.x ? 0 : 1));
-        if (s < bestS - 1e-9) { bestS = s; bestC = cd; }
-      });
-      wc = bestC.w;
-      var xc = bestC.x;
-      var wpx = wc * colW + (wc - 1) * G;
-      var hNat = wpx / it.r;
-      var h = hNat;
-      var rng = hRange(it, hNat);
-      var snaps = [];
-      if (isFinite(slot.lb)) snaps.push(slot.lb - slot.y - G);
-      if (isFinite(slot.rb)) snaps.push(slot.rb - slot.y - G);
-      var bestH = -1, bestD = Infinity;
-      for (var ci = 0; ci < snaps.length; ci++) {
-        var hw = snaps[ci];
-        if (hw > 50 && hw <= VCAP * 1.02 && hw >= rng.min - 0.5 && hw <= rng.max + 0.5 &&
-          Math.abs(hw - hNat) < bestD) { bestD = Math.abs(hw - hNat); bestH = hw; }
-      }
-      if (bestH > 0) h = bestH;
-      it._x = xc * unit;
-      it._y = slot.y;
-      it._w = wpx;
-      it._h = h;
-      it._filler = !!filler;
-      it._seq = placedRects.length;
-      var myRun = (below && Math.abs(bCols - wc) <= 0.5) ? ((below.runLen || 1) + 1) : 1;
-      placedRects.push({ x: it._x, y: it._y, w: wpx, h: h, it: it, runLen: myRun });
-      var top = slot.y + h + G;
-      for (var c = xc; c < xc + wc; c++) sky[c] = top;
-    }
+    /* ▼▼▼ DESKTOP PLACEMENT ▼▼▼  word for word the same in Grid Lab (home-grid/grid-lab_v….html) and on the
+       website (gast-site/public/home-grid.js): change one, copy it to the other. tests/placement.js compares them
+       and looks for thin lines, gaps, wrong crops and pictures higher than the screen.
 
-    var main = [], pool = [];
-    state.items.forEach(function (it) { it._harm = null; (isPool(it) ? pool : main).push(it); });
+       Small pictures stand in groups, never in long thin lines (JB, 2026-12-30).
+       Always the lowest free place first. It gets one picture, or a group that ends level at the bottom:
+         one  A          two  A | B          row  B | A | D          side  A | B over D
+       The widths inside a group are calculated so that nothing has to be cropped. Crop is only used, inside the
+       limits of each picture, to let a group end level with its neighbour.
+       All groups of the pictures that are due are tried and the cheapest wins. What costs: far from its number in
+       the list, another size than set, crop, colours that do not go together, small under small, long straight
+       seams, a floor that is hard to go on from. The numbers in P say how much. */
+    var P = {
+      minPx: 120, minShare: 0.135, minMost: 250,       /* smallest width: 13.5 % of the page, between 120 and 250 px */
+      wide: 0.2,                                       /* wide pictures need a little more, or they become a flat strip */
+      mid: 0.2,                                        /* sizes up to 100 %: how far from the smallest width to the full one */
+      bigMin: 0.75, bigMax: 1.27, norMin: 0.61, norMax: 1.5,   /* how far below and above its size a picture may be shown */
+      under: 8, underBig: 20, over: 7, overBig: 5, squeezed: 2, /* what that costs; a squeezed large one costs most */
+      range: 4,                                        /* a large one with a size range: rather its full size than its minimum */
+      ord: 0.054, ord2: 0.004, late: 0.1, late2: 0.004, wait: 3,  /* earlier or later than its number in the list */
+      colour: 0.34, pair: 0.16,                        /* colours that go with the neighbours, and with each other */
+      stack: 1.6,                                      /* small under small */
+      crop: 0.8,
+      step: 0.2, deep: 0.4, deepFrom: 2, tight: 0.8, part: 0.07, flat: 0.39,    /* the floor that is left behind */
+      seam: 0.5, seamOk: 0.84,                         /* a straight seam from top to bottom, longer than this many screens */
+      room: 1.56, ahead: 2,                            /* a large picture waits for a wider place */
+      again: 0.085, odd: 0.17, row: 0.035,             /* the same kind of group again; the less lively kinds */
+      look: 11, look3: 7,                              /* so many pictures from the list are tried: alone and in twos, in threes */
+      last: 7, even: 195, endFrom: 10, end: 0.67       /* the end of the page: the last ones try more, for an even end */
+    };
+    var MIN = Math.min(Math.max(P.minPx, Math.min(W * P.minShare, P.minMost)), VCAP * 0.55);
+    var SMALL = Math.max(MIN * 1.6, W * 0.26);      /* up to a quarter of the page wide: two of these under each other, three at most */
+    var WIDE = Math.min(COLS, Math.ceil((2 * MIN + 2 * G) / unit));    /* no free place narrower than two small ones (in columns) */
+    var sky = [], seam = [], placed = [], lastKind = '', need = 0, bestSky = null;
+    for(var c0 = 0; c0 <= COLS; c0++){ if(c0 < COLS) sky[c0] = 0; seam[c0] = -1; }
 
-    var lastFillerHue = -999;
-    var fillerStreak = 0;
-    var bTag = '';
-    var rankOf = {};
-    state.items.forEach(function (x, ri) { rankOf[keyOf(x)] = ri; });
-    function chooseMainIndex(slot) {
-      if (main.length < 2) return 0;
-      var headBl = main[0].bl != null ? main[0].bl : 20;
-      var WIN = 1 + Math.round(headBl / 100 * 11);
-      if (WIN <= 1) return 0;
-      var ncols = neighbourCols(slot);
-      if (!ncols.length) return 0;
-      var lim = Math.min(WIN, main.length);
-      var bi = 0, bs = -Infinity;
-      var below0 = belowRectOf(slot.x * unit, (slot.x + slot.w) * unit, slot.y);
-      var bCols0 = below0 ? colsOfPx(below0.w) : -99;
-      for (var i = 0; i < lim; i++) {
-        var cnd = main[i];
-        var cbl = cnd.bl != null ? cnd.bl : 20;
-        if (i > Math.round(cbl / 100 * 11)) continue;
-        var h = cnd.col ? harmony(cnd.col, ncols).s : 0.4;
-        var sc = h - i * (0.3 * (1 - cbl / 100) + 0.04);
-        if (Math.abs(Math.min(widthFor(cnd), slot.w) - bCols0) <= 0.5) sc -= 0.15;
-        sc -= 0.3 * Math.max(0, (widthFor(cnd) - slot.w) / Math.max(1, widthFor(cnd)));
-        if (sc > bs) { bs = sc; bi = i; }
-      }
-      return bi;
+    function minOf(r){ return MIN * Math.pow(Math.max(1, r / 0.8), P.wide); }
+    function widthOf(r, s){            /* the width in px that a size stands for: superlinear, never higher than the screen */
+      var wide = Math.min(Math.sqrt(55 * densF * Math.pow(s, 2.4) * r), r > 1.25 ? 13 : COLS) * unit - G;
+      return Math.max(minOf(r), Math.min(wide, Math.min(MAXH * Math.max(1, s), VCAP) * r));
     }
-    var guard = 0;
-    while ((main.length || pool.length) && guard++ < 2000) {
-      var slot = lowestSlot();
-      var mergeW = 12, mergeTol = 12;
-      if (!pool.length && main.length && main.length <= 10) mergeTol = 30;
-      if (!pool.length && main.length === 1) { mergeW = COLS; mergeTol = 64; }
-      if (slot.w <= mergeW) {
-        var mx0 = slot.x, mx1 = slot.x + slot.w, mtop = slot.y;
-        while (mx0 > 0 && sky[mx0 - 1] > slot.y + 2 && sky[mx0 - 1] <= slot.y + mergeTol) { mtop = Math.max(mtop, sky[mx0 - 1]); mx0--; }
-        while (mx1 < COLS && sky[mx1] > slot.y + 2 && sky[mx1] <= slot.y + mergeTol) { mtop = Math.max(mtop, sky[mx1]); mx1++; }
-        if (mx1 - mx0 > slot.w) {
-          var mlb = mx0 > 0 ? sky[mx0 - 1] : Infinity;
-          var mrb = mx1 < COLS ? sky[mx1] : Infinity;
-          slot = { x: mx0, w: mx1 - mx0, y: mtop, depth: Math.min(mlb, mrb) - mtop, lb: mlb, rb: mrb };
-        }
+    var left = state.items.map(function(it, rank){
+      var r = it.r > 0 ? it.r : 1, L = limOf(it), bl = it.bl != null ? it.bl : 20, big = it.sz >= 1.3;
+      var min = minOf(r), full = widthOf(r, it.sz), low = ranged(it) ? widthOf(r, szLow(it)) : full;
+      /* large ones as set, the others only part of the way: every step of the size slider shows, and large stays large */
+      var aim = min + (full - min) * (it.sz >= 1.35 ? 1 : it.sz >= 1 ? P.mid + (1 - P.mid) * (it.sz - 1) / 0.35 : P.mid);
+      return {it: it, r: r, rank: rank, big: big, min: min, aim: aim, low: Math.min(low, aim),
+              least: Math.max(min, big ? Math.min(low, full * P.bigMin) : Math.min(low, aim * P.norMin)),
+              most: big ? Math.max(full * P.bigMax, aim) : aim * P.norMax,
+              free: 0.6 + bl / 100, reach: bl <= 10 ? 2 : 4 + bl * 0.3, ord: Math.max(0.15, 1.2 - bl / 100),
+              dn: 1 - L.t - L.b, up: 1 / (1 - L.l - L.r || 1)};       /* the height may be this much of the uncropped one */
+    });
+
+    function lowest(){                 /* the lowest free place; steps of a few px count as level */
+      var L = Math.min.apply(null, sky), tol = left.length <= 6 ? 30 : 12, x = 0, y = L, e;
+      while(sky[x] > L + 2) x++;
+      e = x;
+      while(e < COLS && sky[e] <= L + 2) e++;
+      while(x > 0 && sky[x - 1] <= L + tol){ x--; y = Math.max(y, sky[x]); }
+      while(e < COLS && sky[e] <= L + tol){ y = Math.max(y, sky[e]); e++; }
+      return {x: x, w: e - x, y: y, lb: x > 0 ? sky[x - 1] : Infinity, rb: e < COLS ? sky[e] : Infinity};
+    }
+    function sizeCost(p, w, n){        /* n: so many share the group. A large picture that is squeezed counts in full */
+      var u, cost;
+      if(w < p.least) return (3 + 8 * (p.least - w) / p.least) * (p.big ? n * P.squeezed : 1);
+      if(w > p.most) return 1.5 + 5 * (w - p.most) / p.most;
+      if(w <= p.aim){
+        u = Math.log(Math.max(w, p.low) / p.aim); cost = p.big ? P.range * u * u : 0;
+        if(w < p.low){ u = Math.log(w / p.low); cost += (p.big ? P.underBig : P.under) * u * u; }
+        return cost;
       }
-      var n = null, nIdx = 0;
-      if (main.length) { nIdx = chooseMainIndex(slot); n = main[nIdx]; }
-      if (n) {
-        var ideal = widthFor(n);
-        var needFrac = n.sz >= 1.3 ? 0.75 : 0.6;
-        var needCols = Math.max(3, Math.ceil(ideal * needFrac));
-        if (ranged(n)) needCols = Math.max(2, Math.min(needCols, widthForSz(n, szLow(n))));
-        if (slot.w >= needCols) {
-          main.splice(nIdx, 1);
-          put(n, slot, Math.min(ideal, slot.w), false);
-          n._path = nIdx ? 'win' : 'gate'; window.__packStats[nIdx ? 'win' : 'gate']++;
-          fillerStreak = 0;
-          continue;
+      u = Math.log(w / p.aim);
+      return (p.big ? P.overBig : P.over) * u * u;
+    }
+    function floorCost(slot, x0, x1, y){   /* the floor after a group: is it easy to go on from here, and does it stay lively? */
+      var cost = 0, a = 0, before = Infinity, widest = 0, s;
+      while(a < COLS){
+        var h = a >= x0 && a < x1 ? y : sky[a], b = a + 1, hb = 0;
+        while(b < COLS && Math.abs((hb = b >= x0 && b < x1 ? y : sky[b]) - h) <= 12) b++;
+        var after = b < COLS ? hb : Infinity, depth = Math.min(before, after) - h, w = (b - a) * unit - G;
+        if(depth > 0 && depth < 1e6){
+          if(depth < w * 0.22) cost += P.step;
+          else if(depth > w * P.deepFrom) cost += P.deep * (depth / w - P.deepFrom);
         }
-        n._defer++; window.__packStats.defers++;
-        if (pool.length && (fillerStreak < 2 || n.sz >= 1.3)) {
-          var ncols = neighbourCols(slot);
-          var smallsNear = 0;
-          (function () {
-            var px2 = slot.x * unit, pw2 = slot.w * unit;
-            var pb = { x: px2 - unit, y: slot.y - 150, w: pw2 + unit * 2, h: 320 };
-            for (var ii = placedRects.length - 1, seen = 0; ii >= 0 && seen < 5; ii--) {
-              var pr = placedRects[ii];
-              if (pr.x < pb.x + pb.w && pr.x + pr.w > pb.x && pr.y < pb.y + pb.h && pr.y + pr.h > pb.y) {
-                seen++;
-                if (pr.it._filler || pr.it.sz <= 0.86) smallsNear++;
-              }
+        if(b - a < WIDE) cost += P.tight;
+        if(b - a > Math.max(15, need)) cost += P.flat * (b - a - Math.max(15, need)) / 9;      /* a straight line through the page */
+        widest = Math.max(widest, b - a);
+        cost += P.part;
+        before = h; a = b;
+      }
+      if(widest < need) cost += P.room * Math.min(1, (need - widest) / 6);
+      for(s = 0; s < 2; s++){          /* the seams left and right of the group */
+        var e = s ? x1 : x0;
+        if(e <= 0 || e >= COLS) continue;
+        var over = (y - (seam[e] >= 0 ? seam[e] : slot.y)) / VCAP - P.seamOk;
+        if(over > 0) cost += P.seam * Math.min(2.5, over) * (Math.abs((s ? sky[x1] : sky[x0 - 1]) - y) <= 12 ? 0.25 : 1);
+      }
+      return cost;
+    }
+    function pair(a, b){ return harmony(a.it.col, [b.it.col]).s; }
+    function find(slot, few){          /* the cheapest group for this place. few: a list to fill with the best four */
+      return search(slot, few, 1) || search(slot, few, 0.8) || search(slot, few, 0.6) || inRow(slot);
+    }
+    function search(slot, few, part){  /* part: how much of the smallest width is asked for in this round */
+      var i, j, k, m, n, p, d, q, done = placed.length, win = null, winC = Infinity, near = [], above = [], due = [], goal = Infinity, wait, must;
+      for(i = placed.length - 1; i >= 0 && near.length < 5; i--){           /* the colours around */
+        q = placed[i];
+        if(q.x < (slot.x + slot.w + 1) * unit && q.x + q.w > (slot.x - 1) * unit && q.y < slot.y + 170 && q.y + q.h > slot.y - 150 && q.p.it.col) near.push(q.p.it.col);
+      }
+      for(i = placed.length - 1; i >= 0 && above.length < 8; i--)           /* small ones that end right above */
+        if(placed[i].w <= SMALL && Math.abs(placed[i].y + placed[i].h + G - slot.y) <= 32) above.push(placed[i]);
+      if(left.length <= P.endFrom){    /* near the end: the height the page would have if all that is left were spread evenly */
+        goal = 0;
+        sky.forEach(function(y){ goal += y * unit; });
+        left.forEach(function(p){ goal += (p.aim + G) * (p.aim / p.r + G); });
+        goal /= W + G;
+      }
+      need = 0;                        /* does a large picture wait for a wider place? */
+      for(i = 0; i < left.length && i < 4; i++) if(left[i].big && left[i].rank <= done + P.ahead){
+        k = Math.min(COLS, Math.ceil((left[i].least + G) / unit));
+        if(k > slot.w){ need = k; break; }
+      }
+      /* the first in the list waits for a few others at most, and not at all at the top of the page: what a group without it costs extra */
+      wait = done - left[0].rank;
+      must = done < 3 ? 3 : wait >= P.wait ? 0.5 + 0.15 * (wait - P.wait) : 0;
+      for(i = 0; i < left.length && due.length < P.look; i++){
+        p = left[i]; d = p.rank - done;
+        if(i > 2 && d > p.reach) continue;
+        p.hm = harmony(p.it.col, near);
+        p.c = (d > 0 ? p.ord * (P.ord * d + P.ord2 * d * d) : P.late * d - P.late2 * d * d) - P.colour * p.hm.s * p.free;
+        p.at = i;
+        due.push(p);
+      }
+      n = due.length;
+
+      function widths(natural, fn){    /* the whole place, or a part of it that leaves room for another group */
+        fn(slot.w);
+        for(var bw = Math.max(WIDE, Math.floor(natural * 0.82)); bw <= Math.min(slot.w - WIDE, Math.ceil(natural * 1.15)); bw++) fn(bw);
+      }
+      function kindCost(kind){ return kind === lastKind ? P.again : 0; }
+      function stackOn(x, w){          /* so many small ones already stand on top of each other here */
+        if(w <= SMALL) for(var i = 0; i < above.length; i++){ var q = above[i]; if(Math.min(q.x + q.w, x + w) - Math.max(q.x, x) > 0.6 * Math.max(q.w, w)) return q.run; }
+        return 0;
+      }
+      /* spots: [x, y, w, h] in px from the top left of the group. H: its height. dn, up: how much of H the crop limits allow */
+      function tryGroup(kind, ps, bw, base, spots, H, dn, up){
+        var n = ps.length, rest = slot.w - bw, side, i, c;
+        if(H * dn > VCAP * 1.02) return;
+        for(side = 0; side < (rest ? 2 : 1); side++){
+          var x0 = side ? slot.x + rest : slot.x, cost = base + 0.02 * (done % 2 ? 1 - side : side);
+          for(i = 0; i < n; i++) if(spots[i][2] <= SMALL && spots[i][1] === 0){
+            var run = stackOn(x0 * unit + spots[i][0], spots[i][2]);
+            if(run) cost += P.stack * run * run * (kind === 'side' && i ? 2 : 1);
+          }
+          /* number 1 stands at the top left */
+          if(!done && !ps.some(function(p, i){ return !p.rank && !x0 && !spots[i][0] && !spots[i][1]; })) cost += 2;
+          if(cost >= winC) continue;
+          for(i = 0; i < 3; i++){      /* uncropped, or level with the neighbour left or right */
+            var h = i === 0 ? Math.min(H, VCAP) : (i === 1 ? slot.lb : slot.rb) - slot.y - G;
+            if(!(h >= H * dn - 0.5 && h <= H * up + 0.5) || h > VCAP * 1.02) continue;
+            var c1 = cost + P.crop * Math.abs(h / H - 1);
+            if(c1 >= winC) continue;
+            c1 += floorCost(slot, x0, x0 + bw, slot.y + h + G);
+            if(slot.y + h > goal + 30) c1 += P.end * (slot.y + h - goal - 30) / VCAP;
+            if(left.length === n){     /* the last ones: an even end */
+              var lo = Infinity, hi = 0;
+              for(c = 0; c < COLS; c++){ var s = c >= x0 && c < x0 + bw ? slot.y + h + G : sky[c]; lo = Math.min(lo, s); hi = Math.max(hi, s); }
+              c1 += (hi - lo) / 250;
             }
-          })();
-          var bi = 0, bs = -Infinity, bTag = '', bWc = 2;
-          var progress = placedRects.length;
-          var belowF = belowRectOf(slot.x * unit, (slot.x + slot.w) * unit, slot.y);
-          var bColsF = belowF ? colsOfPx(belowF.w) : -99;
-          pool.forEach(function (p, pi) {
-            var lookP = 4 + Math.round(((p.bl != null ? p.bl : 20) / 100) * 30);
-            if (rankOf[keyOf(p)] > progress + lookP) return;
-            var wcP = Math.min(slot.w, Math.max(2, Math.ceil(widthFor(p) * 1.25)));
-            if (slot.w - wcP === 1) {
-              if (wcP - 1 >= 2) wcP -= 1;
-              else wcP = slot.w;
+            if(c1 < winC - 1e-9){      /* the margin: every browser comes to the same result */
+              win = {kind: kind, ps: ps, x: x0, w: bw, h: h, H: H, spots: spots, cost: c1};
+              if(few) keep(few, win); else winC = c1;
             }
-            var wpxP = wcP * colW + (wcP - 1) * G;
-            var hn = wpxP / p.r;
-            var fit = (isFinite(slot.depth) && slot.depth > 60)
-              ? 1 - Math.min(1, Math.abs(hn - slot.depth) / Math.max(slot.depth, 1))
-              : 1 - Math.min(1, Math.abs(widthFor(p) - wcP) / 6);
-            var sc, tag = '';
-            if (p.col) {
-              var hm = harmony(p.col, ncols);
-              var variety = (!p.col.flat && hueDiff(p.col.h, lastFillerHue) < 30) ? 0 : 1;
-              sc = fit * 0.55 + hm.s * 0.35 + variety * 0.10;
-              tag = hm.tag;
-            } else sc = fit;
-            sc -= smallsNear * 0.22;
-            if (Math.abs(wcP - bColsF) <= 0.5) sc -= 0.08;
-            if (sc > bs) { bs = sc; bi = pi; bTag = tag; bWc = wcP; }
-          });
-          var flexPick = -1;
-          var fLim = Math.min(12, main.length);
-          for (var fi = 0; fi < fLim; fi++) {
-            var fc = main[fi];
-            if (fi === nIdx || !ranged(fc) || szLow(fc) > POOL_T) continue;
-            var lookF = 4 + Math.round(((fc.bl != null ? fc.bl : 20) / 100) * 30);
-            if (rankOf[keyOf(fc)] > progress + lookF) continue;
-            var wcF = Math.min(slot.w, Math.max(2, Math.ceil(widthForSz(fc, Math.min(szLow(fc), POOL_T)) * 1.25)));
-            if (slot.w - wcF === 1) { if (wcF - 1 >= 2) wcF -= 1; else wcF = slot.w; }
-            var wpxF = wcF * colW + (wcF - 1) * G;
-            var hnF = wpxF / fc.r;
-            var fitF = (isFinite(slot.depth) && slot.depth > 60)
-              ? 1 - Math.min(1, Math.abs(hnF - slot.depth) / Math.max(slot.depth, 1))
-              : 1 - Math.min(1, Math.abs(widthForSz(fc, szLow(fc)) - wcF) / 6);
-            var scF, tagF = '';
-            if (fc.col) {
-              var hmF = harmony(fc.col, ncols);
-              var varF = (!fc.col.flat && hueDiff(fc.col.h, lastFillerHue) < 30) ? 0 : 1;
-              scF = fitF * 0.55 + hmF.s * 0.35 + varF * 0.10;
-              tagF = hmF.tag;
-            } else scF = fitF;
-            scF -= smallsNear * 0.22;
-            if (Math.abs(wcF - bColsF) <= 0.5) scF -= 0.08;
-            scF -= 0.06;
-            if (scF > bs) { bs = scF; flexPick = fi; bi = -1; bTag = tagF; bWc = wcF; }
-          }
-          var hadNormal = bs > -Infinity;
-          if (bs === -Infinity && n && n.sz >= 1.3 && (pool.length > 3 || main.length <= 8)) {
-            pool.forEach(function (p, pi) {
-              var pbl = p.bl != null ? p.bl : 20;
-              if (pbl <= 10) return;
-              if (rankOf[keyOf(p)] > progress + 55) return;
-              var wcP = Math.min(slot.w, Math.max(2, Math.ceil(widthFor(p) * 1.25)));
-              if (slot.w - wcP === 1) { if (wcP - 1 >= 2) wcP -= 1; else wcP = slot.w; }
-              var hh = p.col ? harmony(p.col, ncols) : { s: 0.4, tag: '' };
-              var dist = (rankOf[keyOf(p)] - progress) / Math.max(1, state.items.length);
-              var sc = hh.s - dist * 1.5;
-              if (sc > bs) { bs = sc; bi = pi; bTag = hh.tag; bWc = wcP; }
-            });
-          }
-          if (bs > -Infinity && (smallsNear < 2 || (slot.w <= 3 && smallsNear < 3) || n.sz >= 1.3)) {
-            var chosen = (bi < 0 && flexPick >= 0) ? main.splice(flexPick, 1)[0] : pool.splice(bi, 1)[0];
-            chosen._harm = bTag || null;
-            if (chosen.col && !chosen.col.flat) lastFillerHue = chosen.col.h;
-            put(chosen, slot, bWc, true);
-            chosen._path = (bi < 0) ? 'flexfill' : (hadNormal ? 'filler' : 'borrowed');
-            window.__packStats[(bi < 0) ? 'flexfill' : (hadNormal ? 'filler' : 'borrowed')]++;
-            fillerStreak++;
-            continue;
           }
         }
-        var alt = -1;
-        for (var ai = 0; ai < Math.min(8, main.length); ai++) {
-          if (ai === nIdx) continue;
-          var cAlt = main[ai];
-          if (ai > 0 && (cAlt.bl != null ? cAlt.bl : 20) <= 10) continue;
-          var fr = cAlt.sz >= 1.3 ? 0.75 : 0.6;
-          var needAlt = Math.max(3, Math.ceil(widthFor(cAlt) * fr));
-          if (ranged(cAlt)) needAlt = Math.max(2, Math.min(needAlt, widthForSz(cAlt, szLow(cAlt))));
-          if (slot.w >= needAlt) { alt = ai; break; }
-        }
-        if (alt >= 0) {
-          var mAlt = main.splice(alt, 1)[0];
-          put(mAlt, slot, Math.min(widthFor(mAlt), slot.w), false);
-          mAlt._path = 'alt'; window.__packStats.alt++;
-          fillerStreak = 0;
-          continue;
-        }
-        var pickI = -1, pickS = Infinity;
-        var lhLim = Math.min(16, main.length);
-        for (var li = 0; li < lhLim; li++) {
-          var cLH = main[li];
-          if (li !== nIdx && li > 0 && (cLH.bl != null ? cLH.bl : 20) <= 10) continue;
-          var idW = widthFor(cLH);
-          var eff = Math.min(idW, slot.w);
-          var loC = ranged(cLH) ? Math.max(2, widthForSz(cLH, szLow(cLH))) : idW;
-          var s2 = Math.max(0, 1 - eff / idW) * 0.4 + Math.max(0, 1 - eff / loC);
-          if (cLH.sz >= 1.3 && eff < 0.7 * idW && eff < loC) s2 += 10;
-          s2 += li * 0.01;
-          if (slot.w <= 3 && isFinite(slot.depth) && slot.depth > 60) {
-            var hC = (eff * colW + (eff - 1) * G) / cLH.r;
-            s2 += Math.min(0.6, Math.abs(hC - slot.depth) / slot.depth * 0.4);
-          }
-          if (s2 < pickS - 1e-9) { pickS = s2; pickI = li; }
-        }
-        if (pickI < 0) pickI = nIdx;
-        var nx = main.splice(pickI, 1)[0];
-        put(nx, slot, Math.min(Math.max(2, widthFor(nx)), slot.w), false);
-        nx._path = (nx === n) ? 'forced' : 'absorbed';
-        window.__packStats[(nx === n) ? 'forced' : 'absorbed']++;
-        window.__packStats.absorbedList.push({ id: ('' + nx.id).slice(-12), sz: nx.sz, slotW: slot.w, y: Math.round(slot.y), harm: +pickS.toFixed(2), poolLeft: pool.length, mainLeft: main.length });
-        fillerStreak = 0;
-        continue;
       }
-      var p0 = pool.shift();
-      put(p0, slot, Math.min(Math.ceil(widthFor(p0) * 1.5), slot.w), false);
-      p0._path = 'tail'; window.__packStats.tail++;
-      fillerStreak = 0;
-    }
 
-    var maxY = 0;
-    for (var c2 = 0; c2 < COLS; c2++) if (sky[c2] > maxY) maxY = sky[c2];
-    board.style.height = (maxY - G) + 'px';
+      for(i = 0; i < n; i++) (function(a, late){
+        widths((a.aim + G) / unit, function(bw){
+          var w = bw * unit - G, h = w / a.r;
+          tryGroup('one', [a], bw, late + a.c + sizeCost(a, w, 1) + kindCost('one') + (w <= SMALL ? 1 : 0), [[0, 0, w, h]], h, a.dn, a.up);
+        });
+      })(due[i], i ? must : 0);
+
+      for(i = 0; i < n; i++) for(j = 0; j < n; j++) if(i !== j) (function(a, b, late){
+        var cc = a.c + b.c;
+        if(late + cc / 2 >= winC + 1) return;
+        widths((a.aim + b.aim + 2 * G) / unit, function(bw){
+          var H = (bw * unit - 2 * G) / (a.r + b.r), wa = H * a.r, wb = H * b.r;
+          if(wa < a.min * part - 0.5 || wb < b.min * part - 0.5) return;
+          var base = late + (cc + sizeCost(a, wa, 2) + sizeCost(b, wb, 2) - P.pair * pair(a, b)) / 2 + kindCost('two') + (a.at > b.at ? 0.01 : 0);
+          if(base < winC + 1) tryGroup('two', [a, b], bw, base, [[0, 0, wa, H], [wa + G, 0, wb, H]], H, Math.max(a.dn, b.dn), Math.min(a.up, b.up));
+        });
+      })(due[i], due[j], i && j ? must : 0);
+
+      m = Math.min(n, P.look3);
+      for(i = 0; i < m; i++) for(j = 0; j < m; j++) if(j !== i) for(k = 0; k < m; k++) if(k !== i && k !== j) (function(a, b, d, late){
+        var cc = a.c + b.c + d.c;
+        if(late + cc / 3 >= winC + 1) return;
+        var hue = -P.pair * (pair(a, b) + pair(a, d)) / 2, inv = 1 / a.r + 1 / b.r + 1 / d.r;
+        widths((a.aim + (b.aim + d.aim) / 2 + 2 * G) / unit, function(bw){                   /* side: a | b over d */
+          var S = bw * unit - 2 * G, wb = (S / a.r - G) / inv, wa = S - wb, H = wa / a.r;
+          if(wa < a.min * part - 0.5 || wb < Math.max(b.min, d.min) * part - 0.5) return;
+          var base = late + (cc + sizeCost(a, wa, 3) + sizeCost(b, wb, 3) + sizeCost(d, wb, 3) + hue) / 3 + kindCost('side') + (wb > wa ? P.odd : 0);
+          if(base >= winC + 1) return;
+          var hb = wb / b.r, hd = wb / d.r, dn = Math.max(a.dn, (hb * b.dn + hd * d.dn + G) / H), up = Math.min(a.up, (hb * b.up + hd * d.up + G) / H);
+          tryGroup('side', [a, b, d], bw, base, [[0, 0, wa, H], [wa + G, 0, wb, hb], [wa + G, hb + G, wb, hd]], H, dn, up);
+          tryGroup('side', [a, b, d], bw, base, [[wb + G, 0, wa, H], [0, 0, wb, hb], [0, hb + G, wb, hd]], H, dn, up);
+        });
+        if(j < k) widths((a.aim + b.aim + d.aim + 3 * G) / unit, function(bw){               /* row: b | a | d */
+          var H = (bw * unit - 3 * G) / (a.r + b.r + d.r), wa = H * a.r, wb = H * b.r, wd = H * d.r;
+          if(wa < a.min * part - 0.5 || wb < b.min * part - 0.5 || wd < d.min * part - 0.5) return;
+          var base = late + (cc + sizeCost(a, wa, 3) + sizeCost(b, wb, 3) + sizeCost(d, wd, 3) + hue) / 3 + kindCost('row') + P.row;
+          if(base < winC + 1) tryGroup('row', [b, a, d], bw, base, [[0, 0, wb, H], [wb + G, 0, wa, H], [wb + wa + 2 * G, 0, wd, H]], H, Math.max(a.dn, b.dn, d.dn), Math.min(a.up, b.up, d.up));
+        });
+      })(due[i], due[j], due[k], i && j && k ? must : 0);
+      return win;
+    }
+    function inRow(slot){              /* nothing fits by the rules (a very low window, the last pictures): as many side by side as it takes to stay under the screen height */
+      var ps = [], sum = 0, bw = slot.w, x = 0, i, H;
+      for(i = 0; i < left.length; i++){ ps.push(left[i]); sum += left[i].r; if((slot.w * unit - ps.length * G) / sum <= VCAP) break; }
+      while(bw > 1 && (bw * unit - ps.length * G) / sum > VCAP) bw--;
+      H = (bw * unit - ps.length * G) / sum;
+      return {kind: 'forced', ps: ps, x: slot.x, w: bw, h: H, H: H, cost: 9, spots: ps.map(function(p){ var s = [x, 0, H * p.r, H]; x += H * p.r + G; p.hm = p.hm || {tag: ''}; return s; })};
+    }
+    function keep(few, g){             /* the best four with different pictures */
+      g.id = g.kind + g.ps.map(function(p){ return p.rank; }).sort().join();
+      for(var i = 0; i < few.length; i++) if(few[i].id === g.id) break;
+      if(i < few.length){ if(few[i].cost <= g.cost) return; few[i] = g; } else few.push(g);
+      few.sort(function(a, b){ return a.cost - b.cost; });
+      if(few.length > 4) few.pop();
+    }
+    function share(need, p, hp, q, hq){   /* two on top of each other, together exactly this high, each inside its crop limits */
+      var a = Math.max(hp * p.dn, Math.min(hp * p.up, hp * need / (hp + hq))), b = Math.max(hq * q.dn, Math.min(hq * q.up, need - a));
+      return [need - b, b];
+    }
+    function place(slot, g){
+      var S = g.spots, ps = g.ps, ys = S.map(function(s){ return s[1]; }), hs = S.map(function(s){ return s[3] * g.h / g.H; }), z, c;
+      if(g.kind === 'side'){           /* b over d, together exactly as high as a */
+        z = share(g.h - G, ps[1], S[1][3], ps[2], S[2][3]); hs[1] = z[0]; hs[2] = z[1]; ys[2] = z[0] + G;
+      }
+      ps.forEach(function(p, i){
+        var x = g.x * unit + S[i][0], y = slot.y + ys[i], w = S[i][2], run = 1;
+        if(w <= SMALL) for(var a = placed.length - 1; a >= 0; a--){
+          var q = placed[a];
+          if(q.w <= SMALL && Math.abs(q.y + q.h + G - y) <= 32 && Math.min(q.x + q.w, x + w) - Math.max(q.x, x) > 0.6 * Math.max(q.w, w)){ run = q.run + 1; break; }
+        }
+        placed.push({p: p, x: x, y: y, w: w, h: hs[i], run: run, tag: p.hm.tag, how: g.kind});
+      });
+      left = left.filter(function(p){ return ps.indexOf(p) < 0; });
+      for(c = g.x; c < g.x + g.w; c++){ sky[c] = slot.y + g.h + G; if(c > g.x) seam[c] = -1; }
+      if(seam[g.x] < 0) seam[g.x] = slot.y;
+      if(seam[g.x + g.w] < 0) seam[g.x + g.w] = slot.y;
+      lastKind = g.kind;
+    }
+    function finish(){                 /* the last pictures: go through the best few groups for each place and keep the evenest end */
+      var best = null, bestC = Infinity, tries = 0;
+      (function go(cost){
+        if(cost >= bestC || tries > 60) return;
+        if(!left.length){
+          cost += (Math.max.apply(null, sky) - Math.min.apply(null, sky)) / P.even;
+          if(cost < bestC){ bestC = cost; best = placed.slice(); bestSky = sky.slice(); }
+          return;
+        }
+        tries++;
+        var slot = lowest(), few = [], was = {sky: sky.slice(), seam: seam.slice(), left: left, n: placed.length, kind: lastKind}, g = find(slot, few);
+        if(!few.length) few.push(g);
+        few.forEach(function(g){
+          var hm = g.ps.map(function(p){ return p.hm; });
+          place(slot, g);
+          go(cost + Math.max(0, g.cost + 1) * g.ps.length / 3);
+          sky = was.sky.slice(); seam = was.seam.slice(); left = was.left; placed.length = was.n; lastKind = was.kind;
+          g.ps.forEach(function(p, i){ p.hm = hm[i]; });
+        });
+      })(0);
+      placed = best; sky = bestSky; left = [];
+    }
+    while(left.length > P.last){ var slot = lowest(); place(slot, find(slot)); }
+    finish();
+    placed.forEach(function(q, i){
+      var it = q.p.it;
+      it._x = q.x; it._y = q.y; it._w = q.w; it._h = q.h;
+      it._filler = isPool(it) && q.p.rank > i + 1; it._harm = q.tag || null; it._seq = i; it._path = q.how;
+      window.__packStats[q.how] = (window.__packStats[q.how] || 0) + 1;
+    });
+    board.style.height = (Math.max.apply(null, sky) - G) + 'px';
     annotate();
+    /* ▲▲▲ DESKTOP PLACEMENT ▲▲▲ */
   }
 
   function annotate() {
