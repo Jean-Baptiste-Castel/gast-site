@@ -1,6 +1,6 @@
 {
   "version": "gridlab-2.9",
-  "saved": "2026-12-30T19:32:15.476Z",
+  "saved": "2026-12-31T11:35:46.650Z",
   "density": 126,
   "colorAssist": true,
   "cropPolicy": "auto-minimal (max 10% per axis) unless per-image limits or lock",
@@ -28,7 +28,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "contrast",
       "dominantColor": {
         "h": 195,
         "s": 0.462,
@@ -43,7 +43,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 4
+      }
     },
     {
       "rank": 2,
@@ -67,7 +70,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "contrast",
       "dominantColor": {
         "h": 45,
         "s": 0.13,
@@ -82,7 +85,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 4
+      }
     },
     {
       "rank": 3,
@@ -106,7 +112,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.295,
@@ -145,7 +151,7 @@
       "placementBlend": 0,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.019,
@@ -184,7 +190,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.019,
@@ -223,7 +229,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.032,
@@ -240,7 +246,7 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "Y",
-        "pct": 39
+        "pct": 4
       }
     },
     {
@@ -267,7 +273,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 75,
         "s": 0.131,
@@ -306,7 +312,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 165,
         "s": 0.258,
@@ -347,7 +353,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 345,
         "s": 0.969,
@@ -364,7 +370,7 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "Y",
-        "pct": 30
+        "pct": 16
       }
     },
     {
@@ -389,7 +395,7 @@
       "placementBlend": 30,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.073,
@@ -428,7 +434,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 255,
         "s": 0.074,
@@ -467,7 +473,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "contrast",
       "dominantColor": {
         "h": 15,
         "s": 0.618,
@@ -506,7 +512,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.959,
@@ -529,8 +535,8 @@
       "id": "bag-lady-dior-particles-04v2-cropped-b4707e91",
       "ratio": 1.5,
       "href": "https://www.gast.studio",
-      "title": "№ 1",
-      "titleCustom": null,
+      "title": "Dior",
+      "titleCustom": "Dior",
       "number": 1,
       "px": 1620,
       "wide": null,
@@ -548,7 +554,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.077,
@@ -589,7 +595,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 165,
         "s": 0.352,
@@ -630,7 +636,7 @@
       "placementBlend": 10,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.036,
@@ -646,8 +652,8 @@
       "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": {
-        "axis": "X",
-        "pct": 2
+        "axis": "Y",
+        "pct": 15
       }
     },
     {
@@ -671,7 +677,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": false,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
@@ -687,10 +693,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 18,
@@ -714,7 +717,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
         "s": 0.104,
@@ -753,7 +756,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 195,
         "s": 0.084,
@@ -792,7 +795,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.071,
@@ -831,7 +834,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 345,
         "s": 0.414,
@@ -846,10 +849,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 15
-      }
+      "appliedCrop": null
     },
     {
       "rank": 22,
@@ -875,7 +875,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 75,
         "s": 0.267,
@@ -913,7 +913,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
@@ -952,7 +952,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
@@ -968,10 +968,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 3
-      }
+      "appliedCrop": null
     },
     {
       "rank": 25,
@@ -1034,7 +1031,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.014,
@@ -1072,7 +1069,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": false,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -1114,7 +1111,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 195,
         "s": 0.32,
@@ -1129,7 +1126,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 10
+      }
     },
     {
       "rank": 29,
@@ -1192,7 +1192,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.997,
@@ -1231,7 +1231,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
         "s": 0.391,
@@ -1272,7 +1272,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.348,
@@ -1350,7 +1350,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.978,
@@ -1373,8 +1373,8 @@
       "id": "migrated/photo_2025-10-07_12.41.43.webp",
       "ratio": 0.7203,
       "href": "https://www.gast.studio",
-      "title": "№ 3",
-      "titleCustom": null,
+      "title": "Jordan",
+      "titleCustom": "Jordan",
       "number": 3,
       "px": 922,
       "wide": null,
@@ -1389,7 +1389,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.338,
@@ -1430,7 +1430,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.034,
@@ -1445,7 +1445,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
       "rank": 37,
@@ -1453,8 +1456,8 @@
       "id": "nike-jordan-9x16-v09-fe66465a",
       "ratio": 0.5625,
       "href": "",
-      "title": "№ 68",
-      "titleCustom": null,
+      "title": "Jordan",
+      "titleCustom": "Jordan",
       "number": 68,
       "px": 1080,
       "wide": null,
@@ -1469,7 +1472,7 @@
       "placementBlend": 75,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.616,
@@ -1508,7 +1511,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.915,
@@ -1523,7 +1526,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
       "rank": 39,
@@ -1550,7 +1556,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.398,
@@ -1589,7 +1595,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.387,
@@ -1612,8 +1618,8 @@
       "id": "cd1a88a6cd5b9cf992a77e57ae9706b7",
       "ratio": 1,
       "href": "https://www.gast.studio",
-      "title": "№ 4",
-      "titleCustom": null,
+      "title": "Dior",
+      "titleCustom": "Dior",
       "number": 4,
       "px": 480,
       "wide": null,
@@ -1628,7 +1634,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.167,
@@ -1666,8 +1672,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": false,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.256,
@@ -1682,7 +1688,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 6
+      }
     },
     {
       "rank": 43,
@@ -1706,7 +1715,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.518,
@@ -1745,7 +1754,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.391,
@@ -1784,7 +1793,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.405,
@@ -1799,7 +1808,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
       "rank": 46,
@@ -1825,7 +1837,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 255,
         "s": 0.064,
@@ -1864,7 +1876,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.255,
@@ -1874,7 +1886,10 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
       "rank": 48,
@@ -1937,7 +1952,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 75,
         "s": 0.675,
@@ -1976,7 +1991,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 345,
         "s": 0.085,
@@ -2015,7 +2030,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.777,
@@ -2054,7 +2069,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.114,
@@ -2069,10 +2084,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 8
-      }
+      "appliedCrop": null
     },
     {
       "rank": 53,
@@ -2096,7 +2108,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.284,
@@ -2129,7 +2141,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
@@ -2171,7 +2183,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.026,
@@ -2209,7 +2221,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -2225,10 +2237,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 8
-      }
+      "appliedCrop": null
     },
     {
       "rank": 57,
@@ -2252,7 +2261,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.641,
@@ -2291,7 +2300,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.204,
@@ -2306,10 +2315,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 28
-      }
+      "appliedCrop": null
     },
     {
       "rank": 59,
@@ -2332,7 +2338,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
@@ -2372,7 +2378,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 345,
         "s": 0.851,
@@ -2429,8 +2435,8 @@
       "id": "migrated/photo_2025-10-07_12.43.21.webp",
       "ratio": 0.8,
       "href": "https://www.gast.studio",
-      "title": "№ 9",
-      "titleCustom": null,
+      "title": "Jordan",
+      "titleCustom": "Jordan",
       "number": 9,
       "px": 1024,
       "wide": null,
@@ -2445,7 +2451,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.581,
@@ -2460,7 +2466,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
       "rank": 63,
@@ -2523,7 +2532,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.592,
@@ -2564,7 +2573,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 345,
         "s": 0.508,
@@ -2579,10 +2588,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 66,
@@ -2606,7 +2612,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.917,
@@ -2640,7 +2646,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.635,
@@ -2679,7 +2685,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.222,
@@ -2718,7 +2724,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 255,
         "s": 0.31,
@@ -2757,7 +2763,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.898,
@@ -2795,8 +2801,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "placedAsFiller": false,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.123,
@@ -2834,8 +2840,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 255,
         "s": 0.281,
@@ -2873,7 +2879,7 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "analogous",
       "dominantColor": {
         "h": 75,
@@ -2915,7 +2921,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.421,
@@ -2954,7 +2960,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 75,
         "s": 0.523,
@@ -2969,7 +2975,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
       "rank": 76,
@@ -2993,7 +3002,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.182,
@@ -3032,7 +3041,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.61,
@@ -3065,7 +3074,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -3107,7 +3116,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.513,
@@ -3146,7 +3155,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 15,
         "s": 0.279,
@@ -3180,15 +3189,20 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.879,
         "l": 0.203,
         "cl": 0.26
       },
-      "cropLimits": null,
-      "lockedFullFrame": null,
+      "cropLimits": {
+        "l": 0.05,
+        "t": 0.05,
+        "r": 0.05,
+        "b": 0.05
+      },
+      "lockedFullFrame": false,
       "phoneFull": false,
       "appliedCrop": null
     },
@@ -3214,7 +3228,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 255,
         "s": 0.378,
@@ -3253,7 +3267,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 0,
         "s": 0,
@@ -3307,7 +3321,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
       "rank": 85,
@@ -3330,7 +3347,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
@@ -3370,7 +3387,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.413,
@@ -3380,7 +3397,10 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
       "rank": 87,
@@ -3406,7 +3426,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.536,
@@ -3444,7 +3464,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -3468,8 +3488,8 @@
       "id": "t160-suitcase-colour-spin-r2-ddd43b35",
       "ratio": 1,
       "href": "",
-      "title": "№ 77",
-      "titleCustom": null,
+      "title": "Floyd",
+      "titleCustom": "Floyd",
       "number": 77,
       "px": 1080,
       "wide": null,
@@ -3483,7 +3503,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": false,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -3523,7 +3543,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.344,
@@ -3533,10 +3553,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 91,
@@ -3559,7 +3576,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
@@ -3599,7 +3616,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.082,
@@ -3638,7 +3655,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.189,
@@ -3653,10 +3670,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 10
-      }
+      "appliedCrop": null
     },
     {
       "rank": 94,
@@ -3679,8 +3693,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.679,
@@ -3719,7 +3733,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 0,
         "s": 0,
@@ -3760,7 +3774,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 195,
         "s": 0.837,
@@ -3799,7 +3813,7 @@
       "placementBlend": 100,
       "pool": true,
       "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.323,
@@ -3837,8 +3851,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.693,
@@ -3877,7 +3891,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 75,
         "s": 0.029,
@@ -3887,10 +3901,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 8
-      }
+      "appliedCrop": null
     },
     {
       "rank": 100,
@@ -3913,7 +3924,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 165,
@@ -3952,8 +3963,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 195,
         "s": 0.23,
@@ -3992,7 +4003,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 255,
         "s": 0.106,
@@ -4002,10 +4013,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 3
-      }
+      "appliedCrop": null
     },
     {
       "rank": 103,
@@ -4029,7 +4037,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 45,
         "s": 0.143,
@@ -4063,7 +4071,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0,
@@ -4102,7 +4110,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.463,
@@ -4141,7 +4149,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.475,
@@ -4179,8 +4187,8 @@
       "sizePhone": null,
       "placementBlend": 5,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "complement",
+      "placedAsFiller": false,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.232,
@@ -4219,7 +4227,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.218,
@@ -4234,7 +4242,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
       "rank": 109,
@@ -4257,7 +4268,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 0,
@@ -4273,7 +4284,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
       "rank": 110,
@@ -4297,7 +4311,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 0,
         "s": 0,
@@ -4336,7 +4350,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.02,
@@ -4375,7 +4389,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.037,
@@ -4385,10 +4399,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 8
-      }
+      "appliedCrop": null
     },
     {
       "rank": 113,
@@ -4412,7 +4423,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.118,
@@ -4451,7 +4462,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.028,
@@ -4466,7 +4477,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
       "rank": 115,
@@ -4490,7 +4504,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.581,
@@ -4505,7 +4519,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 10
+      }
     },
     {
       "rank": 116,
@@ -4528,8 +4545,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "placedAsFiller": false,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.161,
@@ -4563,7 +4580,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 45,
         "s": 0.373,
@@ -4573,10 +4590,7 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 2
-      }
+      "appliedCrop": null
     },
     {
       "rank": 118,
@@ -4600,7 +4614,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.028,
@@ -4633,7 +4647,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
@@ -4673,7 +4687,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": null,
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 165,
         "s": 0.527,
