@@ -1,6 +1,6 @@
 {
   "version": "gridlab-2.9",
-  "saved": "2026-12-31T11:35:46.650Z",
+  "saved": "2027-01-02T00:19:50.078Z",
   "density": 126,
   "colorAssist": true,
   "cropPolicy": "auto-minimal (max 10% per axis) unless per-image limits or lock",
@@ -312,7 +312,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 165,
         "s": 0.258,
@@ -368,10 +368,7 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 16
-      }
+      "appliedCrop": null
     },
     {
       "rank": 10,
@@ -473,7 +470,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "contrast",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.618,
@@ -488,10 +485,52 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
       "rank": 13,
+      "kind": "gv",
+      "id": "ant-film-07-space-2d9bed57",
+      "ratio": 1.7778,
+      "href": "",
+      "title": "№ 79",
+      "titleCustom": null,
+      "number": 79,
+      "px": 1920,
+      "wide": null,
+      "replaces": null,
+      "size": 158,
+      "sizeMin": null,
+      "phone": {
+        "size": null,
+        "full": false
+      },
+      "sizePhone": null,
+      "placementBlend": 20,
+      "pool": false,
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
+      "dominantColor": {
+        "h": 195,
+        "s": 0.217,
+        "l": 0.366,
+        "cl": 0.641
+      },
+      "cropLimits": {
+        "l": 0,
+        "t": 0.05,
+        "r": 0,
+        "b": 0.05
+      },
+      "lockedFullFrame": false,
+      "phoneFull": false,
+      "appliedCrop": null
+    },
+    {
+      "rank": 14,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V302_0021-min.webp",
       "ratio": 0.8,
@@ -530,7 +569,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "kind": "gv",
       "id": "bag-lady-dior-particles-04v2-cropped-b4707e91",
       "ratio": 1.5,
@@ -572,7 +611,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "kind": "gi",
       "id": "tension-and-balance-11-921de960.jpg",
       "ratio": 0.8,
@@ -613,7 +652,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "kind": "gv",
       "id": "deconstruct-sound-49e2fdca",
       "ratio": 0.8,
@@ -651,13 +690,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 15
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "kind": "gi",
       "id": "ap-still-11d-macro-reflection-v01-b9e4d2ff.jpg",
       "ratio": 0.6671,
@@ -696,7 +732,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "kind": "cf",
       "id": "c50f9bbc0f883bf421fbdcd7a89ced07",
       "ratio": 0.5625,
@@ -735,7 +771,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "kind": "gv",
       "id": "ap-film-07-apple-v03-f6b73005",
       "ratio": 1.7778,
@@ -774,7 +810,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 20,
+      "rank": 21,
       "kind": "ci",
       "id": "image_312_-min_hiatzr.webp",
       "ratio": 0.7988,
@@ -813,7 +849,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "kind": "ci",
       "id": "migrated/ab33bbce-30b8-4ed5-b3bd-27999cd750c3.webp",
       "ratio": 0.6667,
@@ -849,10 +885,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "kind": "gv",
       "id": "16-9hd-metro-ezgif-com-optimize-9b6a5852",
       "ratio": 1.7751,
@@ -893,7 +932,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 23,
+      "rank": 24,
       "kind": "gi",
       "id": "1-36124c60.jpg",
       "ratio": 0.8,
@@ -913,7 +952,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
+      "placedAsFiller": true,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
@@ -929,10 +968,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 7
+      }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "kind": "gi",
       "id": "ap-still-04-backlit-v02-1a0bbdd9.jpg",
       "ratio": 0.772,
@@ -952,7 +994,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
+      "placedAsFiller": true,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 225,
@@ -968,10 +1010,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 7
+      }
     },
     {
-      "rank": 25,
+      "rank": 26,
       "kind": "gv",
       "id": "new-tendency-fd2daab6",
       "ratio": 1.7778,
@@ -1010,7 +1055,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 26,
+      "rank": 27,
       "kind": "ci",
       "id": "migrated/ca485a18-8f53-4f96-bbb2-5e27a3b0b4fe.webp",
       "ratio": 0.7501,
@@ -1046,10 +1091,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 4
+      }
     },
     {
-      "rank": 27,
+      "rank": 28,
       "kind": "ci",
       "id": "1_Main_0015_v4jem7.png",
       "ratio": 0.8852,
@@ -1088,7 +1136,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 28,
+      "rank": 29,
       "kind": "gi",
       "id": "butterfly-mushroom-05-46515325.jpg",
       "ratio": 0.8,
@@ -1111,7 +1159,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "triadic",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.32,
@@ -1126,13 +1174,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 10
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 29,
+      "rank": 30,
       "kind": "gv",
       "id": "ap-film-10-clasp-v03-9dbad6c5",
       "ratio": 1.7778,
@@ -1152,7 +1197,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 195,
@@ -1171,7 +1216,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 30,
+      "rank": 31,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V14-min.webp",
       "ratio": 0.8,
@@ -1207,10 +1252,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 11
+      }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "kind": "ci",
       "id": "migrated/TREE.webp",
       "ratio": 0.8,
@@ -1246,10 +1294,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 7
+      }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "kind": "gv",
       "id": "1920x1080-25-second-promo-so-good-good-t-d7bb4c20",
       "ratio": 1.7751,
@@ -1290,7 +1341,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 33,
+      "rank": 34,
       "kind": "cf",
       "id": "6eb1ad484158a03666b0b89f100be1f5",
       "ratio": 0.6667,
@@ -1310,8 +1361,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "placedAsFiller": false,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.127,
@@ -1329,7 +1380,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "kind": "gv",
       "id": "nike-ai-research-9x16-v006-7e1bc080",
       "ratio": 0.5625,
@@ -1368,7 +1419,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 35,
+      "rank": 36,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.41.43.webp",
       "ratio": 0.7203,
@@ -1389,7 +1440,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.338,
@@ -1404,10 +1455,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 4
+      }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "kind": "gv",
       "id": "hero-reel-v020-3-9a9295ec",
       "ratio": 0.5625,
@@ -1445,13 +1499,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 3
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 37,
+      "rank": 38,
       "kind": "gv",
       "id": "nike-jordan-9x16-v09-fe66465a",
       "ratio": 0.5625,
@@ -1490,7 +1541,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 38,
+      "rank": 39,
       "kind": "cf",
       "id": "718785cf88d56503c11bd551293e3350",
       "ratio": 1.7778,
@@ -1511,7 +1562,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.915,
@@ -1526,13 +1577,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 39,
+      "rank": 40,
       "kind": "gv",
       "id": "untitled2-9a61ed21",
       "ratio": 1.7751,
@@ -1556,7 +1604,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.398,
@@ -1574,7 +1622,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "kind": "ci",
       "id": "migrated/UPSCALED2.webp",
       "ratio": 0.7501,
@@ -1595,7 +1643,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.387,
@@ -1610,10 +1658,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 2
+      }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "kind": "cf",
       "id": "cd1a88a6cd5b9cf992a77e57ae9706b7",
       "ratio": 1,
@@ -1652,7 +1703,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 42,
+      "rank": 43,
       "kind": "ci",
       "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0039.3_2.webp",
       "ratio": 0.8,
@@ -1673,7 +1724,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.256,
@@ -1688,13 +1739,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 6
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 43,
+      "rank": 44,
       "kind": "ci",
       "id": "migrated/10.webp",
       "ratio": 0.6667,
@@ -1715,7 +1763,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.518,
@@ -1733,7 +1781,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 44,
+      "rank": 45,
       "kind": "cf",
       "id": "29a756eac9ae911dab2687ea17501bde",
       "ratio": 0.8,
@@ -1769,10 +1817,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 5
+      }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "kind": "cf",
       "id": "c150473884c9ce5a105e349c717d202a",
       "ratio": 0.6678,
@@ -1808,13 +1859,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 3
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 46,
+      "rank": 47,
       "kind": "gv",
       "id": "snapinsta-to-aqoj-yrc13wsaedbywzzbp8yzdi-fa01d921",
       "ratio": 0.5627,
@@ -1852,10 +1900,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "kind": "ci",
       "id": "migrated/39-min.webp",
       "ratio": 0.8,
@@ -1876,7 +1927,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.255,
@@ -1888,11 +1939,11 @@
       "phoneFull": false,
       "appliedCrop": {
         "axis": "Y",
-        "pct": 3
+        "pct": 8
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "kind": "gv",
       "id": "all-the-grapes-202510081205-eboy3-e0d7c79c",
       "ratio": 0.5625,
@@ -1912,7 +1963,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -1931,7 +1982,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 49,
+      "rank": 50,
       "kind": "cf",
       "id": "c82d00ad05a644dd493a41690d058ecf",
       "ratio": 0.8,
@@ -1952,7 +2003,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 75,
         "s": 0.675,
@@ -1967,10 +2018,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 8
+      }
     },
     {
-      "rank": 50,
+      "rank": 51,
       "kind": "ci",
       "id": "migrated/1_Main_00057RED2_0054.webp",
       "ratio": 0.8,
@@ -2009,7 +2063,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "kind": "ci",
       "id": "image_22_1_-min_dxgnk8.webp",
       "ratio": 0.787,
@@ -2048,7 +2102,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 52,
+      "rank": 53,
       "kind": "ci",
       "id": "migrated/25401a28-bc96-4a2ff7-822e-b684a555d4a3.webp",
       "ratio": 0.5625,
@@ -2087,7 +2141,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 53,
+      "rank": 54,
       "kind": "ci",
       "id": "migrated/68.webp",
       "ratio": 0.8,
@@ -2108,7 +2162,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.284,
@@ -2121,7 +2175,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 54,
+      "rank": 55,
       "kind": "ci",
       "id": "migrated/original_3a549f5fcc24ff22e6c620e51064f80a.webp",
       "ratio": 0.6667,
@@ -2160,7 +2214,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 55,
+      "rank": 56,
       "kind": "gv",
       "id": "anim-fix-c5a45b4f",
       "ratio": 1.7778,
@@ -2198,10 +2252,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
-      "rank": 56,
+      "rank": 57,
       "kind": "ci",
       "id": "migrated/original_5d62c0cd17ba4b0950b1a7fe63145ed1.webp",
       "ratio": 1.7778,
@@ -2240,7 +2297,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 57,
+      "rank": 58,
       "kind": "cf",
       "id": "2cdf7ef7d56cfece6f87733403dca491",
       "ratio": 0.8,
@@ -2261,7 +2318,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 45,
         "s": 0.641,
@@ -2279,7 +2336,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 58,
+      "rank": 59,
       "kind": "cf",
       "id": "1854113bd7c7141c4ccdc68abe466265",
       "ratio": 0.5624,
@@ -2300,7 +2357,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 195,
         "s": 0.204,
@@ -2318,7 +2375,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 59,
+      "rank": 60,
       "kind": "cf",
       "id": "c3058f4aebe5964e306115fcba27831f",
       "ratio": 1,
@@ -2357,7 +2414,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 60,
+      "rank": 61,
       "kind": "ci",
       "id": "migrated/941c47af-cb34-4b61-a7af-7dc0ceb3d113.webp",
       "ratio": 0.7501,
@@ -2378,7 +2435,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 345,
         "s": 0.851,
@@ -2391,7 +2448,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 61,
+      "rank": 62,
       "kind": "gi",
       "id": "chrome-445ea2d1.jpg",
       "ratio": 0.8,
@@ -2411,7 +2468,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -2430,7 +2487,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 62,
+      "rank": 63,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.21.webp",
       "ratio": 0.8,
@@ -2451,7 +2508,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 195,
         "s": 0.581,
@@ -2466,13 +2523,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 5
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 63,
+      "rank": 64,
       "kind": "ci",
       "id": "migrated/1_Main_00057chrome8_0070.webp",
       "ratio": 0.8,
@@ -2492,7 +2546,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 15,
@@ -2511,7 +2565,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 64,
+      "rank": 65,
       "kind": "ci",
       "id": "migrated/STILL_HERO_GOLD_V28_0021-min.webp",
       "ratio": 0.8,
@@ -2531,8 +2585,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "analogous",
+      "placedAsFiller": false,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.592,
@@ -2550,7 +2604,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 65,
+      "rank": 66,
       "kind": "gv",
       "id": "flan-e-adc1caf0",
       "ratio": 2.3881,
@@ -2591,7 +2645,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 66,
+      "rank": 67,
       "kind": "ci",
       "id": "migrated/2024HNY.webp",
       "ratio": 1.225,
@@ -2622,10 +2676,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 5
+      }
     },
     {
-      "rank": 67,
+      "rank": 68,
       "kind": "ci",
       "id": "migrated/HAZY3_0070-min.webp",
       "ratio": 1.7778,
@@ -2664,7 +2721,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 68,
+      "rank": 69,
       "kind": "ci",
       "id": "STILL_HERO_GOLD_V2.16_yeg33y.png",
       "ratio": 0.8,
@@ -2685,7 +2742,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 225,
         "s": 0.222,
@@ -2703,7 +2760,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 69,
+      "rank": 70,
       "kind": "ci",
       "id": "migrated/1_Main_0003-min.webp",
       "ratio": 0.8,
@@ -2724,7 +2781,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 255,
         "s": 0.31,
@@ -2742,7 +2799,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 70,
+      "rank": 71,
       "kind": "cf",
       "id": "63a7569154c2c9e2e3d55565136ce5be",
       "ratio": 1,
@@ -2781,7 +2838,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 71,
+      "rank": 72,
       "kind": "gi",
       "id": "ap-still-20-golddark-v02-3b266591.jpg",
       "ratio": 0.8,
@@ -2801,8 +2858,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "placedAsFiller": true,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.123,
@@ -2820,7 +2877,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 72,
+      "rank": 73,
       "kind": "cf",
       "id": "fe3c9af61a22a5172fd2ca4442c4fd7c",
       "ratio": 2.2594,
@@ -2841,7 +2898,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 255,
         "s": 0.281,
@@ -2859,7 +2916,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 73,
+      "rank": 74,
       "kind": "ci",
       "id": "migrated/1_Main_00008_00002.webp",
       "ratio": 1.7776,
@@ -2898,7 +2955,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 74,
+      "rank": 75,
       "kind": "gv",
       "id": "scroll-18d4e2cb",
       "ratio": 0.5624,
@@ -2939,7 +2996,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 75,
+      "rank": 76,
       "kind": "cf",
       "id": "e423fff2bd040231d5b67c7d472d2b6a",
       "ratio": 0.8,
@@ -2959,8 +3016,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": true,
-      "colorHarmony": "on-neutral",
+      "placedAsFiller": false,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 75,
         "s": 0.523,
@@ -2975,13 +3032,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 5
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 76,
+      "rank": 77,
       "kind": "ci",
       "id": "migrated/1_Main_00057.5.webp",
       "ratio": 0.8,
@@ -3020,7 +3074,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 77,
+      "rank": 78,
       "kind": "cf",
       "id": "c08cefed679eaec37f8d4ec9ab23b0da",
       "ratio": 1.7778,
@@ -3041,7 +3095,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.61,
@@ -3051,10 +3105,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
-      "rank": 78,
+      "rank": 79,
       "kind": "ci",
       "id": "migrated/1_Main_0002578_0110.webp",
       "ratio": 1.25,
@@ -3093,7 +3150,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 79,
+      "rank": 80,
       "kind": "gv",
       "id": "football-at-its-most-radiant-rises-from-cae9e6c0",
       "ratio": 0.5625,
@@ -3116,7 +3173,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.513,
@@ -3131,10 +3188,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
-      "rank": 80,
+      "rank": 81,
       "kind": "ci",
       "id": "image_12_-min_npynpy.webp",
       "ratio": 0.7916,
@@ -3168,7 +3228,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 81,
+      "rank": 82,
       "kind": "cf",
       "id": "ce6870e1c413d7e8bce8e2b445e203c8",
       "ratio": 0.8,
@@ -3189,7 +3249,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "triadic",
       "dominantColor": {
         "h": 15,
         "s": 0.879,
@@ -3207,7 +3267,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 82,
+      "rank": 83,
       "kind": "cf",
       "id": "82eb22eee80bd37203ee3224d30b167a",
       "ratio": 2.3881,
@@ -3228,7 +3288,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 255,
         "s": 0.378,
@@ -3246,7 +3306,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 83,
+      "rank": 84,
       "kind": "cf",
       "id": "f039f627c65607c0d5dfcae2f771162c",
       "ratio": 0.5567,
@@ -3285,7 +3345,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 84,
+      "rank": 85,
       "kind": "gi",
       "id": "ap-still-06-urwerk-v02-94d239d5.jpg",
       "ratio": 0.8,
@@ -3321,13 +3381,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 9
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 85,
+      "rank": 86,
       "kind": "ci",
       "id": "migrated/HERO_SHOT_WHEEL_ONLY_V0017.10.webp",
       "ratio": 1,
@@ -3347,7 +3404,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
+      "placedAsFiller": true,
       "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
@@ -3363,10 +3420,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
-      "rank": 86,
+      "rank": 87,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.41.50.webp",
       "ratio": 0.7203,
@@ -3387,7 +3447,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.413,
@@ -3397,13 +3457,10 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 9
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 87,
+      "rank": 88,
       "kind": "gv",
       "id": "pile-wheels-c029aefe",
       "ratio": 0.5624,
@@ -3441,10 +3498,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 3
+      }
     },
     {
-      "rank": 88,
+      "rank": 89,
       "kind": "ci",
       "id": "migrated/1_Main_00019_0287.webp",
       "ratio": 1.25,
@@ -3483,7 +3543,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 89,
+      "rank": 90,
       "kind": "gv",
       "id": "t160-suitcase-colour-spin-r2-ddd43b35",
       "ratio": 1,
@@ -3522,7 +3582,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 90,
+      "rank": 91,
       "kind": "cf",
       "id": "330d5b925bd188028e4262bd37fcbca8",
       "ratio": 0.8,
@@ -3543,7 +3603,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.344,
@@ -3556,7 +3616,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 91,
+      "rank": 92,
       "kind": "cf",
       "id": "ccf4bf6263cfa35e54d79f11a9017a79",
       "ratio": 0.5625,
@@ -3576,8 +3636,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "placedAsFiller": true,
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.274,
@@ -3595,7 +3655,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 92,
+      "rank": 93,
       "kind": "ci",
       "id": "migrated/photo_2025-10-07_12.43.46.webp",
       "ratio": 0.7164,
@@ -3631,10 +3691,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 9
+      }
     },
     {
-      "rank": 93,
+      "rank": 94,
       "kind": "ci",
       "id": "migrated/1_Main_0006-min.webp",
       "ratio": 0.8,
@@ -3673,7 +3736,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 94,
+      "rank": 95,
       "kind": "ci",
       "id": "migrated/WIDE_SHOT_V0012.webp",
       "ratio": 1,
@@ -3694,7 +3757,7 @@
       "placementBlend": 20,
       "pool": true,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 15,
         "s": 0.679,
@@ -3709,10 +3772,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 9
+      }
     },
     {
-      "rank": 95,
+      "rank": 96,
       "kind": "cf",
       "id": "531089980718723376c9e77b80fa901f",
       "ratio": 0.8859,
@@ -3751,7 +3817,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 96,
+      "rank": 97,
       "kind": "gv",
       "id": "pool-shot-compressed-v5-bdb2afd6",
       "ratio": 0.5833,
@@ -3774,7 +3840,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.837,
@@ -3789,10 +3855,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 9
+      }
     },
     {
-      "rank": 97,
+      "rank": 98,
       "kind": "cf",
       "id": "f1d4ea0a64f9151a4e0cbe17e581d38f",
       "ratio": 0.5627,
@@ -3812,7 +3881,7 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": true,
+      "placedAsFiller": false,
       "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
@@ -3831,7 +3900,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 98,
+      "rank": 99,
       "kind": "cf",
       "id": "120243250f5a0b59adcab770048374d5",
       "ratio": 1.7778,
@@ -3851,7 +3920,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
+      "placedAsFiller": true,
       "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
@@ -3870,7 +3939,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 99,
+      "rank": 100,
       "kind": "ci",
       "id": "migrated/original_6e9c073b211067a23ea41fb8a9509bad.webp",
       "ratio": 0.8,
@@ -3904,7 +3973,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 100,
+      "rank": 101,
       "kind": "cf",
       "id": "5512b2118861edd87e423f864ea58776",
       "ratio": 1,
@@ -3943,7 +4012,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 101,
+      "rank": 102,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_20.55.00.webp",
       "ratio": 0.9243,
@@ -3963,8 +4032,8 @@
       "sizePhone": null,
       "placementBlend": 100,
       "pool": true,
-      "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "placedAsFiller": true,
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 195,
         "s": 0.23,
@@ -3982,7 +4051,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 102,
+      "rank": 103,
       "kind": "cf",
       "id": "deac5e160f8b284b82819661000de6a3",
       "ratio": 0.7747,
@@ -4016,7 +4085,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 103,
+      "rank": 104,
       "kind": "cf",
       "id": "4c1c0df38f7d21ad3d1edb5e58d42f34",
       "ratio": 0.5625,
@@ -4037,7 +4106,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "complement",
       "dominantColor": {
         "h": 45,
         "s": 0.143,
@@ -4050,7 +4119,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 104,
+      "rank": 105,
       "kind": "ci",
       "id": "migrated/dfhf_20260211_160114_d37f7835-79a1-4cad-bb0e-d69faeb16bb7.webp",
       "ratio": 0.8327,
@@ -4089,7 +4158,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 105,
+      "rank": 106,
       "kind": "cf",
       "id": "fd44105d6b6854027288e50b610e898d",
       "ratio": 1.7778,
@@ -4128,7 +4197,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 106,
+      "rank": 107,
       "kind": "cf",
       "id": "1217604806294aa354b0c40cf01034d1",
       "ratio": 1.7822,
@@ -4149,7 +4218,7 @@
       "placementBlend": 100,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 225,
         "s": 0.475,
@@ -4167,7 +4236,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 107,
+      "rank": 108,
       "kind": "cf",
       "id": "272eb82ace434ba555498893d6128680",
       "ratio": 0.5625,
@@ -4188,7 +4257,7 @@
       "placementBlend": 5,
       "pool": true,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.232,
@@ -4206,7 +4275,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 108,
+      "rank": 109,
       "kind": "cf",
       "id": "ca8d4c3ddbdb3263eb4530fb497a4282",
       "ratio": 2.3881,
@@ -4227,7 +4296,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "analogous",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 15,
         "s": 0.218,
@@ -4242,13 +4311,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 109,
+      "rank": 110,
       "kind": "cf",
       "id": "3ad30f7e4be64a22ce240fe59cbed385",
       "ratio": 2.3881,
@@ -4284,13 +4350,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 110,
+      "rank": 111,
       "kind": "cf",
       "id": "087bf7ae370e09ffaf67fe9fe6e09ce3",
       "ratio": 1.0076,
@@ -4326,10 +4389,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 3
+      }
     },
     {
-      "rank": 111,
+      "rank": 112,
       "kind": "ci",
       "id": "migrated/shot5_preview0000_2.webp",
       "ratio": 0.5625,
@@ -4368,7 +4434,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 112,
+      "rank": 113,
       "kind": "cf",
       "id": "98665499d46ed6af6c181f60ecb443d6",
       "ratio": 0.8,
@@ -4402,7 +4468,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 113,
+      "rank": 114,
       "kind": "cf",
       "id": "c20c6078424200edd39b6e62e41b56cf",
       "ratio": 0.5625,
@@ -4438,10 +4504,13 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
-      "rank": 114,
+      "rank": 115,
       "kind": "cf",
       "id": "1cdb6734be3a16a530a23dfd12520c7f",
       "ratio": 0.7781,
@@ -4477,13 +4546,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "Y",
-        "pct": 7
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 115,
+      "rank": 116,
       "kind": "cf",
       "id": "e6e4037cc77c35d32bfbdb7d9833f38d",
       "ratio": 2.3881,
@@ -4504,7 +4570,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 15,
         "s": 0.581,
@@ -4519,13 +4585,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": {
-        "axis": "X",
-        "pct": 10
-      }
+      "appliedCrop": null
     },
     {
-      "rank": 116,
+      "rank": 117,
       "kind": "ci",
       "id": "migrated/Screenshot_2024-11-09_at_21.21.20.webp",
       "ratio": 1.1274,
@@ -4545,8 +4608,8 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
-      "colorHarmony": "complement",
+      "placedAsFiller": true,
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 225,
         "s": 0.161,
@@ -4559,7 +4622,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 117,
+      "rank": 118,
       "kind": "ci",
       "id": "migrated/19.webp",
       "ratio": 0.5625,
@@ -4580,7 +4643,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "on-neutral",
+      "colorHarmony": "analogous",
       "dominantColor": {
         "h": 45,
         "s": 0.373,
@@ -4590,10 +4653,13 @@
       "cropLimits": null,
       "lockedFullFrame": null,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "X",
+        "pct": 9
+      }
     },
     {
-      "rank": 118,
+      "rank": 119,
       "kind": "cf",
       "id": "3b75da54b5b40dfdc9eb809fad4fb6e3",
       "ratio": 0.6,
@@ -4627,7 +4693,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 119,
+      "rank": 120,
       "kind": "gv",
       "id": "noodle-motion3-4ad0609d",
       "ratio": 0.8,
@@ -4647,7 +4713,7 @@
       "sizePhone": null,
       "placementBlend": 20,
       "pool": true,
-      "placedAsFiller": false,
+      "placedAsFiller": true,
       "colorHarmony": "neutral",
       "dominantColor": {
         "h": 45,
@@ -4666,7 +4732,7 @@
       "appliedCrop": null
     },
     {
-      "rank": 120,
+      "rank": 121,
       "kind": "gi",
       "id": "t86c3-glass-stack-r12-oct3-8419a245.jpg",
       "ratio": 0.8051,
@@ -4687,7 +4753,7 @@
       "placementBlend": 20,
       "pool": false,
       "placedAsFiller": false,
-      "colorHarmony": "triadic",
+      "colorHarmony": "on-neutral",
       "dominantColor": {
         "h": 165,
         "s": 0.527,
@@ -4702,7 +4768,10 @@
       },
       "lockedFullFrame": false,
       "phoneFull": false,
-      "appliedCrop": null
+      "appliedCrop": {
+        "axis": "Y",
+        "pct": 6
+      }
     }
   ]
 }
